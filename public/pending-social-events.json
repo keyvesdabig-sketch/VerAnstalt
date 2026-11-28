@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T17:06:04.524Z",
+  "lastUpdated": "2026-11-28T15:55:02.068Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -42,27 +42,6 @@
       ],
       "scrapedAt": "2026-05-24T14:10:44.547Z",
       "legacyId": "social-1779631844547-DomatEms-13"
-    },
-    {
-      "id": "social-10ef9796bd83",
-      "title": "Adventsverkauf",
-      "category": "markets",
-      "description": "Adventsverkauf beim Denner, organisiert vom Gemeinnützigen Frauenverein Trimmis.",
-      "date": "2026-11-27",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "beim Denner",
-      "lat": 46.892,
-      "lng": 9.547,
-      "image": "",
-      "organizerUrl": "http://www.frauenverein-trimmis.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-24T14:12:07.899Z",
-      "legacyId": "social-1779631927899-Trimmis-9"
     },
     {
       "id": "social-c3df417cbe49",
@@ -694,47 +673,6 @@
       "scrapedAt": "2026-05-29T10:41:19.744Z"
     },
     {
-      "id": "social-14dd89d9c0d6",
-      "title": "Adventsverkauf beim Denner",
-      "category": "markets",
-      "description": "Ein Adventsverkauf beim Denner in Trimmis.",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Denner, Trimmis",
-      "lat": 46.8833,
-      "lng": 9.5667,
-      "image": "",
-      "organizerUrl": "https://www.frauenverein-trimmis.ch/jahresprogramm-2026",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "tv-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPRMiI0m7TvkYSyodaPZLuU7nzzddcTjBMIOPCPoSv6oPKbwQrwX3Lj1nNpKORrJPVizTDs7PMmEwElR-xd6kLK_AVwJOKMQUj7Cath2uTRbVEj4vNbmVdCpkUipkJ"
-        },
-        {
-          "title": "fs-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6k8L6bfG2h9rZ5JAnZzFWnyTdO6Yh0IRwykTY8n2XKeQKza_nUH-ha_oMA6pYsBiB4SmwGnMd3n9zOCQ8uy3-b1lICSG24iJ2tDYLDSedY9L1SOR8I51S9fIXRpdwpbITl2CSQLLnWwemYg708XsIgus9pGAQ-eUlooy2Gg=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7_HfZ3s7JNSVZHyRre7NRKsjrSxxoOJJKp5g97g6hG2bfShkQkWanG8OBYORQ-HQX1r7wzFK5TpsFaVY4qrMwyAG2RjcohY_Jepfn-vFZx9bNNBLO91SAl4jn0bzIirBgq4WypZhO3Kb6jc4RnkQH5uBk-p59q0Oto1Ave7RAqbo_4V_P"
-        },
-        {
-          "title": "juma-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh5FG4N-uRmDpmW-QpXWUdS7BeDFmInseHihy0fav_kQYoxXynr8cI1JEgQoNwkZh1KNyXRDk1C-b7MGDDVSjx4eBDC5rr_KY4PSQg-sbofeOE-AYkov6JxFuwmQ=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjP1whLAsHepeq4fJlEb9DDUcfyJMr0GyH1d89kRL6OFro7yZ_tFwLUfpuLzldfGEe26sr2LHd0uOmwBJSXFrcoQJrBnfPwvTa1EdXzIHOmSLIeaxOz-MSs8829Y8tt6PGFjPKlEONOT1MPJ9jN1mQXiZ-Qohc1iPJYgShcE9g-v2Fwc4="
-        }
-      ],
-      "scrapedAt": "2026-05-29T10:43:12.630Z"
-    },
-    {
       "id": "social-f93b39359c92",
       "title": "Adventsfenster",
       "category": "family",
@@ -815,26 +753,6 @@
         }
       ],
       "scrapedAt": "2026-05-29T10:46:07.560Z"
-    },
-    {
-      "id": "social-f2af159b78e1",
-      "title": "Christkindlimarkt Chur",
-      "category": "markets",
-      "description": "Ein traditioneller Weihnachtsmarkt im Stadtzentrum und der Altstadt von Chur.",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Stadtzentrum – Altstadt",
-      "lat": 46.85,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "christkindlimarkt-chur.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-30T09:12:05.233Z"
     },
     {
       "id": "social-e00bd7c46820",
@@ -1076,26 +994,6 @@
       "scrapedAt": "2026-06-01T12:42:14.728Z"
     },
     {
-      "id": "social-f0fc8bfe5299",
-      "title": "Weihnachtsmarkt Chur",
-      "category": "markets",
-      "description": "Einer der grössten und stimmungsvollsten Weihnachtsmärkte der Schweiz mit rund 160 Marktständen in der festlich beleuchteten Churer Altstadt.",
-      "date": "2026-11-27",
-      "time": "14:00 - 21:00",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Churer Altstadt",
-      "lat": 46.8496,
-      "lng": 9.5297,
-      "image": "",
-      "organizerUrl": "https://weihnachtsmarkt.chur.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-02T11:13:28.038Z"
-    },
-    {
       "id": "social-015d27e5ea43",
       "title": "Weihnachtsmarkt Chur",
       "category": "markets",
@@ -1155,88 +1053,6 @@
         }
       ],
       "scrapedAt": "2026-06-02T11:14:08.037Z"
-    },
-    {
-      "id": "social-d4b6d437eb0c",
-      "title": "Wochenmarkt Trimmis",
-      "category": "markets",
-      "description": "Wochenmarkt mit saisonalen Produkten einheimischer Bauernbetriebe inkl. Sayser Gmüas und Treffpunkt im Kaffeeklatsch.",
-      "date": "2026-11-27",
-      "time": "09:00 - 11:00",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Rathausplatz",
-      "lat": 46.9,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "https://www.trimmis.ch/de/aktuelles/infos-led-dorftafel",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI4u_nlo-BwQvQ001MDhmClHPIxDSdNt488eenPeyHT8l4ycxcWpU9TDSBtEZeD05EP12XIH5MYG3soo4-Pkn9b2-mZBsBZmtaZ5wb6WgIEpbglEulrHCP_DCSbMSXZNt61XTgITJk88iXJiJjL6whVpmwUTjp7S8wTdIbB5uFlbVLOT9phrdhkT_C_CeMaw=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyU10xBQkjG7b58PbfSv8sUhGvg43aw9BUMDAIojXGtHu5aELy2uIE05zzGzUwxRl9Gb40Cudc9pfqEVFVQvtak99LxdPPByFF8s7vxuzhKmBaynjfXb-qSkuxqPb13wXwP9StV2YkidZciDO0CEIs1p6t0wf_9KdGhfASTkRNyrW9UursDXOfJSBbm3vb7w=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMGMdm5xUSMxuDs0jNbZeGj4UXnllWuvsxnN6Gfs_N8eq8e1DAacuJBBLnYkgg5VZnLdzztN2ExhlLK02KTHs2ie9qfHR0I-RVfNBO89ep3GP9LzzOu-rVmswv7JF0wAqz_-BkvTGRscAOh_xidhIfd7NJjgxHMkvMxjXLgbtZD5T4E4euMuCAKB1uz2KmLw=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkw5y1HNN7sLrs4YTgztEkPQuK8OD-vjRKi_u3ZOnqNYXcWwmKFPbTFeqO26Ynix2aOL1uGV6Z6-wxYqo7Kw3UgTnPFWHhQqwfGp0_f8b9DNamHOqSVAJk6LH5TGaUtEYdYFY3nI8wud1F7fKYGvo="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWVRz3RP6U5yVumeY-6t2G344i2hZxCKWRbWo0dlx2BJMJh1yHtViU0Ujr_c9RfCW6QT35If7ZVEAZYCKSVLDaKUNilqVNoWH5oLxuvPA3Rw_fUSyRrZb1lK3_ncKnZa5ddJU_lvDzQ2UPneysyntHlQ0uLllKsTR8ZbllONUNfAbdUFPqIw=="
-        }
-      ],
-      "scrapedAt": "2026-06-02T11:17:46.168Z"
-    },
-    {
-      "id": "social-0bb9d246ba8b",
-      "title": "Adventsverkauf Frauenverein",
-      "category": "markets",
-      "description": "Adventsverkauf des Gemeinnützigen Frauenvereins Trimmis.",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Beim Denner",
-      "lat": 46.9,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "http://www.frauenverein-trimmis.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI4u_nlo-BwQvQ001MDhmClHPIxDSdNt488eenPeyHT8l4ycxcWpU9TDSBtEZeD05EP12XIH5MYG3soo4-Pkn9b2-mZBsBZmtaZ5wb6WgIEpbglEulrHCP_DCSbMSXZNt61XTgITJk88iXJiJjL6whVpmwUTjp7S8wTdIbB5uFlbVLOT9phrdhkT_C_CeMaw=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyU10xBQkjG7b58PbfSv8sUhGvg43aw9BUMDAIojXGtHu5aELy2uIE05zzGzUwxRl9Gb40Cudc9pfqEVFVQvtak99LxdPPByFF8s7vxuzhKmBaynjfXb-qSkuxqPb13wXwP9StV2YkidZciDO0CEIs1p6t0wf_9KdGhfASTkRNyrW9UursDXOfJSBbm3vb7w=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMGMdm5xUSMxuDs0jNbZeGj4UXnllWuvsxnN6Gfs_N8eq8e1DAacuJBBLnYkgg5VZnLdzztN2ExhlLK02KTHs2ie9qfHR0I-RVfNBO89ep3GP9LzzOu-rVmswv7JF0wAqz_-BkvTGRscAOh_xidhIfd7NJjgxHMkvMxjXLgbtZD5T4E4euMuCAKB1uz2KmLw=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkw5y1HNN7sLrs4YTgztEkPQuK8OD-vjRKi_u3ZOnqNYXcWwmKFPbTFeqO26Ynix2aOL1uGV6Z6-wxYqo7Kw3UgTnPFWHhQqwfGp0_f8b9DNamHOqSVAJk6LH5TGaUtEYdYFY3nI8wud1F7fKYGvo="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWVRz3RP6U5yVumeY-6t2G344i2hZxCKWRbWo0dlx2BJMJh1yHtViU0Ujr_c9RfCW6QT35If7ZVEAZYCKSVLDaKUNilqVNoWH5oLxuvPA3Rw_fUSyRrZb1lK3_ncKnZa5ddJU_lvDzQ2UPneysyntHlQ0uLllKsTR8ZbllONUNfAbdUFPqIw=="
-        }
-      ],
-      "scrapedAt": "2026-06-02T11:17:46.168Z"
     },
     {
       "id": "social-700e95017e71",
@@ -2148,46 +1964,6 @@
       "scrapedAt": "2026-06-07T10:07:15.743Z"
     },
     {
-      "id": "social-84320aed6b3a",
-      "title": "Andreas-Markt",
-      "category": "markets",
-      "description": "",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Altstadt Chur",
-      "lat": 46.848,
-      "lng": 9.532,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-08T11:51:07.392Z"
-    },
-    {
-      "id": "social-b24134760329",
-      "title": "Weihnachtsmarkt",
-      "category": "markets",
-      "description": "",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Altstadt Chur",
-      "lat": 46.848,
-      "lng": 9.532,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-08T11:51:07.392Z"
-    },
-    {
       "id": "social-d53d0a64b85e",
       "title": "Christkindlimarkt Chur",
       "category": "markets",
@@ -2532,47 +2308,6 @@
         }
       ],
       "scrapedAt": "2026-06-10T11:03:18.795Z"
-    },
-    {
-      "id": "social-cb49fb4624b6",
-      "title": "Churer Weihnachtsmarkt",
-      "category": "markets",
-      "description": "Der Churer Weihnachtsmarkt zählt zu den grössten und stimmungsvollsten der Schweiz. Rund 160 Marktstände laden in der malerischen und festlich beleuchteten Churer Altstadt dazu ein, sich auf die Weihnachtszeit einzustimmen.",
-      "date": "2026-11-27",
-      "time": "14:00 - 21:00",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Churer Altstadt",
-      "lat": 46.85,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "https://www.chur.graubuenden.ch/de/top-events/weihnachtsmarkt",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1H9_kJudgGfYozwJNZ71LdOL4QXaKexlaej3c0OPUEMHx7qMXdqNQcC4SdHuYkUih1Wsn2Q9aQPuKtQCLfr25O2k7vnHmEQyAimQ9e1rN9lIhqnHbJoOfo4FCKgkdERyRYpCjCEgQIw=="
-        },
-        {
-          "title": "guidle.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0eadrcZBq4xhzQ_yX2vjVd8a84tzsm7adYMjIHJQhEJjZY7ZOShgB5Udjo-QNJfkVfvTHngse1_4N5Apenzc9yYRv8_tlPz_uiB3BmalJxBUYaktUCX_ANAuPN1JBaw8QidSFsF9IqfOg4rLx7j1s14KB8bJ_xr03YlyO0k-4RqY6jIGioLgaiYp2ewKvRy769l2E9xqIxPZNyg2pyM_ce1j0s04paHg2qg=="
-        },
-        {
-          "title": "ticketcorner.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwQMG07FOTtw7ESBe-45vsT1tDt2nSiIvJcBz3KQcyQE8-cvOEXaTFIfyNdWF-nyqIixMNlVR24M2N6ecBIHQ5PeEl1Tza7mO_L57HDlVE7x3BeoSg3n6kUuDDT7K4YnyZP_lt"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnvq5oLKxA6kZaEstftQzibeD6V-9IPGsbwf3Th5IzDVEt0GiopkT1cODrOsDQ45z4n7nOoBxca-SzgTm8neg4I90701DIglvtivYfk1o6re_f5lUQE7IIfpxeJarfNfR17o-37MWpyRg0Gudn0SryBBYv16dmhDPsIhlZy2NTKmneKn4tET2AQ5rd2tARPClMsm26-ZJTsl7YE7ufOnE9ffLTxmZYtm1fog=="
-        },
-        {
-          "title": "kammerphilharmonie.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyKH4x_dIwJokqRaDDxyfIhgsrUYILddYS8yT2pKe08dJbv2dGzSeijYeN4GMO96q9RKwn5KjBZnjY8a8R__7hsNrbzCCmq5lMFWtVaXeBkj1JXhrB0Dl7uMW-Jpo="
-        }
-      ],
-      "scrapedAt": "2026-06-11T11:19:30.840Z"
     },
     {
       "id": "social-a84d21e88039",
@@ -3585,47 +3320,6 @@
       "scrapedAt": "2026-06-15T13:08:52.139Z"
     },
     {
-      "id": "social-cda8b009ca08",
-      "title": "Klausvolleyball Turnier 40 Jahre",
-      "category": "sport",
-      "description": "Volleyball-Turnier.",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Thusis",
-      "lat": 46.69,
-      "lng": 9.44,
-      "image": "",
-      "organizerUrl": "https://www.tvthusis.ch/events/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgn4wJK9kROGIYw9-E30hqtzS5EF24TH4pgmwIHb_9rFSKUoHwjMlKGg7WDr3sRgO8XHMu33tycpwsIbBpKfRJ2muSwtle9_IEdUhckF8STYh5SkdLS17qzSfeOqih2oOOsQRl1k6S-5jiwmtn4idCGcdmxA=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfqYxY7S-p6QbwG9Ae_xhQAexO8qYmZtfRt8RdbdL1rLdyfRTjUaoLixcIHOgYZywYICsyGmtm1tHk5oYYZdAWWJXnLXTbcOQ86aq4RIbjgyEijy3cpu-7u4mwO04DvAqqWlu6fL84qeZsalwx4liYRMT9Kjoac5RcCn4WuhIrGbe5JXBWfwP2LyzRYsEESUjNOmQ2zJ4="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMybWgVELBdayru8QnIqPqSlkOc3suKytzRBbOuyl-HmJufToLcw6_FkeVkOMNpZPUHOgz4BZBevgpVxDxb7l9gAeVyY8KO87zNiFP6HNnjI-FYBf5f8xs7_ma1ik7hsQ0HFIrssSOilWT4hfYkBUM5z5SjgNtgq2o5TUuflRmuHtlp7ntlQ=="
-        },
-        {
-          "title": "kinoraetia.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0AyaMuXwcFgYLf567VGYCG4TSxFUtIqkd3Rl9QLZQFzKp_Q0EOm4Q4DCKBeW0Ug_pjCMqrqTKFSbYOPkEW4JSbYdCIvxZlaSagELiSwwgR08="
-        },
-        {
-          "title": "viamala.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8hhCOeciFefWLzbNyrr6QMj6vP6S11JgYf2_l5oD3Q95YaNmZtb085HyTevQFvxM6qaNpX0LMES89LRectPZxTmiA6-OusM71iqHwJql3yUfdRZhXOPj2xfihcbcPqwb-ajcLEhO4Cu3OqdugFYqfEkQxr7JmYkm5LfDz8d9JuwdqOHmP7QLcaA8jnvrOzDD2Gc8VPZwyH5djlBdg_Q=="
-        }
-      ],
-      "scrapedAt": "2026-06-15T13:10:20.242Z"
-    },
-    {
       "id": "social-71361a770545",
       "title": "Öffentliche Schlachtmärkte Grossvieh",
       "category": "markets",
@@ -3992,47 +3686,6 @@
       "scrapedAt": "2026-06-18T11:18:11.850Z"
     },
     {
-      "id": "social-d392aba70ca0",
-      "title": "Adventswochenende (für Frauen)",
-      "category": "family",
-      "description": "Ein besinnliches Adventswochenende, organisiert vom Kloster Cazis, speziell für Frauen.",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Cazis",
-      "locationName": "Kloster Cazis",
-      "lat": 46.737,
-      "lng": 9.424,
-      "image": "",
-      "organizerUrl": "https://dominikanerinnen-cazis.ch/angebote/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9tGa16To2pQnF8u24xlpzOGTdCjOHJbe2w9tF-ZF5P0izRvTPwp24LmBdBzrFi9ZV4uSfNibo_MKEzf33vzmiXnFi_2iehpcbqsKR4zBripP3mqlBh3ZbA0J_FJsYj-mqrToiVY61NxTbSeEtq93yVWQTmk94MRmysLaglP13J4BY1IPLmtYAcCTJ4A=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGEevdI8cZ7s2Ci09BxLc86CacPXt6WgcpMgYD-ILeRea9agcuy_6G5zfWR_b8MSFaUR5EkXKi_sUXmaIzzzxKOg-aLGRjdQ-yXdGnryL48yw8oPFc3sr2j_Fz_tZfcA59nOeIPAXjPS3DD6RlFh9TaJEZBZN_OehMdad8btoja5xrGIoJhufGZBgZtsJpcqK0"
-        },
-        {
-          "title": "cazis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2kBricpYL6ktDfIbWMIF79e171yuUx9yz-i2l7BPX4MDqeR8OJt0m3JtiGXhpvgt0aWYxGJynffiP7-XtnTohkBkoZfHPfvMp2VBGv5x5Tl-LsJdO_P_rLFVagW8V0OP4Fdu-UuvKYSBwLgvo95-OtHw="
-        },
-        {
-          "title": "graubuendenvieh.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE479Gveh5UHNl1QL94dSERhP_9tPOEdZquYsjjLw2_Z02A3h0AAY7cqiw4WOcPmsoqegDfNUCCY1rb-NtWj-pda51sHjtKz_1NQGIamNWWcPnYApyMom1-lmM55bYBzhDD57U="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRb-pJVrda3GU8L-_nYfB-70QY-yA2J89PFfHaCXCDVqkXJRir0W7TPI81xHhM98e-46Ja1VFkiX3tx8YjZRab0lC6ByREDgIRUtv8Eoj0ADbNewsMR_9kKcruOFgk8HXmt_r2IhyJexUtAaegFuS7TEgRsHTdYqJ04g=="
-        }
-      ],
-      "scrapedAt": "2026-06-18T11:18:11.850Z"
-    },
-    {
       "id": "social-d35f1fec826c",
       "title": "Adventswochenende (für Frauen)",
       "category": "family",
@@ -4154,26 +3807,6 @@
         }
       ],
       "scrapedAt": "2026-06-19T11:25:42.188Z"
-    },
-    {
-      "id": "social-25d58545485e",
-      "title": "Weihnachtsmarkt mit dem Frauenarbeitskreis",
-      "category": "markets",
-      "description": "Weihnachtsmarkt, organisiert vom Frauenarbeitskreis.",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Chur",
-      "lat": 46.85,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-20T09:59:23.049Z"
     },
     {
       "id": "social-816be7a18640",
@@ -5262,47 +4895,6 @@
       "scrapedAt": "2026-07-06T11:28:51.276Z"
     },
     {
-      "id": "social-1846d2095148",
-      "title": "Adventsverkauf Frauenverein Trimmis",
-      "category": "markets",
-      "description": "Verkauf von Adventskränzen und Gestecken durch den Gemeinnützigen Frauenverein Trimmis beim Denner.",
-      "date": "2026-11-27",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Beim Denner",
-      "lat": 46.901,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "http://www.frauenverein-trimmis.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "dorfmarkt-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYFYHv9JEkdQY9NIgUitqOGqczjAm_6Ouc_LBRaqk2kCTXKGFSWcsDNylVR9HaE1o8CBqYs3-hly4D03V8vnQfw_nN9o_Yx449Wo4ibFaJTwWA6ZjTMHJJmCzqyg=="
-        },
-        {
-          "title": "frauenverein-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsM6mnolPIRrSdkEL0gux3F2KNfDGjiux7WiFcjJrwfNYBq5oJ_7LLC3k-f00ORltFTtfoA1wkgnxSoCCeuv4Dv7ApZDp6GoaLUJ49NvbH4MEgziH2hqLTFpDZnJmDFDlYulhta9dZuyLMmZpgxtph4OwPr68f0r3-SHbYj6gPbAMJykK2c41A4byO25V8biDmMioF00vWC7D59j4T5U6Fa7b_8jYts4E-VhjNVWNDgoNwzYk4h5Nyrg6E14kRt3kKxt7GFecymxR5o2BVx7OnzSU="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg6jP9V7Ef7rXMqgwbjlZmeUAWfA3QUvO2K6i9jH96MPub-860ArDZYJGbIe-nk3xQEZKf6-wFhQmbHUQegWwBhueezu0maA4ozutsF1ILYKIhKin0uS4AwWUDQdJePy-37vtuaXA6DL2nQ1MVRJ8="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzlC2_so3bnb9FTuGRE-doMl9SOqnX_3y0KJJnq041k8fSFO3Lmd7SAqhW5rheUUci2GxAFs3xo0AN-cfeTe6SrN5Ss3BGdXODV6DAL21zz13HKHPuSIQrP-B6P4hP8IGngwI="
-        },
-        {
-          "title": "mgtrimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqPIXbCcAb8SpqeC_dEnb2aTLrs9EV2yU1vNHtJQgqLlKdQU-SvQZKR9I75JN5B92x4eV4kg2Z1uRcprbJtKXMAsQqv2wkTD4IT0qQc73-vijXCAUT8rsEQetCsvQ="
-        }
-      ],
-      "scrapedAt": "2026-07-08T09:25:20.855Z"
-    },
-    {
       "id": "social-f4e68efa04a9",
       "title": "Adventssonntag Frauenverein Trimmis",
       "category": "family",
@@ -5342,26 +4934,6 @@
         }
       ],
       "scrapedAt": "2026-07-08T09:25:20.855Z"
-    },
-    {
-      "id": "social-0723a8e0d7eb",
-      "title": "SpiCool Landquart - Eltern-Kind-Treff",
-      "category": "family",
-      "description": "Ungezwungenes Zusammenkommen für Kinder von 0-5 Jahren mit Bezugspersonen zum Spielen, Hüpfen und Austauschen.",
-      "date": "2026-11-27",
-      "time": "09:00 - 11:00",
-      "price": "Kostenfrei",
-      "municipality": "Landquart",
-      "locationName": "Kath. Pfarreizentrum Landquart",
-      "lat": 46.961,
-      "lng": 9.575,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-08T09:32:16.685Z"
     },
     {
       "id": "social-2ce05fee981d",
