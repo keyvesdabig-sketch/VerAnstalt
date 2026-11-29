@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T15:55:02.068Z",
+  "lastUpdated": "2026-11-29T15:57:24.701Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -147,40 +147,6 @@
       "citations": [],
       "scrapedAt": "2026-05-24T14:13:49.600Z",
       "legacyId": "social-1779632029600-Tamins-28"
-    },
-    {
-      "id": "social-149f121b6aeb",
-      "title": "Advent Volleyball Plauschturnier",
-      "category": "sport",
-      "description": "2. Ausgabe des Advent Volleyball Plauschturniers. Weitere Informationen folgen.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Nicht spezifiziert",
-      "municipality": "Landquart",
-      "locationName": "Nicht spezifiziert (Landquart)",
-      "lat": 46.968,
-      "lng": 9.563,
-      "image": "",
-      "organizerUrl": "https://tvlandquart.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "wikipedia.org",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5yhCDTN6cNwoaKFfhC15rTSb3FrITzukvtuS6HHgNjNLXxK8S8Dyi_7MpOhxF5nREUaVG-dSjxtd8ffBC6SP_y8__SaVyuLzgHi6QFFUpdew7zT-PO21nWfyUBmxwNj9kIbl3w_VeiZmFQlT0ag=="
-        },
-        {
-          "title": "wikipedia.org",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYlzsvko8CWiFpTvVcnMMjt08FC3D8WkjuqS8xbN_x2Jb65jzz65UL42C-7V25nvJU_L7Sdw5sByFQUtVgRXdlymeq7k0BD6_A8evuNM-VxF9YfGV23w-HF20aSsPSEWE5xMPXPSqvZ4l3_GIHhXgQsQ=="
-        },
-        {
-          "title": "maptons.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFHeBthQLbsOtLQVVXqc-hYyYxIGUMHDgZEvRByJ24rggbxfyoE46eRKmX-nrED5yepbiquH9_UTDSOYzwPp6JTuu0KbEbVNjU4U2FRoBSPm-yz0pZhU3Fb1yWxPE="
-        }
-      ],
-      "scrapedAt": "2026-05-24T14:18:06.939Z",
-      "legacyId": "social-1779632286939-Landquart-16"
     },
     {
       "id": "social-09ba6c213c56",
@@ -632,47 +598,6 @@
       "scrapedAt": "2026-05-29T10:40:32.074Z"
     },
     {
-      "id": "social-8abf7855f39a",
-      "title": "Weihnachtsmarkt",
-      "category": "markets",
-      "description": "Traditioneller Weihnachtsmarkt im Dorfkern von Domat/Ems mit rund 60 Ausstellern, kulinarischen Leckerbissen, Handwerksarbeiten, Samichlaus, Kinderkarussell und musikalischer Unterhaltung.",
-      "date": "2026-11-28",
-      "time": "14:00 - 20:00",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Dorfkern Domat/Ems",
-      "lat": 46.82,
-      "lng": 9.48,
-      "image": "",
-      "organizerUrl": "https://www.domat-ems.ch/behoerden/annual-events/christmas-market/256",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-rvkoSUplWhPtZb1psCghixsKfxj3IgbOGVvpUoA-pJjQiK__k_dV6SPPEt66nzSqaotnp8UmwAskva7Q1oWzizU9AB4qw8zMQ4K4McPt3ISQuFu7Ta-QuEF35SKnnB7ELqZW848eo-u32bcd"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvIFqXAtD3Br_DrT6IlwXeauthUABjriQgZfQnZFH3XcHXSXLkW4KUw8mUqb3ZXbbg-hVqBXYem318yziSDmrw60LMkirwb031KHsuLoTXsSjktYJ8zA0GdeN0zbDpS9b8wxhFyg=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM-KmZOpBIHkeiya9j0VnfwA-C7ASLUuUw1DH509MXoAshbb13UuywRKKYwKo8Mj1zbbTTqAm3wFQSGxSu5OCMhAhVEQLzFtfYzL86p4sV6jeK_2UqbG7T2Cia4hxtgTGEZghrMb1tBe3apPqtNPAvpGlrfJuxwK5gK9gh_Pz9L9aH6jueuZPN"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe6K09RS1lKTlf9isJPySJjFfHZwHRuuNohu1t-Z3xLz_S3HhdgtYLkTH49-UE-yFZFlTMUGb82_y5HcEwBXl8qSml95tAZFT_EPuzgqd0i0uqt3mv8T9dvW8hXZ1AgzpRobhcrEI7_jgiO3k_AG6oeXtHPgCZnRTqy7lkV7rlwiOVOpeY9QDC1YSBAPQ="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg5I2XqweeWJ3iom89zMs5sFJ1mm55T_RGxzXarWspoFm17i3J1nkXoe2lM_6upMPL5UUChEENKyZM-Eu0M_LgIL_7_I5uJfyqdOK2vPsQogIFlZZyu71g2dbksnamfjCaZM5xSvijCSPlPFLHFKi5z6fM4F78lb1PJPKn7-qCb6iEcC8Gtggc4ShOBTktZOF14cyuFXVI_8d60w=="
-        }
-      ],
-      "scrapedAt": "2026-05-29T10:41:19.744Z"
-    },
-    {
       "id": "social-f93b39359c92",
       "title": "Adventsfenster",
       "category": "family",
@@ -856,26 +781,6 @@
       "scrapedAt": "2026-05-31T09:44:57.714Z"
     },
     {
-      "id": "social-f74507e0f464",
-      "title": "Lotto FCU",
-      "category": "family",
-      "description": "Lotto-Abend, organisiert vom Fussballclub Untervaz.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Untervaz",
-      "locationName": "Mehrzweckhalle Quader",
-      "lat": 46.9,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "https://www.untervaz.ch/anlaesseaktuelles",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-31T09:48:14.343Z"
-    },
-    {
       "id": "social-768619baf248",
       "title": "Chlaushock TV Zizers",
       "category": "family",
@@ -992,26 +897,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-06-01T12:42:14.728Z"
-    },
-    {
-      "id": "social-015d27e5ea43",
-      "title": "Weihnachtsmarkt Chur",
-      "category": "markets",
-      "description": "Einer der grössten und stimmungsvollsten Weihnachtsmärkte der Schweiz mit rund 160 Marktständen in der festlich beleuchteten Churer Altstadt.",
-      "date": "2026-11-28",
-      "time": "11:00 - 19:00",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Churer Altstadt",
-      "lat": 46.8496,
-      "lng": 9.5297,
-      "image": "",
-      "organizerUrl": "https://weihnachtsmarkt.chur.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-02T11:13:28.038Z"
     },
     {
       "id": "social-e5a3b3813aad",
@@ -1424,47 +1309,6 @@
       "scrapedAt": "2026-06-04T10:39:44.339Z"
     },
     {
-      "id": "social-dd8f56533ad5",
-      "title": "Advent Volleyball",
-      "category": "sport",
-      "description": "Zweite Ausgabe des Advents-Volleyball-Plauschturniers.",
-      "date": "2026-11-28",
-      "time": "ab ca. 13:00",
-      "price": "Preis auf Anfrage",
-      "municipality": "Landquart",
-      "locationName": "Dreifachturnhalle beim Sekundarschulhaus",
-      "lat": 46.95,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://www.tvlandquart.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "tvlandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrQ0pzT5oJj_Mb1q4YCXxl2yECcf5jjNONb5Uxjprn9VsUSA_9BETzea5O3ElY8KKjIPHot6ATZ_Fh0ug9LO_DcOMATNX3lb99aN-aRrAoRxCI"
-        },
-        {
-          "title": "landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE74wZi_M_R9-2V1xsGYpZ92xDlx3O6U-ZjSToqDBw6GhDe8R4e0vNqf9xD7tLSK-JzYNIVOZUe6_7bJxM8UMEhnQgtfZ6RNUT00zHJbvJKVZQthernOWdY9sV5ZW8B_OtgWClNcvQw4BUg2kt_lQw6zis="
-        },
-        {
-          "title": "suedostschweiz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHalteigbMefP9BUyooxSX8Kaz9FPGscUtisEhvQRTApOEO5kxpZQjk3AewfW5K8KbMYtuH1YOoc_nFcGTBKDgJFTFhXcijD_ksx5g_ENFdZ_s3lt4nlqtD6oB24OXtkaK3nSUcKzBsylWKXfSgLANE9rvQEk8EgwR7J-yak7UXKax9P4izqC9LSaR7-Su-NsBzOUrnUNgQfdtqTE8diE14U1J_bC9kFQ=="
-        },
-        {
-          "title": "tvlandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYnszPs8t-h4nQB480cGuozYqV2McL355yTGOqU9Hcj_POCRIkwCFsyN6O9j-HZwcUHB5ASZ7VYISZESDbpMKyzhMpUBH__JptYpGZY-6GBswyRTtR5XNHx0bywdTDdsHRpqdOlYyri1XN-BwvzGmR"
-        },
-        {
-          "title": "tvlandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETlYiBCl515V5jMe4RAqAwALhDZLfkBiYAB-MnJNTE7i1tul_djXKmPqrUbSkyRxHYOPGKRTXA1vRY7ceHnJAd2LNAchPskLPEJGgnTWTEr4xyd8T5iNN0SKD74Yj0uzhTRm39vJB2ZBHDgXN4X8rP8QJeJPpZ2hJxqLVDXqeW3XuFHXaELg=="
-        }
-      ],
-      "scrapedAt": "2026-06-04T10:45:35.639Z"
-    },
-    {
       "id": "social-20f93173753a",
       "title": "Soar Joyfully – Concert Featuring Bach Cantatas by the Bach Society of Chur",
       "category": "music",
@@ -1678,47 +1522,6 @@
       "scrapedAt": "2026-06-05T10:49:42.490Z"
     },
     {
-      "id": "social-94a0a95251aa",
-      "title": "Advent Volleyball Plauschturnier TV Landquart",
-      "category": "sport",
-      "description": "Einladung zum 2. Advent Volleyball Plauschturnier. Weitere Informationen werden folgen.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Landquart",
-      "lat": 46.961,
-      "lng": 9.5427,
-      "image": "",
-      "organizerUrl": "https://tvlandquart.ch/anlaesse-tvl/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "seetickets.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5iJ5vQUEUQe3PObpFbO1j0V01v6e7TgZqmwFMG4RNtyy-qjYAJOvMm4IlEx-lt4C22SGHA36MuJIRo5xCpryA4VqHiGe4XBI1GQPg69GmHaOGXkS-7Uq6tUllkeopoj7XhbJ82rG1QaPPIeKwp6yMfnvrYLcgiEQBBPvCPeYU3E2g6Zg="
-        },
-        {
-          "title": "landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGone6sLxHeWkmb236R3ZPjUOcbfgq-52-9E-12OgbqtkRKgl2ngqdcL7FIIlIJhLRmGFC2vR5caGMWAPZ4HP1n8vgPTUsxjgYeebH3YZ1war29NabQGezG7BO_LUH8CCMAukHuzcpCJ4dpSZODQxzirg=="
-        },
-        {
-          "title": "ticketcorner.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNNCQu_5IjarX3-yRIX9xXvOYPtx9x-dWMa5Nv_QDvcz_3N83qfxHobBvmap9A45L4PLyNhTgzzzq0QXgvquuq2PQBlXkRGWLOBMzJbByQg8D8pBA3v0jVWrMItdv02GEGtQuxcoIbfOw0"
-        },
-        {
-          "title": "fclandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYXTeBolopgY_LVUUL8KhCbkGMTO__CrDiaqZmhYwCmjh3Oc6--d-rKV_exRslvChqpLphwDPVzXqCvX3hyXdUo0hGozobPm1SYFVflq8ScwucuPUJVDjpDLmbYRokUxlR9sHZnGUbcQ=="
-        },
-        {
-          "title": "tvlandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV4Ty4Zn1Wy2n6AY71dTxY1Uj4kDkXs6-ztVMbEbPRRC_DAkMDjizryT9rnYNpBlNlmz4dVcM1Vh1xqw-X1tgrZsGFTRwoWz3GhH4s5t9RL18="
-        }
-      ],
-      "scrapedAt": "2026-06-06T09:30:13.512Z"
-    },
-    {
       "id": "social-bead058834e5",
       "title": "Jahresausstellung der Bündner Künstlerinnen und Künstler",
       "category": "stage",
@@ -1903,26 +1706,6 @@
       "scrapedAt": "2026-06-07T10:05:20.402Z"
     },
     {
-      "id": "social-4728acaf1630",
-      "title": "Advent Volleyball TV Landquart",
-      "category": "sport",
-      "description": "Volleyball-Event des TV Landquart im Advent.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Landquart",
-      "lat": 46.953,
-      "lng": 9.534,
-      "image": "",
-      "organizerUrl": "https://tvlandquart.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-07T10:06:04.781Z"
-    },
-    {
       "id": "social-fde9be48fe31",
       "title": "Roger Stein: Alles vor dem Aber…ist egal",
       "category": "stage",
@@ -1962,26 +1745,6 @@
         }
       ],
       "scrapedAt": "2026-06-07T10:07:15.743Z"
-    },
-    {
-      "id": "social-d53d0a64b85e",
-      "title": "Christkindlimarkt Chur",
-      "category": "markets",
-      "description": "",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Stadtzentrum – Altstadt Chur",
-      "lat": 46.848,
-      "lng": 9.532,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-08T11:51:07.392Z"
     },
     {
       "id": "social-afe18ad36381",
@@ -2043,47 +1806,6 @@
         }
       ],
       "scrapedAt": "2026-06-08T11:53:51.962Z"
-    },
-    {
-      "id": "social-2adc5aa6148a",
-      "title": "Andreas-Markt",
-      "category": "markets",
-      "description": "Traditional market in Chur's old town, taking place at the end of November.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Altstadt",
-      "lat": 46.85,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "https://www.chur.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCVm74zXfjXUTHGNPm9ckqztAZYeC9KCDRNlFv48B0ozzSxeHfdwqnTXqS4eRxwclxrbamkBPYV0wJGJLhUp6v7KmbJTpV6a-1xLo6bQaH2fBZCQnYWHKTwZ0Ps500bc5FzrOj_rdHincSRSYxSIY76-0="
-        },
-        {
-          "title": "guidle.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKUvjwAaeZfjgIc40A-esec_9tNM_3L3jIgEr0kXcqhUd-NWHip_fiNaVdkv3G2lp9pe1yR_xwlfN_6K7_qMQhazirGAQnu06do9GWda0KxH8A1jC58fzIBCO2yAJcM7Ohn7BEC0ZQG70="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM3msKLEAVtlFOibH8-i0miDKu1c7cM_86nwZxCpnvw39KT-RvwLmKTe9PAzohbbS4rjxTgBaUZetrqwmubA_JrsmSO0qSCOiL4_nG8_61YfXz4bbrZpXiBd8U1NhDVHk3nDYuWOyiSwTK8Bgc3tBt2VRMnJhx8iz18EJ6_vXIAb6rOO5-mttK95gW138ugur3f8Hw8i40MRcaH1BSPAKo-15m8FdOA7Tcyw=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeABiOz-gfJwZRojtSXYyZwFAydFCtcu5h2IV_A-vSZ_CwCpqN2gWdwWYCKMFWB3nWK1B-MbaYS81VgDvS6ryy1HhthcW89aWU8YKJGEhmGwHU-aCSEpHTQxj-_gpmSSehey3tfWAvsRIJDQCAI1Fi6IFb5FXO4NLScd3anlWEtGTXuQFLKgAttwz4sagkzD2yHnYHJfFCpeyjUgTPL5KdFQ=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe89YrCl5jz5GYer6EhXd5Ss_GyWB4dNEegY7X1aYT0zwygjh6y8ariBbMgBwpnyaSrA0zyRuWyD0mWTmkLbl9A8ljJ0xF0BL-gX7FfkVfq7dq-BWjPBSCLo0qto8-fgGtj2xLBwJA_w=="
-        }
-      ],
-      "scrapedAt": "2026-06-10T10:51:31.446Z"
     },
     {
       "id": "social-d72af3984acc",
@@ -2513,67 +2235,6 @@
         }
       ],
       "scrapedAt": "2026-06-12T10:58:18.374Z"
-    },
-    {
-      "id": "social-ca98ec507530",
-      "title": "Weihnachtsmarkt Domat/Ems",
-      "category": "markets",
-      "description": "Der traditionelle Weihnachtsmarkt findet im Dorfkern statt und bietet kulinarische Leckerbissen, Geschenke und Handwerksarbeiten. Inklusive Samichlaus, Kinderkarussell und musikalischer Unterhaltung.",
-      "date": "2026-11-28",
-      "time": "14:00 - 20:00",
-      "price": "Kostenlos",
-      "municipality": "Domat/Ems",
-      "locationName": "Dorfplatz und Gassen, Domat/Ems",
-      "lat": 46.82,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "https://www.domat-ems.ch/willkommen/jaehrliche-anlaesse/weihnachtsmarkt",
-      "ticketUrl": null,
-      "sourceUrl": "https://www.domat-ems.ch/willkommen/jaehrliche-anlaesse/weihnachtsmarkt",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlpiOA_QJF9phc8R-cZYOr3cpzI0EdO2MnFdVnG7wdd01t9rVnSZqe7NyM8tnSCoa9B4DTAIYjIh9qnvNHcAD2UOmHMopmN6Osd15WlWa5cdep4Kf04Up6sHFXOY0UP4m5oKURiaEjW0225EjCcjU2mq6e5PRAHF0OQn0oA74tFvae3ESyljEylxlw"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEajHGdnr81Fl9zarKz3pNFjlEJHvnaICVmtdYqL8cJRWNJfy-TY27qAheqZNggT9aemQ9OVUeISTBqRRzMYREo9JjYgObeAO3BIq62T5fnSPSNtHWwyQ9fD1UmEwSKoltE9hUZaguIdttkiKiv"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8gvFlRLmNeFI-ENW43N4ZtJBT4icDW_8Gen4dhAXLDgQhjLLe7m1sj5oPiAJuBuo35Ug5ceW33gXkw8odh7HFnVd3xUt5fZq1nGFpDLbk9HgedzCAQNSU9yCriPU7fLx_ME_IiU5z8PMDJjNbEYXuG4i-f3FhsZrQcdnFiGGvfRGCPf3mTBdvGjI6Gdg="
-        },
-        {
-          "title": "gartenatelier.org",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElkfXABTlHifLBTtHd8V_VOjO2rR9D4cbz15G1YPZ7vQXIlcW-2aOfemX204_lMk3reWJA5n8tSSpg4PP_KX1wYzeP6_qKdZ3u0nPGpYxWKMitGw_-xPByinJC_Bj_"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpYHRUl-6gYnRRXSHL3zIAj44EbRkIWiQ_zD4rwpR5fnHdwlnsFM9bDLgKEC7khqflEhft3x__oqWWfXsbCeDqpVIZNileb9jpuqg-CPAZ7fT1bLvZAd_Dc2q33zA-gbZ12NL4tbixHSrP-xpZTg9KLRg="
-        }
-      ],
-      "scrapedAt": "2026-06-12T10:58:52.613Z"
-    },
-    {
-      "id": "social-b7c3c6f47614",
-      "title": "Gospelkonzert des Blue Wonderful Gospelchors",
-      "category": "music",
-      "description": "Ein Gospelkonzert des Blue Wonderful Gospelchors in Zizers.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Zizers",
-      "locationName": "Zizers",
-      "lat": 46.9,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/events/eventsuche/veranstaltungen/?q=Zizers",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-12T11:01:34.672Z"
     },
     {
       "id": "social-475dd0cccc3b",
@@ -3686,47 +3347,6 @@
       "scrapedAt": "2026-06-18T11:18:11.850Z"
     },
     {
-      "id": "social-d35f1fec826c",
-      "title": "Adventswochenende (für Frauen)",
-      "category": "family",
-      "description": "Ein besinnliches Adventswochenende, organisiert vom Kloster Cazis, speziell für Frauen.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Cazis",
-      "locationName": "Kloster Cazis",
-      "lat": 46.737,
-      "lng": 9.424,
-      "image": "",
-      "organizerUrl": "https://dominikanerinnen-cazis.ch/angebote/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9tGa16To2pQnF8u24xlpzOGTdCjOHJbe2w9tF-ZF5P0izRvTPwp24LmBdBzrFi9ZV4uSfNibo_MKEzf33vzmiXnFi_2iehpcbqsKR4zBripP3mqlBh3ZbA0J_FJsYj-mqrToiVY61NxTbSeEtq93yVWQTmk94MRmysLaglP13J4BY1IPLmtYAcCTJ4A=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGEevdI8cZ7s2Ci09BxLc86CacPXt6WgcpMgYD-ILeRea9agcuy_6G5zfWR_b8MSFaUR5EkXKi_sUXmaIzzzxKOg-aLGRjdQ-yXdGnryL48yw8oPFc3sr2j_Fz_tZfcA59nOeIPAXjPS3DD6RlFh9TaJEZBZN_OehMdad8btoja5xrGIoJhufGZBgZtsJpcqK0"
-        },
-        {
-          "title": "cazis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2kBricpYL6ktDfIbWMIF79e171yuUx9yz-i2l7BPX4MDqeR8OJt0m3JtiGXhpvgt0aWYxGJynffiP7-XtnTohkBkoZfHPfvMp2VBGv5x5Tl-LsJdO_P_rLFVagW8V0OP4Fdu-UuvKYSBwLgvo95-OtHw="
-        },
-        {
-          "title": "graubuendenvieh.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE479Gveh5UHNl1QL94dSERhP_9tPOEdZquYsjjLw2_Z02A3h0AAY7cqiw4WOcPmsoqegDfNUCCY1rb-NtWj-pda51sHjtKz_1NQGIamNWWcPnYApyMom1-lmM55bYBzhDD57U="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRb-pJVrda3GU8L-_nYfB-70QY-yA2J89PFfHaCXCDVqkXJRir0W7TPI81xHhM98e-46Ja1VFkiX3tx8YjZRab0lC6ByREDgIRUtv8Eoj0ADbNewsMR_9kKcruOFgk8HXmt_r2IhyJexUtAaegFuS7TEgRsHTdYqJ04g=="
-        }
-      ],
-      "scrapedAt": "2026-06-18T11:18:11.850Z"
-    },
-    {
       "id": "social-c3de3f9010a4",
       "title": "Adventswochenende (für Frauen)",
       "category": "family",
@@ -4108,47 +3728,6 @@
       "scrapedAt": "2026-07-01T10:39:34.006Z"
     },
     {
-      "id": "social-97fdda58d16d",
-      "title": "MZH Adventsanlass Senioren FV",
-      "category": "family",
-      "description": "Adventsanlass für Senioren, organisiert vom Frauenverein.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Mehrzweckhalle Trimmis",
-      "lat": 46.883,
-      "lng": 9.533,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC9RG_pLzLwFlyB0W7H8eIvNHiHe3wFqbo5UgbGPbXZ3AbjBSFKXIeM0YlWrI_3YbiMp07Bkcie89JNoSSnG_fMWIL0KROYBeR3zUejLK3d7Xx7pIUJffygfUMDULdM8XmJWN96a8mEnstsKeqEpk="
-        },
-        {
-          "title": "juma-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJn-8u_RUGIxuwgDD2-4YV8I74ooSMrBe16n9HxnEEiUlPFd-ur6xZG84XibSAzyxc3IO_t1jjhmYnXMfNYw0nEUMX891bDqFG5hnaqzaJaB7ZB0QaXSS9V_zFyjI="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSyici6klTFGnkCXm1FN9J0T_L8JrcwW8Qdm_C_eQ7wu9W3owryiRst_a6U3TGEk_daQ1D5EN_VjDzCph-d7NAgd8UJwtyHm0yRt4kRT9hVEDjszTecdyZFPSH9zJCzKQV4ThTfJ9p_5KIini63qQwN8dMsJGLjQVP73WbFChiBvRO9K_pVQ=="
-        },
-        {
-          "title": "frauenverein-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbLBMq2fVlRsWZA8yUKYvC9d71laqxoVyuDzdHXch6hUn9mpg7XsYSqbSbpnuo07P9mozVu4xAIoehkK95blOWO9Y38DGqeXTTwVHCNG3Vbnbj5rBvzZLaSUtiBnlWvRPhpK3N3mY-8FskzeY1bXy6d5G2TChrsRdDnVKJXLDou1V217lg9Lk5FtO0n2vXLt3oUmcc9Rrf-HhcVFVc6PipoPAQaua3KOfTFI9v5vGiDHVM5PwtxMwu5OmRsT6xhUUJV0XZlrqOx_eYcrt2Lg5KpRQ="
-        },
-        {
-          "title": "frauenverein-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_Qic87_LJbd5cxGRTZ0nvSJM6TCgLPu917TKOofEafqvo-_aB4I5Wo36yL8e3Q1OpehXM04n-OxZh9ydyJwoOak1lX4IWj-rhBjT5HCZ3u1Q0JYI11Uo29UeV15yRrw=="
-        }
-      ],
-      "scrapedAt": "2026-07-01T10:42:11.569Z"
-    },
-    {
       "id": "social-8a8309335f8b",
       "title": "Filmlesezirkel",
       "category": "family",
@@ -4453,26 +4032,6 @@
       "scrapedAt": "2026-07-03T09:51:41.709Z"
     },
     {
-      "id": "social-ed28eba90b0b",
-      "title": "Traditioneller Weihnachtsmarkt Domat/Ems",
-      "category": "markets",
-      "description": "Traditioneller Weihnachtsmarkt im Dorfkern mit Ständen, Glühwein, Spezialitäten, Samichlaus und Kinderkarussell.",
-      "date": "2026-11-28",
-      "time": "14:00 - 20:00",
-      "price": "Eintritt frei",
-      "municipality": "Domat/Ems",
-      "locationName": "Dorfkern Domat/Ems",
-      "lat": 46.83,
-      "lng": 9.49,
-      "image": "",
-      "organizerUrl": "https://www.domat-ems.ch/de/willkommen/jaehrliche-anlaesse/weihnachtsmarkt.html",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-03T09:52:27.576Z"
-    },
-    {
       "id": "social-b166e7097015",
       "title": "Adventskonzert mit Chor viril Domat",
       "category": "music",
@@ -4491,47 +4050,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-03T09:52:27.576Z"
-    },
-    {
-      "id": "social-656c0cd153ff",
-      "title": "Adventsanlass Senioren",
-      "category": "family",
-      "description": "Ein Adventsanlass für Senioren, organisiert vom Frauenverein Trimmis.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Mehrzweckhalle (MZH)",
-      "lat": 46.89,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "http://www.frauenverein-trimmis.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFULnNYRgUfv1NUdTiHwN3D9xjCiwCDcKHEbfpEHfrmU-A_WItMq8RR2TPS5ux5Z8gInDhcoMZ9U3ZFBtt4JWZhkPjJLinyW1oM_CH2AUsW3dc0nzB8XC72_nkZ2WC38QBgo3zgesDjyP-LkmQCVA=="
-        },
-        {
-          "title": "juma-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2aS4yssW7IaCkBylMeWfidhldLDXEl8v3HQ-QaqB0Sxb7gtxnm85qxETFGwJQIFV_FUFw9WJUWf1P1cGoZGY7mhc3wxN4_wUePkphcO4EzXN1Xf5FIhxOhidu4g=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhfSHl1Xg0w-8XNhb3XlbyyRqlSKDCiUzCTbLIkmWHqaQfUjlVecsHKqTha23g2gZSjg_B7UxpYBvbRAX0QhH-PXcUZEXRcUhpIgAlIalMzp1dg_ya9BFClha5d4E3MuqhtK9i0kfmujLk-RepByhWhVwa51IHPjxmSg5lGReXiCX1vuSy"
-        },
-        {
-          "title": "frauenverein-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy0i8V5FKWJMZvQAgHumF6MyxlpHeiocrwCRfHMXsdG3ps6aC8LX1tq1ajXrNTMQyS7570xDes1i0fwPictuyUS1XGS0JBFDPDjx_QAKjeCWfy84GjaPcVpuiVDHhCtedzw45GDsUvfocpWCjYkYLOqeUVILhH99n2MJUC78ndwzCHCkotiO2nME-cmhMNdI_wvJoDnPq8EcI1wtlYnu6O2UMjOWTzgP-F9C126BMs0Ar-BgvPMdPxR8RlrWh3Pm9-k4fV1YPb-liVHbV6F-5wgw=="
-        },
-        {
-          "title": "dorfmarkt-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzHjyPk6TytylMn6upNmA2CuQXheP2IID2f6aSba5ubn8Mh14TMnI4RNU3SqsBF8RLJQf_P4mafu4CnpLD4Jo2MF5dd42Zh3f854Ie7ghHpZ1VxLl4ZPY9-qRB"
-        }
-      ],
-      "scrapedAt": "2026-07-03T09:54:13.526Z"
     },
     {
       "id": "social-e44e6ca0f776",
@@ -4974,67 +4492,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-08T09:32:16.685Z"
-    },
-    {
-      "id": "social-c20c8dbfc17c",
-      "title": "Adventsanlass Senioren FV",
-      "category": "family",
-      "description": "Adventsanlass für Senioren, organisiert vom Frauenverein Trimmis.",
-      "date": "2026-11-28",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Mehrzweckhalle",
-      "lat": 46.892,
-      "lng": 9.549,
-      "image": "",
-      "organizerUrl": "https://www.trimmis.ch/wc-anlagen-mzh",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-09T10:22:43.625Z"
-    },
-    {
-      "id": "social-3109c6a6d0c2",
-      "title": "Christchindlimarkt 2026",
-      "category": "markets",
-      "description": "Der Christchindlimarkt in Malans.",
-      "date": "2026-11-28",
-      "time": "14:00",
-      "price": "Keine Angabe",
-      "municipality": "Malans",
-      "locationName": "Malans",
-      "lat": 46.96,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "malans.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOh-4bmAkHmzVLI40ngGY4_nS9cXgceyC6R4ti5aTBlgcRPwYB1IEdoLciXhg9aD7vNoVfCap8plbitDn0HLUYI-JhLOmmqj5QyXt531R1Mf5uLrDMX1iVQE2n12Qup8s="
-        },
-        {
-          "title": "malans.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGR4n2x0K19UpNrKScZPwjXMYJ-7V-Cid2wB60kv-wM_FrPwLgaKn5ZnA1FuOGHB4UjORvwFQnnCHIgsri-6u-F6gGLevdx5lTvJ78NMPm0C6ESY4oKl2UXGhA4v2LzwPZNWvMoF-G4r8dO6SwGzz1_fybItyJivgl7rW37Xbxt8EXpvfJ2Jng"
-        },
-        {
-          "title": "malans.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrp2ij78_jvif_v1y-Uwq3cWHAoFpvXOjtzAsWCqnf_soyNufsr7hgu7yZyGzQoLPQyHHQX8YHnRBRncPf5-2Ct4O_aCNTGJIcampgnSHuIXDugwFKZYCTOJe22tgINeg_uCJZd7fPrX9rjQU5Bm3t3BtYN5J_H-BXlgSTlBrUzzaj3uJVc5dW"
-        },
-        {
-          "title": "malans.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLso26Ni66a-32NyFEB-eAeqrPcQVNS7D3gSYuF6GrwZUimHO8YbdL6092fkMJ1f4hjpwfJXUf9dGxlgr1xchG5rb_FNu0HlvbuyG1IBiRLR0hnyUnyz_W6Om5NKS-30zoq78dm_VcTcS7oM1oLcrIZkSe6pn2_tMbcOghMCyKBBeU_yPJShCt"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7xyKXPR6Vca3tdo8TVOfJiJrgbuscg0KOeQR27EVefsvZFaFB867B-gAEabqSnIwDyeQd1-9A5y3yJsrBX51G4baEf3yUr4TWqrohmKyNhspaRaNszNCLljOTYi8xS_QgbC_AsHMmxz5IcZaxFxT8XJpMWm5Az-b78kU5N-aBwROD4Ry8uzIKxFZ25Q6xnM8xIOJqcusCzQNQ3H4="
-        }
-      ],
-      "scrapedAt": "2026-07-09T10:27:12.223Z"
     },
     {
       "id": "social-e9a2ed8d88b9",
@@ -5624,26 +5081,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-15T09:06:57.482Z"
-    },
-    {
-      "id": "social-d58e7f8e339a",
-      "title": "Emser Weihnachtsmarkt",
-      "category": "markets",
-      "description": "Traditioneller Weihnachtsmarkt im Dorfzentrum von Domat/Ems mit zahlreichen Ausstellern, kulinarischen Spezialitäten, Handwerk, Samichlaus und Musik.",
-      "date": "2026-11-28",
-      "time": "14:00 - 20:00",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Dorfzentrum Domat/Ems",
-      "lat": 46.834,
-      "lng": 9.471,
-      "image": "",
-      "organizerUrl": "https://www.weihnachtsmarkt-domat-ems.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-15T09:07:46.458Z"
     },
     {
       "id": "social-3ebf0f461850",
