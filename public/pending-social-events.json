@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:57:24.701Z",
+  "lastUpdated": "2026-11-30T19:51:52.918Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -42,27 +42,6 @@
       ],
       "scrapedAt": "2026-05-24T14:10:44.547Z",
       "legacyId": "social-1779631844547-DomatEms-13"
-    },
-    {
-      "id": "social-c3df417cbe49",
-      "title": "Adventssonntag",
-      "category": "family",
-      "description": "Adventssonntag in der Mehrzweckhalle, organisiert vom Gemeinnützigen Frauenverein Trimmis.",
-      "date": "2026-11-29",
-      "time": "14:00 - 17:00",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Mehrzweckhalle",
-      "lat": 46.892,
-      "lng": 9.547,
-      "image": "",
-      "organizerUrl": "http://www.frauenverein-trimmis.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-24T14:12:07.899Z",
-      "legacyId": "social-1779631927899-Trimmis-10"
     },
     {
       "id": "social-1466eb804f02",
@@ -475,47 +454,6 @@
       "scrapedAt": "2026-05-28T10:56:11.980Z"
     },
     {
-      "id": "social-fdd31d8d36a1",
-      "title": "Schwingt freudig euch empor – Konzert",
-      "category": "music",
-      "description": "Not detailed.",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Thusis",
-      "lat": 46.6833,
-      "lng": 9.4333,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/events/veranstaltungskalender/veranstaltung-412211910-thusis/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "viamala.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_7F4o4cGg09_S_yMnvhtrWqeWAO09mCOEhbmvgE2n0rS_snJL21cooGaqGqUOc3-tO1gZjkBOXsV4FTQUeO7pzsvPwYXq1BDw_X674a1QFUoHclqGyYbyQXXWlbdcY31OtwoTT0Ak7bmrjdxJJs5aHiBM6hyNdCGMjMCeVjdwdb_AMpbg-Yi2tnA9iGTQ"
-        },
-        {
-          "title": "thusis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4JEGlWBNBrStMqSuG0CjZ3_p6cMiDv6O3ih-P8-Xx0JDWTXFP1PTCeAOV8cQNwaJB8MdpeYB1NQZ8wmMpVQsXCwM23fD2gGbDsXXnzGV1-9e1TwbACV4Ec5rE7rtc-FEhKFLn4cCu8Id_iqTOLaQ6-U3KgJPaglo6761n"
-        },
-        {
-          "title": "thusis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC_BkWKayHRwRKnQ1Q21VukPRBuhFQn0WHzA5oK0tvzPBYrXz87T0pCZOBS7wJkkTHhsiLTmm1cHFfW7xt8F_NUUAiGW9yCLFPLi5OJw=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8Pz_C3URWq23104VgquThYt7CYZ4XPRYHJu0n9HOpqe-ZWyJcFED6njfbgjs9AYWcQU12yt3cfesZRhtHXGTkMZahcKZzi1DhX3BOIuOTurKr41O0Hznq_9z6fLbQp0-P1nt_tyfAtC2z4NB_jvujMJGveQobkq5DepCWYotECrUiaQrADxZc4PqoW1OMHsAQN038_iQ="
-        },
-        {
-          "title": "viamala.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwdTlp4Ymn37O1Ao881uJSAtv43HUWCTMD4pmipZxMw7PO2HVpJK7g6RKnn5gf6rxzoOyEHHhOtdBxqFxN_fH6fx9RHi38qjbdCqA4b3WKz3OlNbcapLU_Xisgnw1-0Wcv6SUUJa_G66dMReoOtThWglG9puAXAc_ZqmXGWUKDWq_QfIViWlOuec7SwDIy"
-        }
-      ],
-      "scrapedAt": "2026-05-28T10:57:39.240Z"
-    },
-    {
       "id": "social-d3d6187bdcb8",
       "title": "I QUATTRO \"SWISSMAS\" - Die grosse Schweizer Weihnachtstournee 2026",
       "category": "music",
@@ -680,26 +618,6 @@
       "scrapedAt": "2026-05-29T10:46:07.560Z"
     },
     {
-      "id": "social-e00bd7c46820",
-      "title": "Einzug des Nikolaus",
-      "category": "family",
-      "description": "Der traditionelle Einzug des Nikolaus in der Churer Altstadt.",
-      "date": "2026-11-29",
-      "time": "17:00 - ",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Altstadt/Arcas",
-      "lat": 46.85,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-30T09:12:05.233Z"
-    },
-    {
       "id": "social-0f300353a459",
       "title": "Steffali-Ball",
       "category": "stage",
@@ -801,47 +719,6 @@
       "scrapedAt": "2026-05-31T09:48:47.075Z"
     },
     {
-      "id": "social-213f9983d140",
-      "title": "Schwingt freudig euch empor – Konzert mit Bachkantaten",
-      "category": "music",
-      "description": "Konzert mit Bachkantaten des Bach-Vereins Chur.",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Thusis",
-      "lat": 46.68,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/events/schwingt-freudig-euch-empor-konzert-mit-bachkantaten-bach-verein-chur-thusis/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "viamala.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxVXCcsFekaI0Wyfiw2dersnHjjqMKMpXDeR2gISMU_LTRAW8w04tL0Z1HUhFu6EaUSKgoThO_byUSlQd3dGbwoVbLcIGr2tB5CiqW-hdHGMd1kAA66kCHcpZvo2e66Ep0ZUpiPaRdwF8BioO28M--3pp9Cc0ckIHYUim_Vp1WQDpxH_v1nfmu5Q-h9kgN"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF5YbExJT9gNPE6-eOemgnPkAM0yGcOQ_cqih3odJ7Z18ojuyAMwXH-prkQ1burDgRYAos0_CN1l12jQiyUP3v3YJp7mq2DQF7_LdvO7oM-tCWeyZrIm9-6dvCVgbzGxai3dRPpby6yl_2Mx7ouRX5sqKLVTznNmbFXFsYsfismGktg6pagGXBBOdInbXYvz_Q8lxH24Y="
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk7ApVxR_pw4f9Bdf-y5dMowiFFehc8I1cHULfrgPm5y6GJdL66Ry3NsFzZMKf5rQiUvufWJL8u70WOe2i-gBa0d5aQb4pR_myIkjVCmt7K9Fl-7G1PX1h7Bdft5W0jFebUsnveg5eO2W1_jTd-L-k8pwpDQ=="
-        },
-        {
-          "title": "naturpark-beverin.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbRBMdvlTzJG138WjElW_bmI5QSRmwbDBIK7JruTMzQ0xfxWyAnqt_mgGB7cot22UHXREVh5_0e0KTz_WlbBeqaFJh--SaK_TwZsCG7wkIOn8Ok0mv7auc24m18cKw7l8wQSdAocq26IF0JDnTGNQTfSQOxhg5DEBBK304iUA5FakzU9xhw8SF11AGGJzmEpUCMDm7vX8ZEXzO-QA="
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDdJZCpQ_qjxmDIIuU4-aSqCF4uigo7fBD4A17GojuOZQFuCB0g9uDqhq29gpFUopYS7i-pnAZEdudBZ0gojbx8GNmTtBTGwmhTWryjFg1QGYaGmR8idVUB60kWCRhSkzgHKrhgUDA8mOsjKMLdHsXOVuzM4sSxtcrcWkNeRZVInKo7ANIJ6aWR2wAE0dm3rCugDTTAwHfs345GGpt86rwZHUm"
-        }
-      ],
-      "scrapedAt": "2026-05-31T09:55:09.510Z"
-    },
-    {
       "id": "social-15f1168ad873",
       "title": "Adventsfenster",
       "category": "family",
@@ -877,108 +754,6 @@
         }
       ],
       "scrapedAt": "2026-06-01T12:41:25.243Z"
-    },
-    {
-      "id": "social-1a54fb8b2256",
-      "title": "Schwingt freudig euch empor – Konzert mit Bachkantaten Bach-Verein Chur",
-      "category": "music",
-      "description": "Konzert mit Bachkantaten des Bach-Vereins Chur.",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Thusis",
-      "lat": 46.68,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/event/schwingt-freudig-euch-empor-konzert-mit-bachkantaten-bach-verein-chur-thusis/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-01T12:42:14.728Z"
-    },
-    {
-      "id": "social-e5a3b3813aad",
-      "title": "Weihnachtsmarkt Domat/Ems",
-      "category": "markets",
-      "description": "Traditioneller Weihnachtsmarkt mit rund 60 Ausstellern, kulinarischen Leckerbissen, individuellen Geschenken, Handwerksarbeiten, Samichlaus, Kinderkarussell und musikalischer Unterhaltung.",
-      "date": "2026-11-29",
-      "time": "14:00 - 20:00",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Dorfplatz und Gassen von Domat/Ems",
-      "lat": 46.82,
-      "lng": 9.49,
-      "image": "",
-      "organizerUrl": "www.domat-ems.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPqC_RdakFalW8H8lI0jnha9YpEmeDZOkfwXSQXYVWgwGEw0OhRZjTCTZToRbrzSfTs9Va4hGSl0F6rrXqYmDllQlma4fpIy-Ty4nZwE4i0jSAvjN97QGgVwe8P1O-wCCofhV-YTwniwStsgZdFOzPEh7STUXhB_DJrtaG3GhGJFtW0phxOMFIKvNUuGPPky51tSwpJ-M8ECbWRgfYT4DQNINizwvbq_ucdhXMmRjkf_ON"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPB4vNID4NQmqQCSSpTQd3i-ucUhhWhHDEt364STB1UZAYxCOuLNlkDDpg3kg4d1vyKhoo6i220pQVYrdIBz_lyJrG7kRKLGqhTzkmho-lkh8JNj9Y1YyWZvR2E2LclKndML72kfUs7aWX6M4="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbZT-_D6xkCVzQQ9jupG6krqFyBCiKgrodILP-xg_mP23T7yr8EszbAW5DlZ4v3FmTxfqm7Q_MUvr_ujJ4VZSWGXMaSB5zFOjTzGg8HxY8V5MoSFoMtXMNzrxN0Kje1cIAqw_Vi9ege7Ng6eS-Gy4xpxfeDyhXn5Pl_0UOjU9LzmwFoHEQeNFFMZbN6SIfvaNlWCDcREEge1x8BrsvSXgm5_0r"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJZWeheXz6IDNQHMc3U2V1X8IMcEgDYqcSXp3FcVWTB_39KT3Ix3vBuym7eK2RjI0NpgX0dd-WjRlzbcRhHWT6VBVxLRie1uV23vhv_4JBlmoknCu9HjoX1DFM66BbtkE0cr4Yj_M1NVhA_yo="
-        },
-        {
-          "title": "gartenatelier.org",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9EBD6BpNjse54dH_eboPip013Tf7wt2rQLeKeDRZaW3LG0T0uHLXLI7adgOnQ0carfyH0_X5lIAuutAXt8kYcA97GQiY8Dwfk16NZw4czM_W7O72-bsQuPulwtCQ="
-        }
-      ],
-      "scrapedAt": "2026-06-02T11:14:08.037Z"
-    },
-    {
-      "id": "social-700e95017e71",
-      "title": "Adventssonntag Frauenverein",
-      "category": "family",
-      "description": "Adventssonntag-Veranstaltung des Gemeinnützigen Frauenvereins Trimmis.",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Mehrzweckhalle",
-      "lat": 46.9,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "http://www.frauenverein-trimmis.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI4u_nlo-BwQvQ001MDhmClHPIxDSdNt488eenPeyHT8l4ycxcWpU9TDSBtEZeD05EP12XIH5MYG3soo4-Pkn9b2-mZBsBZmtaZ5wb6WgIEpbglEulrHCP_DCSbMSXZNt61XTgITJk88iXJiJjL6whVpmwUTjp7S8wTdIbB5uFlbVLOT9phrdhkT_C_CeMaw=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyU10xBQkjG7b58PbfSv8sUhGvg43aw9BUMDAIojXGtHu5aELy2uIE05zzGzUwxRl9Gb40Cudc9pfqEVFVQvtak99LxdPPByFF8s7vxuzhKmBaynjfXb-qSkuxqPb13wXwP9StV2YkidZciDO0CEIs1p6t0wf_9KdGhfASTkRNyrW9UursDXOfJSBbm3vb7w=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMGMdm5xUSMxuDs0jNbZeGj4UXnllWuvsxnN6Gfs_N8eq8e1DAacuJBBLnYkgg5VZnLdzztN2ExhlLK02KTHs2ie9qfHR0I-RVfNBO89ep3GP9LzzOu-rVmswv7JF0wAqz_-BkvTGRscAOh_xidhIfd7NJjgxHMkvMxjXLgbtZD5T4E4euMuCAKB1uz2KmLw=="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkw5y1HNN7sLrs4YTgztEkPQuK8OD-vjRKi_u3ZOnqNYXcWwmKFPbTFeqO26Ynix2aOL1uGV6Z6-wxYqo7Kw3UgTnPFWHhQqwfGp0_f8b9DNamHOqSVAJk6LH5TGaUtEYdYFY3nI8wud1F7fKYGvo="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWVRz3RP6U5yVumeY-6t2G344i2hZxCKWRbWo0dlx2BJMJh1yHtViU0Ujr_c9RfCW6QT35If7ZVEAZYCKSVLDaKUNilqVNoWH5oLxuvPA3Rw_fUSyRrZb1lK3_ncKnZa5ddJU_lvDzQ2UPneysyntHlQ0uLllKsTR8ZbllONUNfAbdUFPqIw=="
-        }
-      ],
-      "scrapedAt": "2026-06-02T11:17:46.168Z"
     },
     {
       "id": "social-4400dfab9a47",
@@ -1307,47 +1082,6 @@
         }
       ],
       "scrapedAt": "2026-06-04T10:39:44.339Z"
-    },
-    {
-      "id": "social-20f93173753a",
-      "title": "Soar Joyfully – Concert Featuring Bach Cantatas by the Bach Society of Chur",
-      "category": "music",
-      "description": "Konzert mit Bach-Kantaten der Bachgesellschaft Chur.",
-      "date": "2026-11-29",
-      "time": "17:00",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Catholic Church, Thusis",
-      "lat": 46.684,
-      "lng": 9.423,
-      "image": "",
-      "organizerUrl": "https://www.viamala.ch/en/events/soar-joyfully-concert-featuring-bach-cantatas-by-the-bach-society-of-chur-thusis-nov-29-2026",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "viamala.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX9wNH9_wt4Bq0__ikiCbNkZ7pgFovBEaXbXu9SHKCHeqnn4yLs5uwn_Inttbb0hZB7vbN7Nza1qWFYx8iPU8TB2Ueh7MziRadXEN2ZIeVZSLxYzUVMNqWlSGOnXu55dlXU3C9YssMkFLLn9-55PTuwAzE4NdB1AREQARZCI_vL8oBkZRcsD5ZXmHqf_3qLQ=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUpTw14uz0rgNUpkPLnaFSGhjXMslw-Mjzvfb96Ha9bjL50bNKjVyzkwZHAqfE-4jHdWCzKnCMJfBTFDqxwdDwr2cW0lNAGK7ngshyZ-COWrjTr4HqZNnVCL3rBI_wKPGdpNqpANpnusZRyU4mH9MLRpVPPIcWm_FRIg=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErkNn24EvDNOuKxwU0mINkrDwhcPSYl8duMtbmA3LC1vE4jDRd75ClFRfBDiKWb5gxLGDChV--b8U_vlN35y5WlozdWWBy5WtwhGQa9jUgzrNkYA57ilwqEm1LDwoP154OO5DTNHlMKMINMzpmmqiE4sv5o1BUjik2B7H-3kHtzPLX-ECtqBGBIIcjIRsl6RpWn9TtqHU="
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1Is44fXT6Y5xIiBY49w4gMTVGrg963o6JHLSz9fR1-Tf73DJePftb0VHPp-wg4xC_H-CXkd035AMGDLAdTlXsVH04pRKSnVrmggYcBgZie6I5x1pk0EuXDR9w4wWd9mSM46_zQQmHHUou6k92Ra3_NLcksg=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEiCCvb-LEyPAOuoyEaxgaVf8t8-PRCAjeI-K9OtTzabGMXuAX7h3b1mAdFe72HhVvC7VgnbuQaH3hjvs9qXXp5hhAw8Tg7n7yl0GK4q9HSHLWZxcDJZEtEIy5n9UhpHJ0A8OSCAkWXG9RCtqEbxiq2g9MagRcDIEA-uiJnA7c_nctA0FOPbgMX70_KDZz"
-        }
-      ],
-      "scrapedAt": "2026-06-04T10:46:28.558Z"
     },
     {
       "id": "social-69c4952a7371",
@@ -1847,26 +1581,6 @@
         }
       ],
       "scrapedAt": "2026-06-10T10:51:31.446Z"
-    },
-    {
-      "id": "social-5129c9afb79d",
-      "title": "Lichterwald",
-      "category": "family",
-      "description": "Ein festlicher \"Wald der Lichter\" in Domat/Ems.",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Domat/Ems",
-      "lat": 46.828,
-      "lng": 9.502,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/events/veranstaltungen/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-10T10:52:25.650Z"
     },
     {
       "id": "social-0f1f1e42e57b",
@@ -3347,47 +3061,6 @@
       "scrapedAt": "2026-06-18T11:18:11.850Z"
     },
     {
-      "id": "social-c3de3f9010a4",
-      "title": "Adventswochenende (für Frauen)",
-      "category": "family",
-      "description": "Ein besinnliches Adventswochenende, organisiert vom Kloster Cazis, speziell für Frauen.",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Cazis",
-      "locationName": "Kloster Cazis",
-      "lat": 46.737,
-      "lng": 9.424,
-      "image": "",
-      "organizerUrl": "https://dominikanerinnen-cazis.ch/angebote/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9tGa16To2pQnF8u24xlpzOGTdCjOHJbe2w9tF-ZF5P0izRvTPwp24LmBdBzrFi9ZV4uSfNibo_MKEzf33vzmiXnFi_2iehpcbqsKR4zBripP3mqlBh3ZbA0J_FJsYj-mqrToiVY61NxTbSeEtq93yVWQTmk94MRmysLaglP13J4BY1IPLmtYAcCTJ4A=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGEevdI8cZ7s2Ci09BxLc86CacPXt6WgcpMgYD-ILeRea9agcuy_6G5zfWR_b8MSFaUR5EkXKi_sUXmaIzzzxKOg-aLGRjdQ-yXdGnryL48yw8oPFc3sr2j_Fz_tZfcA59nOeIPAXjPS3DD6RlFh9TaJEZBZN_OehMdad8btoja5xrGIoJhufGZBgZtsJpcqK0"
-        },
-        {
-          "title": "cazis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2kBricpYL6ktDfIbWMIF79e171yuUx9yz-i2l7BPX4MDqeR8OJt0m3JtiGXhpvgt0aWYxGJynffiP7-XtnTohkBkoZfHPfvMp2VBGv5x5Tl-LsJdO_P_rLFVagW8V0OP4Fdu-UuvKYSBwLgvo95-OtHw="
-        },
-        {
-          "title": "graubuendenvieh.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE479Gveh5UHNl1QL94dSERhP_9tPOEdZquYsjjLw2_Z02A3h0AAY7cqiw4WOcPmsoqegDfNUCCY1rb-NtWj-pda51sHjtKz_1NQGIamNWWcPnYApyMom1-lmM55bYBzhDD57U="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRb-pJVrda3GU8L-_nYfB-70QY-yA2J89PFfHaCXCDVqkXJRir0W7TPI81xHhM98e-46Ja1VFkiX3tx8YjZRab0lC6ByREDgIRUtv8Eoj0ADbNewsMR_9kKcruOFgk8HXmt_r2IhyJexUtAaegFuS7TEgRsHTdYqJ04g=="
-        }
-      ],
-      "scrapedAt": "2026-06-18T11:18:11.850Z"
-    },
-    {
       "id": "social-b4dd89fbef97",
       "title": "Adventsfenster LandquartKultur",
       "category": "family",
@@ -3427,26 +3100,6 @@
         }
       ],
       "scrapedAt": "2026-06-19T11:25:42.188Z"
-    },
-    {
-      "id": "social-816be7a18640",
-      "title": "Schwingt freudig euch empor",
-      "category": "music",
-      "description": "",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Thusis",
-      "lat": 46.726,
-      "lng": 9.408,
-      "image": "",
-      "organizerUrl": "https://www.schweiztourismus.ch/veranstaltungen/thusis/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-20T10:08:46.431Z"
     },
     {
       "id": "social-2323c5bf3146",
@@ -3971,26 +3624,6 @@
       "scrapedAt": "2026-07-02T10:04:45.689Z"
     },
     {
-      "id": "social-fa0d938dfa8f",
-      "title": "Abendliche Adventsfeier",
-      "category": "family",
-      "description": "Abendliche Adventsfeier im Kloster Cazis.",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Cazis",
-      "locationName": "Kloster Cazis",
-      "lat": 46.733,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.kloster-cazis.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-02T10:05:28.061Z"
-    },
-    {
       "id": "social-c9f5509b180b",
       "title": "Can Çakmur, Piano (2. Abokonzert)",
       "category": "music",
@@ -4091,26 +3724,6 @@
         }
       ],
       "scrapedAt": "2026-07-03T10:00:54.073Z"
-    },
-    {
-      "id": "social-5a4ff787d286",
-      "title": "1. Advent mit Kirchenchor und Kirchenkaffee",
-      "category": "music",
-      "description": "Gottesdienst zum 1. Advent mit Kirchenchor und Kirchenkaffee.",
-      "date": "2026-11-29",
-      "time": "10:00",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis (Reformierte Kirche)",
-      "lat": 46.896472,
-      "lng": 9.566417,
-      "image": "",
-      "organizerUrl": "https://www.ref-kirchetrimmis.ch/gottesdienstplan",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-04T09:18:47.913Z"
     },
     {
       "id": "social-511e65233610",
@@ -4411,47 +4024,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-06T11:28:51.276Z"
-    },
-    {
-      "id": "social-f4e68efa04a9",
-      "title": "Adventssonntag Frauenverein Trimmis",
-      "category": "family",
-      "description": "Adventsanlass in der Mehrzweckhalle, organisiert vom Gemeinnützigen Frauenverein Trimmis.",
-      "date": "2026-11-29",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Mehrzweckhalle",
-      "lat": 46.901,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "http://www.frauenverein-trimmis.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "dorfmarkt-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYFYHv9JEkdQY9NIgUitqOGqczjAm_6Ouc_LBRaqk2kCTXKGFSWcsDNylVR9HaE1o8CBqYs3-hly4D03V8vnQfw_nN9o_Yx449Wo4ibFaJTwWA6ZjTMHJJmCzqyg=="
-        },
-        {
-          "title": "frauenverein-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsM6mnolPIRrSdkEL0gux3F2KNfDGjiux7WiFcjJrwfNYBq5oJ_7LLC3k-f00ORltFTtfoA1wkgnxSoCCeuv4Dv7ApZDp6GoaLUJ49NvbH4MEgziH2hqLTFpDZnJmDFDlYulhta9dZuyLMmZpgxtph4OwPr68f0r3-SHbYj6gPbAMJykK2c41A4byO25V8biDmMioF00vWC7D59j4T5U6Fa7b_8jYts4E-VhjNVWNDgoNwzYk4h5Nyrg6E14kRt3kKxt7GFecymxR5o2BVx7OnzSU="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg6jP9V7Ef7rXMqgwbjlZmeUAWfA3QUvO2K6i9jH96MPub-860ArDZYJGbIe-nk3xQEZKf6-wFhQmbHUQegWwBhueezu0maA4ozutsF1ILYKIhKin0uS4AwWUDQdJePy-37vtuaXA6DL2nQ1MVRJ8="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzlC2_so3bnb9FTuGRE-doMl9SOqnX_3y0KJJnq041k8fSFO3Lmd7SAqhW5rheUUci2GxAFs3xo0AN-cfeTe6SrN5Ss3BGdXODV6DAL21zz13HKHPuSIQrP-B6P4hP8IGngwI="
-        },
-        {
-          "title": "mgtrimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqPIXbCcAb8SpqeC_dEnb2aTLrs9EV2yU1vNHtJQgqLlKdQU-SvQZKR9I75JN5B92x4eV4kg2Z1uRcprbJtKXMAsQqv2wkTD4IT0qQc73-vijXCAUT8rsEQetCsvQ="
-        }
-      ],
-      "scrapedAt": "2026-07-08T09:25:20.855Z"
     },
     {
       "id": "social-2ce05fee981d",
