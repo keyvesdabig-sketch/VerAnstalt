@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T19:51:52.918Z",
+  "lastUpdated": "2026-12-02T03:49:03.217Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -218,26 +218,6 @@
       "price": "Keine Angabe",
       "municipality": "Tamins",
       "locationName": "Wald",
-      "lat": 46.833,
-      "lng": 9.429,
-      "image": "",
-      "organizerUrl": "https://www.eltern-tamins.ch/events",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-27T10:57:09.269Z"
-    },
-    {
-      "id": "social-53cdea644723",
-      "title": "Kreativ gestaltete Fenster und gemütliche Apèros",
-      "category": "family",
-      "description": "Kreativ gestaltete Fenster und gemütliche Apéros im Rahmen der Adventszeit, organisiert vom Verein Eltern Tamins.",
-      "date": "2026-12-01",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Diverse Orte in Tamins",
       "lat": 46.833,
       "lng": 9.429,
       "image": "",
@@ -536,47 +516,6 @@
       "scrapedAt": "2026-05-29T10:40:32.074Z"
     },
     {
-      "id": "social-f93b39359c92",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Die tägliche Eröffnung der Adventsfenster in der Gemeinde Trimmis.",
-      "date": "2026-12-01",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Diverse Orte in Trimmis",
-      "lat": 46.8833,
-      "lng": 9.5667,
-      "image": "",
-      "organizerUrl": "https://www.frauenverein-trimmis.ch/jahresprogramm-2026",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "tv-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPRMiI0m7TvkYSyodaPZLuU7nzzddcTjBMIOPCPoSv6oPKbwQrwX3Lj1nNpKORrJPVizTDs7PMmEwElR-xd6kLK_AVwJOKMQUj7Cath2uTRbVEj4vNbmVdCpkUipkJ"
-        },
-        {
-          "title": "fs-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6k8L6bfG2h9rZ5JAnZzFWnyTdO6Yh0IRwykTY8n2XKeQKza_nUH-ha_oMA6pYsBiB4SmwGnMd3n9zOCQ8uy3-b1lICSG24iJ2tDYLDSedY9L1SOR8I51S9fIXRpdwpbITl2CSQLLnWwemYg708XsIgus9pGAQ-eUlooy2Gg=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7_HfZ3s7JNSVZHyRre7NRKsjrSxxoOJJKp5g97g6hG2bfShkQkWanG8OBYORQ-HQX1r7wzFK5TpsFaVY4qrMwyAG2RjcohY_Jepfn-vFZx9bNNBLO91SAl4jn0bzIirBgq4WypZhO3Kb6jc4RnkQH5uBk-p59q0Oto1Ave7RAqbo_4V_P"
-        },
-        {
-          "title": "juma-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh5FG4N-uRmDpmW-QpXWUdS7BeDFmInseHihy0fav_kQYoxXynr8cI1JEgQoNwkZh1KNyXRDk1C-b7MGDDVSjx4eBDC5rr_KY4PSQg-sbofeOE-AYkov6JxFuwmQ=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjP1whLAsHepeq4fJlEb9DDUcfyJMr0GyH1d89kRL6OFro7yZ_tFwLUfpuLzldfGEe26sr2LHd0uOmwBJSXFrcoQJrBnfPwvTa1EdXzIHOmSLIeaxOz-MSs8829Y8tt6PGFjPKlEONOT1MPJ9jN1mQXiZ-Qohc1iPJYgShcE9g-v2Fwc4="
-        }
-      ],
-      "scrapedAt": "2026-05-29T10:43:12.630Z"
-    },
-    {
       "id": "social-478a6323bcd9",
       "title": "CHOPIN · Klavierrezital mit Piotr Alexewicz",
       "category": "music",
@@ -656,47 +595,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-05-30T09:14:03.282Z"
-    },
-    {
-      "id": "social-2376ee2d24cd",
-      "title": "Merry Blissmas ist zurück – und legt 2026 noch einen drauf",
-      "category": "stage",
-      "description": "Weihnachtsshow 'Merry Blissmas'.",
-      "date": "2026-12-01",
-      "time": "Siehe Website",
-      "price": "Siehe Website",
-      "municipality": "Chur",
-      "locationName": "AREON EVENTHALLE CHUR",
-      "lat": 46.8522,
-      "lng": 9.5293,
-      "image": "",
-      "organizerUrl": "https://areon-eventhalle.ch/programm/",
-      "ticketUrl": "https://areon-eventhalle.ch/programm/",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk_ju-6hiRUcUBUpGwb2roAc76W-fR3MUU2Kl3oXDQtso3rawZYWpXrnXfMU34lkDLac9HifuRmATV4FJZ01_DlvqoGfkuSJ0nZ6A9mpcTjSSx2n4kXQSfw_tGSFAK8DdBwM4JE_eKme_KJpts218g3CW3tU0ZzUK8iLo="
-        },
-        {
-          "title": "guidle.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Om0hS5G1yHFOKJN9RNL0EMBxMD-2C0OnyWHx984BHZQQ6m3Bxb1YNk1Iq9PCXrbcNqn5K25dOwXTyReGpRcskCMieJyxtRKV0MaygyRB-fhlTlcPDbbNM5_U2hSDR08yEV9LPi2fNQ=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaf8NtcpctiVrTR_h6rCTTHXCv_MP1DKXrIDlCrqYAlHBYwO2AYNRXHdamQOJnqu9XfEWTnRX22e7LyLVxujRJsI8Dnng-G4kaRE8ndFWcJMlnUOI6BIBXC5EVRJ3kTtoCo2yViUZoV-CPek_Ok5vGrjzPfiJ8-0Oma9fQqOY6pK2YP_CBXOCw9Exd_9yJiBmY29VnEjfZhjZ6HpeC4w=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_hJY2nm_NXHFooR3A4UoVMatqujRm4EI8BzSQQlYXFBpI2mpiEkHgt0256ohxQa59dYXQdT7gcbBHezt8vf5znSY3FnRU836Edgu3hg7tGEu-T2tR6n9uptVvoM35oWjbRYYZOJ-t2xPDnWhcRu7CogSrOM9Q8BdCJTY-EuNKtNhduWZRKFRfK9L0qalk_fwmG0M9XiZ6dHqKfJG_Atqd4MPZzeXOa0v-"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9RCqoxk8bEXXSAPZ_KOcxo-1bz_lBPab6SgftoYGwRBdVDIvypATaAwC4WM0Q5MimhlP6os2Zlzwmwh_peksgkMak5lPP2QGCo-jtjatu2JZiB8NgLDvLrIoyboKAJ-VtEAOH-imr8sgNCusP3B87ltxI3ti_wv-N5ra-VlQIf6JFvsigww=="
-        }
-      ],
-      "scrapedAt": "2026-05-31T09:44:57.714Z"
     },
     {
       "id": "social-768619baf248",
@@ -1338,47 +1236,6 @@
       "scrapedAt": "2026-06-07T09:57:55.114Z"
     },
     {
-      "id": "social-5e03df00c414",
-      "title": "Stubete Gäng Samichlaus Tour",
-      "category": "music",
-      "description": "Konzert der Stubete Gäng als Teil ihrer Samichlaus Tour.",
-      "date": "2026-12-01",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "AREON Eventhalle Chur",
-      "lat": 46.8406,
-      "lng": 9.51,
-      "image": "",
-      "organizerUrl": "https://areon-chur.ch/programm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ4tamPMA0JI4baszSC2bIQ2cn8WL10C4YYWNFCESQmmg02x8ws9KOt1R_zuoSz272IPAbL4LR2LMxMv0QAU1yk_zERmRnazJ0pJnXilZm_OSDo__Y4ZqKnbIBj7gm3LCM_6_CbntIEg=="
-        },
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVE2-GUoFFXL0PIPBvsxKAQPfD4By_RX6bkZmEIZnl9wiX3cOM83RUs0r1djfs844LtgkhNYozIG4MW9t0dpKTuOoamauZvs-NLzZrrQ=="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6pBqFAF5mSuG3l2L7ajGZejSydNl9LlyaG-L9kkFV4FEIY_KGwayiq395dHP76ioOdXd9cVQ-277B8fDXumlVhbzuW-UnhCFaMm3v8IGPuusDmTcsahWWQ3e8-514mEqLX0mKMMnqua5_Zy8"
-        },
-        {
-          "title": "churer-wochenmarkt.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMVcVDX7GHFUFlLu0fWVKzRzmaseZbsVsvKLNbtp2yQqSvigitqlgkTswQp3l5AdXl3s15mJ1vU19HEThNRtaNyzSXhk4Hj_0AJy9doXHemM05eutFdns8OA=="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfhLs_3WLFTMkp-4KD_Xb4tjol307hkja6HEC_QLeZ1AKiPN60i0KTNCU538PySRbAmfmiKlpEp1tBkdoiSMv0epICJhEAloBvhedqYWrZsZ5JUaMWhe4k"
-        }
-      ],
-      "scrapedAt": "2026-06-07T09:57:55.114Z"
-    },
-    {
       "id": "social-626a9befc123",
       "title": "Adventskonzert",
       "category": "music",
@@ -1499,88 +1356,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-06-08T11:51:07.392Z"
-    },
-    {
-      "id": "social-58fd769ce8bd",
-      "title": "Adventsfenster Frauenverein",
-      "category": "family",
-      "description": "Adventsfenster, organisiert vom Frauenverein Trimmis. Eine Serie von festlich geschmückten Fenstern im Dorf.",
-      "date": "2026-12-01",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Verschiedene Orte in Trimmis",
-      "lat": 46.91,
-      "lng": 9.57,
-      "image": "",
-      "organizerUrl": "http://www.frauenverein-trimmis.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhrU5X0DtzF8mow0Ap5HvZkCIQmE9vfr3rBw6PR29vyURM1p0RcvLDybMlYp5hPYg_CZ7YlqSgXQf3plhllvAkCcO9DyCrRwtAHi3Gh5p8Nfteo2Vr9uChuqGzywfsAAgAhtRaGecny0w_-5RlZ0w="
-        },
-        {
-          "title": "trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5E8MAf0wLD80k9_HPBjqH3DUoC7fUemmR1K9uDifsL7ERFrGRF09AVVbF4dfMdA3LgHKgK2qAPiSybT0lmkhD4sAEsdu9zlJ45dh2DsSkZhaNALgnaMHWfiP8Nvd5QVvNwPG69Z9vfI7j9UYnQ_AltwvqXIWInXROAVTbWistbaPFMiE0s_eDCphRHgxGHw=="
-        },
-        {
-          "title": "juma-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIcWulnUWSn2FUxgzU_nhFjbafxbeknxxgx9iggJuiQIq6TUGFAZAlQcIfxmXUUCJ93M481gnR1HetXqQhhsPDHvrGf-X40SXbQS8_5tShtuMPknDKsmJCI9dYqlk="
-        },
-        {
-          "title": "frauenverein-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs8fGcflyDtiignfssDCP-Latd_b01a0whgyq6bQanY875-e6XSxUOjRL9mqvJdw_s3Z1YYlKjtwsWwzmqTX19W6BZs5znl21FU0cMRws_XQsbErX-Qk0vgeR66YlNuIZA8HVO9cgcw_f2WOFZn-K7aRZZuNZvBx9j2xktsXeTcPG3hqXIPP1YYRc_yaLR1WiVfUiFpb8cHxGZLZJmU84FYhVlrsD_d-Ism2EABYyGabFt2I0m9Cw9WbjyWXwoHKuJ0dqPa5WZ7obFdHD-ClTtYDA="
-        },
-        {
-          "title": "dorfmarkt-trimmis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFStop_uNyNgaMMMEluGwxSV5MNQEp1sbq9IkV_BlQmYAsSc1ryKzEfmrtll9_TUKYp-jEOmG7b-SuDD0HdpceUYLy64GnAaT5W4lq38jF91_d5kmAJmgKeOUsZaw=="
-        }
-      ],
-      "scrapedAt": "2026-06-08T11:53:51.962Z"
-    },
-    {
-      "id": "social-d72af3984acc",
-      "title": "Merry Blissmas",
-      "category": "stage",
-      "description": "Bliss is back and adds more in 2026.",
-      "date": "2026-12-01",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "AREON Eventhalle",
-      "lat": 46.85,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": "https://www.ticketcorner.ch/",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCVm74zXfjXUTHGNPm9ckqztAZYeC9KCDRNlFv48B0ozzSxeHfdwqnTXqS4eRxwclxrbamkBPYV0wJGJLhUp6v7KmbJTpV6a-1xLo6bQaH2fBZCQnYWHKTwZ0Ps500bc5FzrOj_rdHincSRSYxSIY76-0="
-        },
-        {
-          "title": "guidle.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKUvjwAaeZfjgIc40A-esec_9tNM_3L3jIgEr0kXcqhUd-NWHip_fiNaVdkv3G2lp9pe1yR_xwlfN_6K7_qMQhazirGAQnu06do9GWda0KxH8A1jC58fzIBCO2yAJcM7Ohn7BEC0ZQG70="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM3msKLEAVtlFOibH8-i0miDKu1c7cM_86nwZxCpnvw39KT-RvwLmKTe9PAzohbbS4rjxTgBaUZetrqwmubA_JrsmSO0qSCOiL4_nG8_61YfXz4bbrZpXiBd8U1NhDVHk3nDYuWOyiSwTK8Bgc3tBt2VRMnJhx8iz18EJ6_vXIAb6rOO5-mttK95gW138ugur3f8Hw8i40MRcaH1BSPAKo-15m8FdOA7Tcyw=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeABiOz-gfJwZRojtSXYyZwFAydFCtcu5h2IV_A-vSZ_CwCpqN2gWdwWYCKMFWB3nWK1B-MbaYS81VgDvS6ryy1HhthcW89aWU8YKJGEhmGwHU-aCSEpHTQxj-_gpmSSehey3tfWAvsRIJDQCAI1Fi6IFb5FXO4NLScd3anlWEtGTXuQFLKgAttwz4sagkzD2yHnYHJfFCpeyjUgTPL5KdFQ=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe89YrCl5jz5GYer6EhXd5Ss_GyWB4dNEegY7X1aYT0zwygjh6y8ariBbMgBwpnyaSrA0zyRuWyD0mWTmkLbl9A8ljJ0xF0BL-gX7FfkVfq7dq-BWjPBSCLo0qto8-fgGtj2xLBwJA_w=="
-        }
-      ],
-      "scrapedAt": "2026-06-10T10:51:31.446Z"
     },
     {
       "id": "social-0f1f1e42e57b",
@@ -1744,47 +1519,6 @@
         }
       ],
       "scrapedAt": "2026-06-10T11:03:18.795Z"
-    },
-    {
-      "id": "social-a84d21e88039",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Die Tradition der Adventsfenster in der Gemeinde.",
-      "date": "2026-12-01",
-      "time": "N/A",
-      "price": "N/A",
-      "municipality": "Domat/Ems",
-      "locationName": "Domat/Ems",
-      "lat": 46.82,
-      "lng": 9.39,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/veranstaltungen/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myfarm.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsEI78U51P-117XpzLjMCmJqGc4pILReP6YsH6qeJxgeM7LIJMFfPvAsX6H7_qsIusKWVPqQhLCda0yPVgvjqB6ga3a9ag0q-T99eMFiLmIKSPTaUxmHAEVN5SHR5ZGM2yFrD1gywn30X0"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKXChIGWraVCx6TLIuIctKRY0aPntOzwySEOv444LmUNS2wt2DkMAhTcOoLX4kuJ85MVP4OzEMT3gpE88WEz3UDuY0bpqKIGCW-spNyhmczGwGHVkkYgzd_TuhVARAL3xACQ2pm1j67-17F0fJmHqoYPgg7xqYSG1gRvVK-Vl5YU9uhVo_cwg6PA9r"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNt_RBTR6CKbppPnIXp5zaTmZG7kLfAgB5SLTtr1CF6WX-u0b48NWrnRp_K9zVPyqA0RkCL6KKpmsaVOuFzN21uuID90dtIyUUPWdez64_fSNkTeVcOXCTNYsUvYuIMc-4kGkodT6TN7312oE1"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlDCUMRPOxolL0tyOxeSDuioiDoAKrsfO55V6p6SK_Pc33HPIJwZqh_0hgHFKyyAR1gBWMQ6FvLKqGqb-X2oLjHgx0gx8HFSOErjpvfjh93jLCpZ5Q-B0ObA4_o1Qa0tQ7gA-KlOaMW8apeM3E"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEH_rCm6AKESFFh7OEGYbRF9Pv14eihiBwGA2ts8B9vte9ayhtUV6lelrZ5CcTWmb0P94AAfqhkEpRFpAc9QlVYk03Noxtg9jCz8_VSSYl_ObCrk5IokH0BA3j5ugCogIa9QQw0yeb1FvOTenGi3AzOOGZuJfIZ_fdWjHEaBjmioLEvgmqox-vlyAlChIZupLhgKF0cNxp0opUpQ=="
-        }
-      ],
-      "scrapedAt": "2026-06-11T11:20:27.034Z"
     },
     {
       "id": "social-4fd5aae649ac",
@@ -2695,47 +2429,6 @@
       "scrapedAt": "2026-06-15T13:08:52.139Z"
     },
     {
-      "id": "social-71361a770545",
-      "title": "Öffentliche Schlachtmärkte Grossvieh",
-      "category": "markets",
-      "description": "Öffentlicher Schlachtviehmarkt für Grossvieh in der Bündner Arena.",
-      "date": "2026-11-30",
-      "time": "08:00 - 12:00",
-      "price": "Keine Angabe",
-      "municipality": "Cazis",
-      "locationName": "Bündner Arena, Italienische Strasse 128",
-      "lat": 46.73,
-      "lng": 9.44,
-      "image": "",
-      "organizerUrl": "https://www.graubuendenvieh.ch/oeffentliche-maerkte",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH47vjKPCdiRRLfUVV45zFcrUBJ2C9TfwGFuXTGou9R8_3Rmlr7fVtKkcn9O0EIWv6PBsunYtV2e90v3PmQlEklR-tJN9p3jMtxYRWIDwG1mvVyj-JbhH4T7QjAllmXuOvhUsnRUBncluZQn89kX2Pfd5_PW0JS9lY2u8BZOPzGtQlTAzjl1GViOs_cYA=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErKR5TFlYzs3R4x7P_zuk3DzPSIyxvqkeGqmdGYpdBIeY9haS5qe1VYhETvjx4Y4kRJ-b3x1QXADtprljBwUmNah_9bAAsKRaa468MHHy0doE97nTek-s6E-VXMfzHptLZl9LDfsjhrOwPuZkXGVJH4zOggOrauI8lLbyjslCu2Ky9SdFc9aTpYFJ1fFXQsgI-"
-        },
-        {
-          "title": "cazis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGTdjcrCrfOMgvoC0Mkejuw6syL97TUlwhu_T7WfhzthOLaSXRoJrYgg-J6DH-YAmF0bPbClAZPV1QoeibLobEb2sBnaTZWMPVqCTcHHDW6h015pvp6Cp0q65e7o_YO0CHfOBYxU9974py6yG8L19MZfs="
-        },
-        {
-          "title": "eventseeker.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhZlUv2QA3oEThRyecVvIilLpA4Z_U9Rzz2pzFaU5okmkWJOwHL8xAYf2mLAgtYA0PEDbbmXss3MyQx89nJkcjyfXkwPC15vf69JZBssEImGNDhfiH2XF7nC5DVEqWQR-pM0ZnkF1vMg=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTXMV0ft8auniHWtSJLeKgYumUhgYdKUV22-VUsH8ss6Vjpy3zDcq6jRkXYeRro9CjcSYd0CuaNYMbrrGL5tMKVYm5lbg0IbLH-MTh6v3VBuBCAVu7M8PLXF3DsEUgI6I_u_el5A42m47-h2rCLuYoUQ-xTLli1YtwkM0tKwcTWrEoG4rqoRKSzMMLO1MmrXgMay4i2w=="
-        }
-      ],
-      "scrapedAt": "2026-06-15T13:11:16.675Z"
-    },
-    {
       "id": "social-337b0429fcb0",
       "title": "Öffentliche Schlachtmärkte Grossvieh",
       "category": "markets",
@@ -2939,26 +2632,6 @@
       "scrapedAt": "2026-06-18T11:10:23.171Z"
     },
     {
-      "id": "social-cc22723885ef",
-      "title": "Lesen mit Giotto",
-      "category": "family",
-      "description": "Leseveranstaltung mit Giotto für Kinder.",
-      "date": "2026-12-01",
-      "time": "16:30 - 17:30",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Bibliothek Landquart und Umgebung",
-      "lat": 46.953,
-      "lng": 9.537,
-      "image": "",
-      "organizerUrl": "https://www.bibliothek-landquart.ch/agenda",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-18T11:16:00.472Z"
-    },
-    {
       "id": "social-7df1998874f7",
       "title": "Buchstart für Kinder (0 - 3 Jahre)",
       "category": "family",
@@ -2977,47 +2650,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-06-18T11:16:00.472Z"
-    },
-    {
-      "id": "social-a9146558c621",
-      "title": "Öffentlicher Schlachtmarkt Grossvieh",
-      "category": "markets",
-      "description": "Öffentlicher Schlachtviehmarkt der graubündenVIEH AG. Die Märkte zeichnen sich durch neutrale Taxation und Preistransparenz aus.",
-      "date": "2026-11-30",
-      "time": "08:00 - ",
-      "price": "Verkaufsgebühren für Tiere (CHF 10.00-15.00 für Grossvieh)",
-      "municipality": "Cazis",
-      "locationName": "graubündenVIEH AG, Italienische Strasse 128",
-      "lat": 46.7297,
-      "lng": 9.4187,
-      "image": "",
-      "organizerUrl": "https://www.graubuendenvieh.ch/oeffentliche-maerkte",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9tGa16To2pQnF8u24xlpzOGTdCjOHJbe2w9tF-ZF5P0izRvTPwp24LmBdBzrFi9ZV4uSfNibo_MKEzf33vzmiXnFi_2iehpcbqsKR4zBripP3mqlBh3ZbA0J_FJsYj-mqrToiVY61NxTbSeEtq93yVWQTmk94MRmysLaglP13J4BY1IPLmtYAcCTJ4A=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGEevdI8cZ7s2Ci09BxLc86CacPXt6WgcpMgYD-ILeRea9agcuy_6G5zfWR_b8MSFaUR5EkXKi_sUXmaIzzzxKOg-aLGRjdQ-yXdGnryL48yw8oPFc3sr2j_Fz_tZfcA59nOeIPAXjPS3DD6RlFh9TaJEZBZN_OehMdad8btoja5xrGIoJhufGZBgZtsJpcqK0"
-        },
-        {
-          "title": "cazis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2kBricpYL6ktDfIbWMIF79e171yuUx9yz-i2l7BPX4MDqeR8OJt0m3JtiGXhpvgt0aWYxGJynffiP7-XtnTohkBkoZfHPfvMp2VBGv5x5Tl-LsJdO_P_rLFVagW8V0OP4Fdu-UuvKYSBwLgvo95-OtHw="
-        },
-        {
-          "title": "graubuendenvieh.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE479Gveh5UHNl1QL94dSERhP_9tPOEdZquYsjjLw2_Z02A3h0AAY7cqiw4WOcPmsoqegDfNUCCY1rb-NtWj-pda51sHjtKz_1NQGIamNWWcPnYApyMom1-lmM55bYBzhDD57U="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRb-pJVrda3GU8L-_nYfB-70QY-yA2J89PFfHaCXCDVqkXJRir0W7TPI81xHhM98e-46Ja1VFkiX3tx8YjZRab0lC6ByREDgIRUtv8Eoj0ADbNewsMR_9kKcruOFgk8HXmt_r2IhyJexUtAaegFuS7TEgRsHTdYqJ04g=="
-        }
-      ],
-      "scrapedAt": "2026-06-18T11:18:11.850Z"
     },
     {
       "id": "social-66ab9d2d5f21",
@@ -3100,26 +2732,6 @@
         }
       ],
       "scrapedAt": "2026-06-19T11:25:42.188Z"
-    },
-    {
-      "id": "social-2323c5bf3146",
-      "title": "Merry Blissmas ist zurück",
-      "category": "stage",
-      "description": "Christmas show/event.",
-      "date": "2026-12-01",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "AREON EVENTHALLE CHUR",
-      "lat": 46.8521,
-      "lng": 9.5317,
-      "image": "",
-      "organizerUrl": "https://areon-eventhalle.ch/programm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-21T10:27:10.338Z"
     },
     {
       "id": "social-694af3807315",
@@ -3258,26 +2870,6 @@
         }
       ],
       "scrapedAt": "2026-06-22T12:48:33.748Z"
-    },
-    {
-      "id": "social-1377137fa26d",
-      "title": "Öffentlicher Schlachtmarkt Cazis",
-      "category": "markets",
-      "description": "Regelmässiger Schlachtviehmarkt (Grossvieh) mit neutraler Taxation und Preistransparenz.",
-      "date": "2026-11-30",
-      "time": "08:00 - ",
-      "price": "Unbekannt",
-      "municipality": "Cazis",
-      "locationName": "Bündner Arena, Italienische Strasen 128",
-      "lat": 46.7702,
-      "lng": 9.4429,
-      "image": "",
-      "organizerUrl": "https://www.graubuendenvieh.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-22T12:56:31.843Z"
     },
     {
       "id": "social-c37dfa36a49c",
@@ -3584,46 +3176,6 @@
       "scrapedAt": "2026-07-02T09:54:56.002Z"
     },
     {
-      "id": "social-2b50189657c9",
-      "title": "Adventskonzert Domat/Ems",
-      "category": "music",
-      "description": "Adventskonzert by Musikschule Imboden.",
-      "date": "2026-12-01",
-      "time": "19:00 - ",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Kath. Pfarrkirche",
-      "lat": 46.833,
-      "lng": 9.533,
-      "image": "",
-      "organizerUrl": "https://www.musikschule-imboden.ch/aktuell-agenda/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-02T09:55:47.190Z"
-    },
-    {
-      "id": "social-7c2af6c9979e",
-      "title": "Learning Lunch",
-      "category": "family",
-      "description": "Diese Plattform wird von unterschiedlichen ReferentInnen genutzt, die gerne etwas zu teilen haben und mal mehr, mal weniger interaktiv mit den Teilnehmenden im Austausch stehen. Online-Anmeldung nötig.",
-      "date": "2026-12-01",
-      "time": "12:15 - 13:15",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "#Coworking der Story",
-      "lat": 46.69,
-      "lng": 9.4,
-      "image": "",
-      "organizerUrl": "https://www.guidle.com/de/kultur-brauchtum/learning-lunch-thusis",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Guidle",
-      "citations": [],
-      "scrapedAt": "2026-07-02T10:04:45.689Z"
-    },
-    {
       "id": "social-c9f5509b180b",
       "title": "Can Çakmur, Piano (2. Abokonzert)",
       "category": "music",
@@ -3844,35 +3396,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-04T09:18:47.913Z"
-    },
-    {
-      "id": "social-7be8a4f1fe6c",
-      "title": "Abendgebet mit Liedern aus Taizé",
-      "category": "music",
-      "description": "Ruhiges, gemeinsames Gebet, das seine höchste Entfaltung in anhaltenden Gesängen findet.",
-      "date": "2026-12-01",
-      "time": "19:00 - 20:00",
-      "price": "N/A",
-      "municipality": "Zizers",
-      "locationName": "Ev.-ref. Kirche Zizers, Obergasse",
-      "lat": 46.91,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "https://www.localcities.ch/events/veranstaltung-in-zizers-abendgebet-mit-liedern-aus-taize-localcities",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "frauenverein-zizers.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBTpqkGLU01W33NtJorx5WcnLncMP_8dVJPq2BwpD-V3Aldcv4y7blZGvD-4ejEMxP_CQQOJ9RW4fn6YZRFFYUt-bIIvn1gX5FCePrKOdZpcNF7EokgECru0qAiyR5RuNXiIeUXw=="
-        },
-        {
-          "title": "heidiland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnTNhFsffGID4iuFi7XcD1v2YpzbzINl0qNwVSzSsAb3oQCDTvHEhyLU3Ls_ZumRctaxWP8BmnjoAmdVD6o1Owg226HOkA_xo30Av61253DSCJ1oWo3NYJL5HplIZIyyK9qWp8K-lk5pdCg6Dy1q3aO8u07D4Yj-E-2yA_yaMRzkHuHhbs85u2-z4oBwChl1ocrYfZDRUtKppoA-nvHdtmQ6jebrRmp_FqXmp3ZnpiPkmkJ9DRyWZguRuyG5CIXjJSutjKa2Q="
-        }
-      ],
-      "scrapedAt": "2026-07-04T09:19:56.982Z"
     },
     {
       "id": "social-7dce8ce1b686",
@@ -4146,26 +3669,6 @@
         }
       ],
       "scrapedAt": "2026-07-10T10:26:44.151Z"
-    },
-    {
-      "id": "social-e1d42948ddb2",
-      "title": "Öffentlicher Schlachtmarkt Grossvieh Cazis",
-      "category": "markets",
-      "description": "Öffentlicher Schlachtviehmarkt für Grossvieh, gekennzeichnet durch neutrale Taxation und Preistransparenz für Produzenten.",
-      "date": "2026-11-30",
-      "time": "08:00",
-      "price": "Siehe Beschreibung (Gebühren für Verkäufer)",
-      "municipality": "Cazis",
-      "locationName": "Bündner Arena, Italienische Strasse 128",
-      "lat": 46.7725,
-      "lng": 9.4079,
-      "image": "",
-      "organizerUrl": "https://graubuendenvieh.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-10T10:27:20.583Z"
     },
     {
       "id": "social-40abf2493424",
@@ -4673,26 +4176,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-15T09:12:14.059Z"
-    },
-    {
-      "id": "social-8467cff53f11",
-      "title": "Dungeons & Dragons zwischen Büchern",
-      "category": "family",
-      "description": "Spannende One-Shots und kreatives Rollenspiel in der Stadtbibliothek Chur.",
-      "date": "2026-12-01",
-      "time": "19:00 - 22:00",
-      "price": "Unbekannt",
-      "municipality": "Chur",
-      "locationName": "Stadtbibliothek Chur",
-      "lat": 46.85218,
-      "lng": 9.53177,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Guidle",
-      "citations": [],
-      "scrapedAt": "2026-07-16T09:10:04.188Z"
     },
     {
       "id": "social-901178a78d80",
