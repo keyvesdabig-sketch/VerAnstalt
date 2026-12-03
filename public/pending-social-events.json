@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T03:49:03.217Z",
+  "lastUpdated": "2026-12-03T08:32:02.841Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -617,43 +617,6 @@
       "scrapedAt": "2026-05-31T09:48:47.075Z"
     },
     {
-      "id": "social-15f1168ad873",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Adventsfenster in Landquart.",
-      "date": "2026-12-02",
-      "time": "HH:MM - HH:MM",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Landquart",
-      "lat": 46.953,
-      "lng": 9.537,
-      "image": "",
-      "organizerUrl": "https://www.landquartkultur.ch/unsere-events",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "forum-landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ1jJ9yKjjZS17cSx8IqRVml41tu3rifPVpIJQpdyfjiMVEt-tJqElXaep8XqX7K0OCr-EPDKntgmiud2EkOx1p2w3aTTyqooC3qD0UE5gwK05nxEy7pViz2n1C0_dx1ga2gBUe4Mz"
-        },
-        {
-          "title": "landquartkultur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMGSsCTe7cxxGZfrO7DTmzASHdU_V-b6hZmQGDY9bAtzzcBdklUteFlsyab1kUSZmsWtDNmVWV2Us8C-luJHl1L0gJAOMGzcLXcdidu0LPByr2U661LhPnPLIcaMJ0Onzm3azlJ3FXxqiXcMU="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu3f_C-4jghIWS59UsmYJoGGo_8Ehs1osyI6zyaX043lvxXdYkC3Dof_slGriReG5li5-GRvRzC3snZTsxxsunjOJySzM23Xiosp7pt3fqNc-WxYjz389j_Oy5AnpET3uEiWFl5THo7iT41EoEwNNhCtE27xdnTSiV2jDtChll79NiOqk-owdCA4DAjQ=="
-        },
-        {
-          "title": "ticketcorner.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyCQOjt3iAYwUvVPuKPYgwmhgY65Nk9j7bOG8hlJ3EFut9CaOXcJSjmqVgr4MsH36eFs7s-9rXxX8n9DPeB61dZRmtmKaKYX4CzPTybTqmsy09woWgb76EeKXaAT3JDiviA3zUwbBH0ok2n_MoJWehW7_H0eN4r20Q4Ng="
-        }
-      ],
-      "scrapedAt": "2026-06-01T12:41:25.243Z"
-    },
-    {
       "id": "social-4400dfab9a47",
       "title": "Wochenmarkt Trimmis",
       "category": "markets",
@@ -980,43 +943,6 @@
         }
       ],
       "scrapedAt": "2026-06-04T10:39:44.339Z"
-    },
-    {
-      "id": "social-69c4952a7371",
-      "title": "Kraft der Stille - Sitzen im Schweigen",
-      "category": "stage",
-      "description": "Innerlich zur Ruhe kommen und sich auf das Wesentliche besinnen.",
-      "date": "2026-12-02",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Felsberg",
-      "locationName": "Evang.-ref. Kirche Felsberg",
-      "lat": 46.83,
-      "lng": 9.51,
-      "image": "",
-      "organizerUrl": "https://www.evang-felsberg.ch/agenda",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "kirchefelsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb0_YscLah0kwWM5qdK_88Kq7tg6V_vnGzyvF2I3ctgJ2hWiUR_fb3Gd8JIK0U2vIOFTLYcX1mUOfpCkgGK1EDFMEgrkyD5KBec7EY58zRCQR1VQU_WKwjrFXY-A=="
-        },
-        {
-          "title": "felsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ79zutsYGX4VbCb9u4V0mawe8nhW6RJleZvy5xleJCAkJEzjnHOL4k-hTqoRFiHaU87m2K8qjlqtgSWlwbYGp9sdJP4Jq87AwsXHax0rhVCOX8JITusdNcP-c67qfhOSAkJMK"
-        },
-        {
-          "title": "projunior-gr.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOtl5Shw2S469VlSJDqMDRd38mZKLty9AV3JRORXXoLhSgT4_wGO_V-WeX-8llunalW-sRakbBGtkCqCFsP57hvoWRPG1T55yGTqoU9J8VPkbK_5ExDEXFiTDjtIdZKq9oPIYeSIw6uAac_ecTwxM="
-        },
-        {
-          "title": "unihockeyfelsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmD9qs26viVKjog6okiwZ3ohl18eVGsuQv_wB8h1xND5EtkOIkqpJ_IC_dIyRvFbEi5MpmsQx5oDQ6apE7cOfvdpEu8--jAmz0XCwVtQA-fN_Snzx9nODJ3lzyjTNuHcMQNSdzMDeO8z-DQBVQJuo1JVQKvPqL8bxHJn44"
-        }
-      ],
-      "scrapedAt": "2026-06-05T10:43:57.523Z"
     },
     {
       "id": "social-08646767e5bb",
@@ -1521,47 +1447,6 @@
       "scrapedAt": "2026-06-10T11:03:18.795Z"
     },
     {
-      "id": "social-4fd5aae649ac",
-      "title": "Musizieren im Advent",
-      "category": "music",
-      "description": "Musikalische Darbietungen in der Adventszeit.",
-      "date": "2026-12-02",
-      "time": "N/A",
-      "price": "N/A",
-      "municipality": "Domat/Ems",
-      "locationName": "Domat/Ems",
-      "lat": 46.82,
-      "lng": 9.39,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/veranstaltungen/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myfarm.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsEI78U51P-117XpzLjMCmJqGc4pILReP6YsH6qeJxgeM7LIJMFfPvAsX6H7_qsIusKWVPqQhLCda0yPVgvjqB6ga3a9ag0q-T99eMFiLmIKSPTaUxmHAEVN5SHR5ZGM2yFrD1gywn30X0"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKXChIGWraVCx6TLIuIctKRY0aPntOzwySEOv444LmUNS2wt2DkMAhTcOoLX4kuJ85MVP4OzEMT3gpE88WEz3UDuY0bpqKIGCW-spNyhmczGwGHVkkYgzd_TuhVARAL3xACQ2pm1j67-17F0fJmHqoYPgg7xqYSG1gRvVK-Vl5YU9uhVo_cwg6PA9r"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNt_RBTR6CKbppPnIXp5zaTmZG7kLfAgB5SLTtr1CF6WX-u0b48NWrnRp_K9zVPyqA0RkCL6KKpmsaVOuFzN21uuID90dtIyUUPWdez64_fSNkTeVcOXCTNYsUvYuIMc-4kGkodT6TN7312oE1"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlDCUMRPOxolL0tyOxeSDuioiDoAKrsfO55V6p6SK_Pc33HPIJwZqh_0hgHFKyyAR1gBWMQ6FvLKqGqb-X2oLjHgx0gx8HFSOErjpvfjh93jLCpZ5Q-B0ObA4_o1Qa0tQ7gA-KlOaMW8apeM3E"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEH_rCm6AKESFFh7OEGYbRF9Pv14eihiBwGA2ts8B9vte9ayhtUV6lelrZ5CcTWmb0P94AAfqhkEpRFpAc9QlVYk03Noxtg9jCz8_VSSYl_ObCrk5IokH0BA3j5ugCogIa9QQw0yeb1FvOTenGi3AzOOGZuJfIZ_fdWjHEaBjmioLEvgmqox-vlyAlChIZupLhgKF0cNxp0opUpQ=="
-        }
-      ],
-      "scrapedAt": "2026-06-11T11:20:27.034Z"
-    },
-    {
       "id": "social-b075ae977d0f",
       "title": "Senioren-Mittagstisch",
       "category": "family",
@@ -1744,26 +1629,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-3297e99bee57",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-02",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-ae260485f4a3",
@@ -2691,47 +2556,6 @@
         }
       ],
       "scrapedAt": "2026-06-18T11:18:11.850Z"
-    },
-    {
-      "id": "social-b4dd89fbef97",
-      "title": "Adventsfenster LandquartKultur",
-      "category": "family",
-      "description": "Traditionelles Adventsfenster in der Gemeinde Landquart.",
-      "date": "2026-12-02",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Landquart",
-      "lat": 46.9427,
-      "lng": 9.5448,
-      "image": "",
-      "organizerUrl": "landquartkultur.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "tvlandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN5-WxiKZv0o218aSsY4FvkWmbbAzbpx82mxIZiTYpO7PPanTDJ_X0VYd0YCrFjxrPkWZ--mJqA739F7Ph1m5jTHHtii9ECx4qCEpsaPb67qzG4SqCcEep_6R0Tsbxwb8rrqhHN7bsPpBCOBLfSgmcoJ8jSbPCf5zEKkq-sVSwEEYMfQA3"
-        },
-        {
-          "title": "landquartkultur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDoibCYJhAWqPBZmfrThAGYx_jnSUava2uRwYZpzUXfTtO8bHFvri8L_1W5jIG95Mzu72F1zOJFa-a6hupfLi0x3McRPdasrZVzR30ixY_rERW7DZ626PpIP_sUn0neyEM4IewA3CX53_voQ=="
-        },
-        {
-          "title": "forum-landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcZ8qX7u7eVk57iDCRwljp_5Ho-FcPqruOcO1r2jE4FUj4iRFrsg3lKM5V5t16giiKIAhwCZQ-PwBEc6NcZEb5-rQAdgG7t9m_Ib-VA5chFQ4uzqtQORcUuRZhzSUnyf5TCooMkKc="
-        },
-        {
-          "title": "cloudfront.net",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL-IaqbQJJZl2nLfPgpH6GaMAFy3XgKBOIoZ2cEoT5R3Ts37SdZXZk3pbJuDABjU8I7CTYXoMcxXGBXe9dVPMzBN3tIPkp4tZZnKcKC4VNi_dnwltEG9Zb0I78X11JesUNk5SrRLWbMMQvLb-K4DkI8FzGeqoNkGvyx8l1ViahGP-UB7zozRIRTPh5Se8UN6CP4MQi73bN0lntqzty"
-        },
-        {
-          "title": "landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8l5MYYzKcaz340TMlGjP8Rlj_w4MQG37i8U3sSwipzaOo7uFbls6MEJLsu9Yy87TjtD52Komko1GWXSV1vuAy1zt_RSNWy8h5GZP0LKCfXqQ48PzMAqS37BkbQ_kr-2P5sVB_29S3YyrrDjtBlj3c4w=="
-        }
-      ],
-      "scrapedAt": "2026-06-19T11:25:42.188Z"
     },
     {
       "id": "social-694af3807315",
@@ -3831,26 +3655,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-11T08:45:39.847Z"
-    },
-    {
-      "id": "social-82940a5f6e21",
-      "title": "Kliikinderfiir",
-      "category": "family",
-      "description": "Kinderfeier für die Kleinsten.",
-      "date": "2026-12-02",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Haldenstein",
-      "locationName": "Haldenstein",
-      "lat": 46.8833,
-      "lng": 9.5333,
-      "image": "",
-      "organizerUrl": "https://www.graubuenden.ch/de/haldenstein",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-11T08:45:39.848Z"
     },
     {
       "id": "social-a281693df4f4",
