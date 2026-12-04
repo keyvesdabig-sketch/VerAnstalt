@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T08:32:02.841Z",
+  "lastUpdated": "2026-12-04T15:33:53.818Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -1406,88 +1406,6 @@
       "scrapedAt": "2026-06-10T11:02:25.271Z"
     },
     {
-      "id": "social-fa0043b5275e",
-      "title": "Story-Quiz",
-      "category": "family",
-      "description": "Ein unterhaltsamer Abend mit kniffligen Fragen und entspannten Drinks, im Team gegen andere antreten.",
-      "date": "2026-12-03",
-      "time": "20:00 - ",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Story Thusis",
-      "lat": 46.6905,
-      "lng": 9.4316,
-      "image": "",
-      "organizerUrl": "https://www.guidle.com",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Guidle",
-      "citations": [
-        {
-          "title": "kinoraetia.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkOUT4T1zhUXzmHS33whL6pz0b_iayeaTRvvMaEork4nPp-cO2C35GJphCoNLVvWyBVtb6Lst5YyH9_6tF0ZhrRh1NGONylRsMCAjcQGZJi7o="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_gIXorpSBMU1dH3cm_mUpgCCjzKeQ1CsYa5vzgYiPJPzc8rK0hGiKLepDQicC7X_ewnZNBqPbfWtPksV2u7FCPjg4Ijpn1c6gTzAw2G75z_gSsX9Am3_zTywHxONHKfHmJd8r4hJaQAY_Q2cKkqflvSf3sYcR0qEllU_zTbezmM2KV9TwI1ZxgrlTV5tsHU2hYRMROTY="
-        },
-        {
-          "title": "guidle.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHckABnUi_VDqNYGR2oJ_D-u-TMnZhGHQLacvWJAfT7XtMhmMPBaK7mOd52nTctpw8a5I8kTioyXuX7Fol-s0UqWQr7HZYmDGc1bnxyaz5pWiRTCBUPW0jc9t1imFU7ZZCqIWguQ3zgukgikC0nkqpBdBiPvP8Ugy0mWrmjcPWiDjQO96lL5bgN9AOQ"
-        },
-        {
-          "title": "viamala.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkjZf2CAUNLPKOdEIe2HXspjnRq-zyD3_gvSeT4TAyK39q2UNcLLuT7uVGynssiUZIjq5EAGX8-j7ihyYbSL-GMkj82SELY4j0osZTfbP1UKHaPt9VbjxrJEyZ85ydynXG78e8OX097TOjZKMtIGvG_nHTwHmihPxfh0VF8nPpV-Kc0BD0loELPfgSi3Yq_1xbFmeSbnJw"
-        },
-        {
-          "title": "tv-thusis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRdinh7jFV4wtZTr3TwX3rfgRt9jN6_SFsMvhXsRw2iRMTsN-Vpv7VR5jN65VRGgU3iiBcN02wTobb8ac-rUJq6NNj4HnitpVIp8BM5cnF5g=="
-        }
-      ],
-      "scrapedAt": "2026-06-10T11:03:18.795Z"
-    },
-    {
-      "id": "social-b075ae977d0f",
-      "title": "Senioren-Mittagstisch",
-      "category": "family",
-      "description": "Gemeinschaftlicher Mittagstisch für Senioren.",
-      "date": "2026-12-03",
-      "time": "11:30 - N/A",
-      "price": "N/A",
-      "municipality": "Domat/Ems",
-      "locationName": "Restaurant Term Bel",
-      "lat": 46.82,
-      "lng": 9.39,
-      "image": "",
-      "organizerUrl": "https://www.domat-ems.ch/veranstaltungen",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myfarm.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsEI78U51P-117XpzLjMCmJqGc4pILReP6YsH6qeJxgeM7LIJMFfPvAsX6H7_qsIusKWVPqQhLCda0yPVgvjqB6ga3a9ag0q-T99eMFiLmIKSPTaUxmHAEVN5SHR5ZGM2yFrD1gywn30X0"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKXChIGWraVCx6TLIuIctKRY0aPntOzwySEOv444LmUNS2wt2DkMAhTcOoLX4kuJ85MVP4OzEMT3gpE88WEz3UDuY0bpqKIGCW-spNyhmczGwGHVkkYgzd_TuhVARAL3xACQ2pm1j67-17F0fJmHqoYPgg7xqYSG1gRvVK-Vl5YU9uhVo_cwg6PA9r"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNt_RBTR6CKbppPnIXp5zaTmZG7kLfAgB5SLTtr1CF6WX-u0b48NWrnRp_K9zVPyqA0RkCL6KKpmsaVOuFzN21uuID90dtIyUUPWdez64_fSNkTeVcOXCTNYsUvYuIMc-4kGkodT6TN7312oE1"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlDCUMRPOxolL0tyOxeSDuioiDoAKrsfO55V6p6SK_Pc33HPIJwZqh_0hgHFKyyAR1gBWMQ6FvLKqGqb-X2oLjHgx0gx8HFSOErjpvfjh93jLCpZ5Q-B0ObA4_o1Qa0tQ7gA-KlOaMW8apeM3E"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEH_rCm6AKESFFh7OEGYbRF9Pv14eihiBwGA2ts8B9vte9ayhtUV6lelrZ5CcTWmb0P94AAfqhkEpRFpAc9QlVYk03Noxtg9jCz8_VSSYl_ObCrk5IokH0BA3j5ugCogIa9QQw0yeb1FvOTenGi3AzOOGZuJfIZ_fdWjHEaBjmioLEvgmqox-vlyAlChIZupLhgKF0cNxp0opUpQ=="
-        }
-      ],
-      "scrapedAt": "2026-06-11T11:20:27.034Z"
-    },
-    {
       "id": "social-1f3349a99863",
       "title": "Stubete Gäng - Samichlaus Tour",
       "category": "music",
@@ -1629,26 +1547,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-ae260485f4a3",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-03",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-4d9398c198b7",
@@ -2150,47 +2048,6 @@
         }
       ],
       "scrapedAt": "2026-06-14T10:25:11.829Z"
-    },
-    {
-      "id": "social-b074b923772b",
-      "title": "«Das Original» – Stephen Sachs",
-      "category": "stage",
-      "description": "Theateraufführung mit Sabina Deutsch & Peter Niklaus Steiner im Klibühni.",
-      "date": "2026-12-03",
-      "time": "20:00 - Unbekannt",
-      "price": "Unbekannt",
-      "municipality": "Chur",
-      "locationName": "KLIBÜHNI, DAS THEATER",
-      "lat": 46.8491,
-      "lng": 9.5317,
-      "image": "",
-      "organizerUrl": "https://www.kassablanca.de",
-      "ticketUrl": "https://www.kassablanca.de/spielplan",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "churer-wochenmarkt.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGISXBvFGphorC4ASccyIF_SKB6jzlW8arAQlawKJhW1QSNtiYtZveQyu5kGnNaUrd81ApzmJDQUZVWdvUwR4UNVBOKl5bDv0CCE-dF60iPbCzAJXocQ_zr"
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBusz9cZki3Kx-rSOmZd2Lso6q4lg88WCmTDjHmhPX6bycJVqzqp-Njq8HvlYarfyOMfpswvQsWv27L9SyHbhE8aZMGJernY1m-YTzC6p20l8gs_74jFxnVZ2GQZKuQ1D1JABZbFmU6vl-By4="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF52YTN6TukcHmhGUiovvbNM-TJiFk6kkr0fH7JXLhY30pjWpRrHH6EpsDmIHMSsg8VubLOI9mjx5lNshmk0tQ2WHpelGXZbeRJ_uwQtSe9AYlMlCTUcyBQ7RM5jsTR-PytndeAt9xZ"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyXriZrRU7azZcq64eYy8uzWeLm7CMjE3zNLcHS6-CTHEOitoU-KgG47s5rJKxUdmCZVrRI6cMld2xANVacbna8tT4jiDP94QmvJd7SywJBhf3Net_g1p4KPPgtPnWxxOYapQRPXVxtw5h7HnjGgW2Ovx0f1mYiovlURjsiNVwQwq6JGh9HnWbOSEQYvF0AFWqJ1w="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0QJgHm7ESC-WIMzAJzNxne2vr9gOLbgj9Fdy49GCmkwoXpb6CdpwWZ4idw6x1bdFDRFsY6FT6Qjzp5nHlJVxifUCKJGVxRc1DtaYV9cemZ0rvMwDP-5W_Uz-4Llz2B7W_PgGXMY8aRF-3QY9ilYFCL-TLaROCZkb9dkI="
-        }
-      ],
-      "scrapedAt": "2026-06-15T13:00:02.366Z"
     },
     {
       "id": "social-5e9fd0f3775b",
@@ -3637,26 +3494,6 @@
       "scrapedAt": "2026-07-11T08:44:05.684Z"
     },
     {
-      "id": "social-dd2f2221672d",
-      "title": "Offener Mittagstisch in Haldenstein",
-      "category": "family",
-      "description": "Peter verwöhnt uns mit einem feinen, preiswerten Mittagessen.",
-      "date": "2026-12-03",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Haldenstein",
-      "locationName": "Haldenstein",
-      "lat": 46.8833,
-      "lng": 9.5333,
-      "image": "",
-      "organizerUrl": "https://www.graubuenden.ch/de/haldenstein",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-11T08:45:39.847Z"
-    },
-    {
       "id": "social-a281693df4f4",
       "title": "Waren- und Viehmärkte 2026",
       "category": "markets",
@@ -3900,26 +3737,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-14T09:10:09.874Z"
-    },
-    {
-      "id": "social-83896520bc49",
-      "title": "'Story'-Quiz",
-      "category": "family",
-      "description": "Quizabend in Teams von 4-6 Personen zu verschiedenen Themen wie Sport, Gesellschaft und Musik. Anmeldung nötig.",
-      "date": "2026-12-03",
-      "time": "20:00 - open end",
-      "price": "Unbekannt",
-      "municipality": "Thusis",
-      "locationName": "Story Thusis",
-      "lat": 46.69,
-      "lng": 9.4,
-      "image": "",
-      "organizerUrl": "https://www.guidle.com/6t4S8k",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Guidle",
-      "citations": [],
-      "scrapedAt": "2026-07-14T09:11:07.196Z"
     },
     {
       "id": "social-dc42a14c6eae",
