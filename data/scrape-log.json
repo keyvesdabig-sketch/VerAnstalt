@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-04T06:28:09.582Z",
-  "eventsTotal": 29,
+  "timestamp": "2026-12-05T14:48:27.842Z",
+  "eventsTotal": 28,
   "eventsNew": 0,
   "eventsUpdated": 0,
   "eventsEnriched": 0,
   "enrichmentErrors": 0,
-  "eventsCleaned": 0,
+  "eventsCleaned": 1,
   "sources": [
     {
       "name": "Chur-Kultur",
