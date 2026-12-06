@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:01:06.192Z",
+  "lastUpdated": "2026-12-06T16:03:37.969Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -42,27 +42,6 @@
       ],
       "scrapedAt": "2026-05-24T14:10:44.547Z",
       "legacyId": "social-1779631844547-DomatEms-13"
-    },
-    {
-      "id": "social-1466eb804f02",
-      "title": "Weihnachtsmarkt",
-      "category": "markets",
-      "description": "Christmas market organized by Verein Weihnachtsmarkt Tamins.",
-      "date": "2026-12-05",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Tamins",
-      "lat": 46.85,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.tamins.ch/weihnachtsmarkt",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-24T14:13:49.600Z",
-      "legacyId": "social-1779632029600-Tamins-25"
     },
     {
       "id": "social-ebebcd6a446a",
@@ -126,26 +105,6 @@
       "citations": [],
       "scrapedAt": "2026-05-24T14:13:49.600Z",
       "legacyId": "social-1779632029600-Tamins-28"
-    },
-    {
-      "id": "social-09ba6c213c56",
-      "title": "Floh- und Gänggalimarkt Chur",
-      "category": "markets",
-      "description": "Grösster Flohmarkt in der Süd-Ost-Schweiz mit vielfältigem Angebot. Am 'Röteli' Tag.",
-      "date": "2026-12-05",
-      "time": "07:00 - 14:00",
-      "price": "CHF 5.00 - CHF 15.00 pro m²",
-      "municipality": "Chur",
-      "locationName": "Arcas",
-      "lat": 46.8488,
-      "lng": 9.5322,
-      "image": "",
-      "organizerUrl": "https://flohmarkt-chur.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-27T10:52:24.610Z"
     },
     {
       "id": "social-65ce6442962b",
@@ -740,47 +699,6 @@
       "scrapedAt": "2026-06-02T11:17:46.168Z"
     },
     {
-      "id": "social-448cd352019b",
-      "title": "Samiklausbesuche",
-      "category": "family",
-      "description": "Samiklausbesuche organisiert durch FC Bonaduz.",
-      "date": "2026-12-05",
-      "time": "00:00 - 00:00",
-      "price": "-",
-      "municipality": "Bonaduz",
-      "locationName": "Bonaduz",
-      "lat": 46.83,
-      "lng": 9.4,
-      "image": "",
-      "organizerUrl": "https://www.fcbonaduz.ch/jahresprogramm",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "bonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhbL3SUTLcxBgwsYWX7RWQQnpDYCgHuVD1ov1WxAd873nZn6RN7S7UyDjCKeQRaDM3_ue57Zhlxh8UU_YpCgpQfcDmUlwQmR39dphqT0dE1nVXzvSvC5RodIVsxWusdoN80NY-Iuyo1u4a"
-        },
-        {
-          "title": "gewerbe-bonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERVQjr06_gddWpmMkeKCwjQiwo_C2eiZ0Z-EhoPDsvsxSj2wAFntljaZsX4YEGcHpgpKonrGxaEsZtXXf_Wc7YXa1PW-jNooCDjL20H516vvfbwGuXLER0mge3pgbGmDND8g=="
-        },
-        {
-          "title": "fcbonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV1CIUaubcHhWHpS-kHOErWnkTF3u27s6q-f9R6gmG0TrvmJsASnYz_uAZZLfj-ounBqKVQbBOVOWLy92yTO8w4V9DsfZ1T6wiLGH4SfAsU3ZwYpbyoOShO_POsZjR2Q=="
-        },
-        {
-          "title": "fcbonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-edXZvLOi_YsomnZoCXIzcq23GAhMo1goq6vpsLv4XCQi3a1Ne5fNXY_448fNusIIgc2eVZRMOYRIMIoakSNlWIaNnd1fK3lbwyej427gK9OhcwrdAfTQS2acE4VvqTYJ"
-        },
-        {
-          "title": "senioren-bonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH98gdwxvosomrNJYLdNYs1oVG80OMPPv6hWmIWnOFEgpbFcWzklEDFe2X5-XRo8VAgLDOS38TPn6WQBJy0AY-7tznJLE_Rk_89pZi8becTGKSQ2bwFEPI0bd0B1IUXAi-2KhYSaw=="
-        }
-      ],
-      "scrapedAt": "2026-06-02T11:21:47.565Z"
-    },
-    {
       "id": "social-00aa3b536ce4",
       "title": "Roger Stein concert",
       "category": "music",
@@ -1223,87 +1141,6 @@
       "scrapedAt": "2026-06-07T10:07:15.743Z"
     },
     {
-      "id": "social-afe18ad36381",
-      "title": "Gänggali-Markt",
-      "category": "markets",
-      "description": "Erster Samstag im Monat, jeweils ab 07.00 bis 14.00 Uhr.",
-      "date": "2026-12-05",
-      "time": "07:00 - 14:00",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Martinsplatz/Arcas Chur",
-      "lat": 46.848,
-      "lng": 9.532,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-08T11:51:07.392Z"
-    },
-    {
-      "id": "social-0f1f1e42e57b",
-      "title": "Weihnachtsmarkt Tamins",
-      "category": "markets",
-      "description": "Weihnachtsmarkt in Tamins, organisiert vom Verein Weihnachtsmarkt Tamins.",
-      "date": "2026-12-05",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Tamins",
-      "lat": 46.84,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.tamins.ch/leben-freizeit/veranstaltungen/weihnachtsmarkt",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "tamins.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNkW22wE822jtjk1KatX-uCx_FVu6QHj-HSfj-v2bETu5GMwcySoKtYRIn7MbpATQrd8mbr856Fvv8DB1Cr1Qc6o2glRU12ljX0tWLNALedJHyQheSLlfIKFBc9bwwVZ6H"
-        },
-        {
-          "title": "tamins.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSavwx_ENdQ2dx1NmBx5tbty2Q4hmhcS9N6AB7yGLFqJPYvIKMTG_LImiVmF1UUO0NBKfmoMy69OIAUgykPmzqfY_YXBdmZCt0-PpMPwjO8EGKaLJAgFb-v3tdZJpNARMbCjEhoyZCDpY="
-        },
-        {
-          "title": "tamins.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF6TYAhLCPqrlqRLdFw7gyfuoXw2N15LaIIbqXmONnfEP_AueEj5by2v9hlkiO0Q4BwjX6KhTxVAa9fal5Mjv9G6wZ9qxE0pUAf73tIuO8B0H5gbC4Io092F60BYpdxjzP2X2Du_4Vjw=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI5fFJKg_mkeXChv66hxfZOahfm--VUcpcXEIZJTOEuH1KAVdJ6R0bV-FaUn_FCChmKLx_FLpurt_R8QoJMC5JcPS9EXIMPRcYPWBPNOqRX2AQsPWYCmARIgBxYemcolbPgb5mixiGvDdWa7hm_tlk2vFpTDaIU2i_R_usEMUzblbQ3cQFhNtmB4LOxfDxFHXomWxA_1MpUjo="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUBN09CNASs0BcOOgbk7iG7NdKWRGnUWw1-lkg1Jkpf7Z37twZY9qQY_r7L40J2vdHUhpuZvEboQIHSqRn78tDrrqISAzuQwtpr5i9xNBFBNuQKBTpCsBtqqozVziVacYh6ptVUlWXbrgMaDNud6fP3LqnDIcJoQ_fLQiVCSLpKsoiEWDsaBDeYPC5xivyVICBLCHpBtNpYKHUsfgzePg="
-        }
-      ],
-      "scrapedAt": "2026-06-10T10:56:41.226Z"
-    },
-    {
-      "id": "social-1066447d89f9",
-      "title": "Samiklausbesuche (FC Bonaduz)",
-      "category": "family",
-      "description": "Besuche vom Samiklaus, organisiert vom FC Bonaduz.",
-      "date": "2026-12-05",
-      "time": "16:00 - 20:00",
-      "price": "Keine Angabe",
-      "municipality": "Bonaduz",
-      "locationName": "Bonaduz",
-      "lat": 46.83,
-      "lng": 9.4,
-      "image": "",
-      "organizerUrl": "https://www.fcbonaduz.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-10T10:59:15.254Z"
-    },
-    {
       "id": "social-4b705b675542",
       "title": "Samiklausbesuche (FC Bonaduz)",
       "category": "family",
@@ -1406,47 +1243,6 @@
       "scrapedAt": "2026-06-12T10:58:18.374Z"
     },
     {
-      "id": "social-d99cc2329fca",
-      "title": "Merry Blissmas",
-      "category": "music",
-      "description": "Merry Blissmas ist zurück – und legt 2026 noch einen drauf.",
-      "date": "2026-12-05",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "AREON EVENTHALLE CHUR",
-      "lat": 46.8521,
-      "lng": 9.531,
-      "image": "",
-      "organizerUrl": "https://www.areon-eventhalle.ch/programm",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkhuU6esDpW-Fz7b8iMGqcQy-Hw3itq6nPoDdaskD5kzclMrN90ASUAINHTL-Vsz2XVpiX65tg3SYs8g2MRJxJyYbLpv8WduF8gOJi2KmlaYWL8v5uQz8rafeG_soGas90NtYtSr9B4g=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRX94c_-i9aV2dPKzZHf8moEoh2AQlRzwBWqSoKhs4hyqcNN5Dx8t1KDoDOyEtaSP5YUp0ukca3XyBocxpcaWFxkP1TafwSx2eS1P2SKD6uZHKMhRuT1SUWT41rcJexDmaZz5-GB7u2HazluGIPVl9PlndQ6oSOIETWWpAqEm2Mra5hQLHEde-tw8-UqNYu6a4nMItn314"
-        },
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL5CsjCDGm_rC9cIhkJFv07_XLYyG0hvT7hJeMC-ykNci6L-JMuvlj2h7T94oSBi1KjwHosytjbIYGLGrWfdfRboWfw0Ua5Q_Dq13sOw=="
-        },
-        {
-          "title": "jazzchur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED_--edssILss_hZcX479eKvqNLIJMfTxrTOpOSkKHkQUG28xqi5L3iLkib3BLEp4oHN8NFoIavZW2cPjsERvHd1dUhlktTHIi0c9s7YZNGRDKcA=="
-        },
-        {
-          "title": "ticketcorner.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_-zAumhLZktm_wBnSQ1g7Y1lQ4jGIpDqtDJ9jrm74Hnx8czuuHaxnRrWxx9i13X4jBwhH_RwJIkKDbHDKCh8LPUjZME8FTgSOmaP4TaLy8s0gUWMop2_4eeyNgl3YmZ4QeIgc"
-        }
-      ],
-      "scrapedAt": "2026-06-12T10:58:18.374Z"
-    },
-    {
       "id": "social-475dd0cccc3b",
       "title": "Stubete Gäng Samichlaus Tour",
       "category": "music",
@@ -1506,26 +1302,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-7e7508036ead",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-05",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-72eacffa9e0b",
@@ -1928,26 +1704,6 @@
       "scrapedAt": "2026-06-13T10:03:08.667Z"
     },
     {
-      "id": "social-4893f4855751",
-      "title": "Merry Blissmas ist zurück",
-      "category": "music",
-      "description": "Merry Blissmas is back and adds even more in 2026, likely a musical/comedy event.",
-      "date": "2026-12-05",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "AREON Eventhalle Chur",
-      "lat": 46.862,
-      "lng": 9.529,
-      "image": "",
-      "organizerUrl": "https://areon-chur.ch/programm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-14T10:21:06.359Z"
-    },
-    {
       "id": "social-b29999233907",
       "title": "Offene Turnhalle",
       "category": "sport",
@@ -1987,47 +1743,6 @@
         }
       ],
       "scrapedAt": "2026-06-14T10:25:11.829Z"
-    },
-    {
-      "id": "social-5e9fd0f3775b",
-      "title": "BLISS Merry Blissmas",
-      "category": "music",
-      "description": "Weihnachtskonzert.",
-      "date": "2026-12-05",
-      "time": "Unbekannt",
-      "price": "Unbekannt",
-      "municipality": "Chur",
-      "locationName": "AREON Eventhalle",
-      "lat": 46.8623,
-      "lng": 9.5162,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/events/customs-market-in-chur/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "churer-wochenmarkt.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGISXBvFGphorC4ASccyIF_SKB6jzlW8arAQlawKJhW1QSNtiYtZveQyu5kGnNaUrd81ApzmJDQUZVWdvUwR4UNVBOKl5bDv0CCE-dF60iPbCzAJXocQ_zr"
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBusz9cZki3Kx-rSOmZd2Lso6q4lg88WCmTDjHmhPX6bycJVqzqp-Njq8HvlYarfyOMfpswvQsWv27L9SyHbhE8aZMGJernY1m-YTzC6p20l8gs_74jFxnVZ2GQZKuQ1D1JABZbFmU6vl-By4="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF52YTN6TukcHmhGUiovvbNM-TJiFk6kkr0fH7JXLhY30pjWpRrHH6EpsDmIHMSsg8VubLOI9mjx5lNshmk0tQ2WHpelGXZbeRJ_uwQtSe9AYlMlCTUcyBQ7RM5jsTR-PytndeAt9xZ"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyXriZrRU7azZcq64eYy8uzWeLm7CMjE3zNLcHS6-CTHEOitoU-KgG47s5rJKxUdmCZVrRI6cMld2xANVacbna8tT4jiDP94QmvJd7SywJBhf3Net_g1p4KPPgtPnWxxOYapQRPXVxtw5h7HnjGgW2Ovx0f1mYiovlURjsiNVwQwq6JGh9HnWbOSEQYvF0AFWqJ1w="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0QJgHm7ESC-WIMzAJzNxne2vr9gOLbgj9Fdy49GCmkwoXpb6CdpwWZ4idw6x1bdFDRFsY6FT6Qjzp5nHlJVxifUCKJGVxRc1DtaYV9cemZ0rvMwDP-5W_Uz-4Llz2B7W_PgGXMY8aRF-3QY9ilYFCL-TLaROCZkb9dkI="
-        }
-      ],
-      "scrapedAt": "2026-06-15T13:00:02.366Z"
     },
     {
       "id": "social-4ae0f6cfcb90",
