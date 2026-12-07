@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T16:03:37.969Z",
+  "lastUpdated": "2026-12-07T20:24:19.090Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -168,26 +168,6 @@
       "scrapedAt": "2026-05-27T10:53:05.727Z"
     },
     {
-      "id": "social-1bb95afe22d2",
-      "title": "Samiklaus-Feier im Wald",
-      "category": "family",
-      "description": "Samiklaus-Feier im Wald mit Risotto und Punsch, organisiert vom Verein Eltern Tamins.",
-      "date": "2026-12-06",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Wald",
-      "lat": 46.833,
-      "lng": 9.429,
-      "image": "",
-      "organizerUrl": "https://www.eltern-tamins.ch/events",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-27T10:57:09.269Z"
-    },
-    {
       "id": "social-52f8a0307b24",
       "title": "Nelly Patty-Konzert",
       "category": "music",
@@ -309,47 +289,6 @@
         }
       ],
       "scrapedAt": "2026-05-28T10:48:01.148Z"
-    },
-    {
-      "id": "social-861701990e17",
-      "title": "Samiklaus-Feier im Wald mit Risotto und Punsch",
-      "category": "family",
-      "description": "Samiklaus-Feier im Wald mit Risotto und Punsch.",
-      "date": "2026-12-06",
-      "time": "unknown",
-      "price": "unknown",
-      "municipality": "Tamins",
-      "locationName": "Wald Tamins",
-      "lat": 46.85,
-      "lng": 9.4,
-      "image": "",
-      "organizerUrl": "https://www.vereinelterntamins.ch/events/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "tamins.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhwARCI227ud5wFTjMvJ9AO7SewPWyBh6dGuDiEXYJ0-pWXAVR2E-YDfQt4pBuIKIFLiEdZ5BVWEme-5Cl6atqaTaQIgOWhQYj3XbsvI7KiN6BpD9YSV_hFHXbE1NWJWaT"
-        },
-        {
-          "title": "tamins.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErGmiZM4P9DtSyD42oISvXssqv81if1Hyqr7_J3S6rKpOMscyR05A29UCd5PXcdOoO0fOUPKOaNxFzUoNzseSf3OA-BFJffzZWjrScpfAb5CdN8DvLksWitr_rNlFF7_yzSAmUd4_FP0k="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRvI93Uked_Ry2QouX3lGZL5Zozz5s7hY8ipQ7Ni3pVK8JmO5kkPtozzTC01gzrPoAk_W0WDFq_yjXI_sQYQVZ1qPGoYsyHNKWmzWD82_mX15xZahJPPHam0Gc_YgVq2Arww898KLGffm-8hkLG5y1_9gBGNX8jNsn_R67ApYZJ8n3jXeacg7FM8_-57Gn3YIjpqSjnDYnGZQvOkN8fn8="
-        },
-        {
-          "title": "elterntamins.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb448nwCQs-Dy-kK-PoQY2JAeAgLDqwjHbQi0-3AGi1sKEGbB6RdsrfnCmM2uMH8Iz2zsrAjweg61PbdAeJUvjDSM3voyWT4pSv8a2P4YVv11rfd0IdQ=="
-        },
-        {
-          "title": "tamins.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa2VGMveZy6MjDS08htThFp6H5wtEw3LKhEIty7IGgxEWVgUyg06Czn8xoJZX4xwH6fcr-4_5H2H1O11kU0wnqnDVbRGSGqJdfSswjnaKtf0HdWOz3FQUIfGzDXM9xXJcTZkxYIduQflw="
-        }
-      ],
-      "scrapedAt": "2026-05-28T10:51:30.982Z"
     },
     {
       "id": "social-eab6fc95f4f9",
@@ -916,88 +855,6 @@
       "scrapedAt": "2026-06-05T10:46:09.189Z"
     },
     {
-      "id": "social-57b1c08a9693",
-      "title": "Samiklausbesuche",
-      "category": "family",
-      "description": "Besuche des Samiklaus, organisiert vom FC Bonaduz.",
-      "date": "2026-12-06",
-      "time": "Ganztägig",
-      "price": "Unbekannt",
-      "municipality": "Bonaduz",
-      "locationName": "Bonaduz",
-      "lat": 46.82,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.fcbonaduz.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "bonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGptEszfrs3N_Kl21aJ8meIhJGpyOhUvs4_apb1kjB3UigZH0Sth61XBw7Zq4XpQSyIyXlsbkhSD3dxnbwfdKvKcvDDS7w5WqJrA6xNDx3W6scRBZBm68zh1FkDcRSYmJu4vGQl1ylb2rFc"
-        },
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjBP6H7o98CKReOu_KeK3wbNfOvizb6bgGP0L1V9p4Ioiluf5Z67fIZ0JmtOx-j1hJPcP_hrbSRzR4Y5Jn_U6UeNqLruhUQ3-B8bKv7g=="
-        },
-        {
-          "title": "gewerbe-bonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvAD1cDc1mQaiRccNEtyS51d_zXvJkkBh7SJIZGQ1tsk5gG1LVzdMJywpDmn2B0BfiIcQdHgJzmB70kCukxoJo-cbtkmVkvLhFuDMIMPDmhXdAdi6mi6-XBIb4tQgj_-VPrQ=="
-        },
-        {
-          "title": "fcbonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN929xi5QRqBrpu00AbV9aKaMinR-9H24s0o3eq6SsDruyK4pzvhMc5Th9p1trcucN9vW8cWdqJLC_GksrF465GswncNltVDnMxVPnaY1-oIogHeDk"
-        },
-        {
-          "title": "fcbonaduz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESD74mMVfIXl9J45i47capZ8WgiLSUZ3DbQC30VSIeXYiWp1zaK-ZP3dOLPIt_SPKzfsS_aJjOYUKTGlAKDfb3hsxu6PeoI5Col8-4xKy4EZmHuHqIAMJHDw2hUzCEMA=="
-        }
-      ],
-      "scrapedAt": "2026-06-05T10:49:42.490Z"
-    },
-    {
-      "id": "social-bead058834e5",
-      "title": "Jahresausstellung der Bündner Künstlerinnen und Künstler",
-      "category": "stage",
-      "description": "Jahresausstellung der Bündner Künstlerinnen und Künstler, zu Gast im Labor: Preisträgerin/Preisträger Kunstpreis Bündner Kunstverein.",
-      "date": "2026-12-06",
-      "time": "10:00 - 17:00",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Bündner Kunstmuseum Chur",
-      "lat": 46.8529,
-      "lng": 9.5303,
-      "image": "",
-      "organizerUrl": "https://www.kunstmuseum.gr.ch/de/ausstellungen/vorschauen",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ4tamPMA0JI4baszSC2bIQ2cn8WL10C4YYWNFCESQmmg02x8ws9KOt1R_zuoSz272IPAbL4LR2LMxMv0QAU1yk_zERmRnazJ0pJnXilZm_OSDo__Y4ZqKnbIBj7gm3LCM_6_CbntIEg=="
-        },
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVE2-GUoFFXL0PIPBvsxKAQPfD4By_RX6bkZmEIZnl9wiX3cOM83RUs0r1djfs844LtgkhNYozIG4MW9t0dpKTuOoamauZvs-NLzZrrQ=="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6pBqFAF5mSuG3l2L7ajGZejSydNl9LlyaG-L9kkFV4FEIY_KGwayiq395dHP76ioOdXd9cVQ-277B8fDXumlVhbzuW-UnhCFaMm3v8IGPuusDmTcsahWWQ3e8-514mEqLX0mKMMnqua5_Zy8"
-        },
-        {
-          "title": "churer-wochenmarkt.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMVcVDX7GHFUFlLu0fWVKzRzmaseZbsVsvKLNbtp2yQqSvigitqlgkTswQp3l5AdXl3s15mJ1vU19HEThNRtaNyzSXhk4Hj_0AJy9doXHemM05eutFdns8OA=="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfhLs_3WLFTMkp-4KD_Xb4tjol307hkja6HEC_QLeZ1AKiPN60i0KTNCU538PySRbAmfmiKlpEp1tBkdoiSMv0epICJhEAloBvhedqYWrZsZ5JUaMWhe4k"
-        }
-      ],
-      "scrapedAt": "2026-06-07T09:57:55.114Z"
-    },
-    {
       "id": "social-41f290b8fb74",
       "title": "Sammlung Ulmberg (Ausstellung)",
       "category": "stage",
@@ -1100,108 +957,6 @@
       "scrapedAt": "2026-06-07T10:05:20.402Z"
     },
     {
-      "id": "social-fde9be48fe31",
-      "title": "Roger Stein: Alles vor dem Aber…ist egal",
-      "category": "stage",
-      "description": "Eine Performance von Roger Stein.",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Kino Rätia",
-      "lat": 46.68,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://kinoraetia.ch/",
-      "ticketUrl": "https://kinoraetia.ch/",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "kinoraetia.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyyVCeZ396YF6UINId3fqm8syHzH41t5v5sMJMfOwvCkvQV_kGNCFmOsKrZNQOy-fQXYlLhHkhzvaJ1I4b01aDUjwebn3EidmH_HgdJ2ctwQ=="
-        },
-        {
-          "title": "guidle.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7m5U133tQnC8jkIKXMGzoXnvufJc9j504Ts8RL6iQ4UutbOUtKPJWXSpA3RYxL9iCdfWwhBykIlTB2vz6hZOAdPuw-xyJdwPLIGpwk2T_FAAqCEffLsZ6S4p_n7Rc1sOng2mqMP5JmLxVRza5wMfuB06ZKs33zijKOIfsBUlc17Gt6ARwik6OWe5ryLLINziWk5TSOyUyO7IihNWleA=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFslklmgm9y9aDuNFWFFHLJw9YetowuEe_FU3-V3OqFaLDppQEz1BMHOynqGlu1-yxxK6Sv0twSdqfIt1DKh6dHnIwXYo8CZP9OAdFrQq-E52BJAVeVEKFdmSCvWTfetJrB4lHi5sC9IKg4tTCt8mVpuTAZcoD7Ge0ZLC7AbZARGr9g00xnTlWXK0ythgGq5HWXugutA=="
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELisOCXj7FUhMwjpUxKs_iDsO--lSYea3WIgdK2_MyjHc-iFgHOo-ZfN2NRAs5Gy2vxUTReh68tE7BUKyL9FeKWZ1A1T8cDTiEDXiDnahrWzwmYXtTVNjaL1DtPNnIMl9XxgXWlBONAOHfo05ZBtcjHqDr"
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3uqCLBwkT9Rz3ed4j0hcvY9yqv53HBFnICxMkMQxt23upLoz4bAbBbjpsmwHL3kt9HcFfJ2NCqIIkACz6Kmwxd7eDYUfEZ0tt8l9d-E5juSMJ3Mh5xxtpXRUSjD5lIhh6DIrdFmzCdqRk"
-        }
-      ],
-      "scrapedAt": "2026-06-07T10:07:15.743Z"
-    },
-    {
-      "id": "social-4b705b675542",
-      "title": "Samiklausbesuche (FC Bonaduz)",
-      "category": "family",
-      "description": "Besuche vom Samiklaus, organisiert vom FC Bonaduz.",
-      "date": "2026-12-06",
-      "time": "16:00 - 20:00",
-      "price": "Keine Angabe",
-      "municipality": "Bonaduz",
-      "locationName": "Bonaduz",
-      "lat": 46.83,
-      "lng": 9.4,
-      "image": "",
-      "organizerUrl": "https://www.fcbonaduz.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-10T10:59:15.254Z"
-    },
-    {
-      "id": "social-507cab505b07",
-      "title": "Weihnachtsmarkt / Landquart ladet ii",
-      "category": "markets",
-      "description": "Die Landquarter Detaillisten öffnen pünktlich zur Vorweihnachtszeit ihre Türen für einen Weihnachtsmarkt mit besonderer Adventsstimmung.",
-      "date": "2026-12-06",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Landquart",
-      "lat": 46.94,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "https://www.landquart.ch/maerkte",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "fclandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHbKWLxX79cWl_-ATpXG8_MfpyfbSOfJ_7tpQ9TDg1qH_ol_JCulek9NMx-eQItz5I1vE5l1j0n8BLfOpLbOwMG7FrOlDqHIqaSwgy1FUnQTFF4mp_umKEmpsb7P8VeDENwMviLfdvd90="
-        },
-        {
-          "title": "seetickets.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlecyadShSdV8aTpz4BC6ug31vPv1OAiwmSqi4_bUAgsv7Xqt0wKCAV3tcq9CmXYYiOAqwbU3cA0n8ucEjpFjhE6e8_6XYXEqGKk10-bKRaV2EZz12VtYcZIj5LOdLMdaatydCvvZ0H6tBLk6DiXr9ZSonxetFck7odOUBdRDGVHqWOo0M"
-        },
-        {
-          "title": "ticketcorner.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfLLJ1zDSa35_qcUNo3g0sYVLEk3wiQv4fTJPx63u5WkGJIsDIlOJugmfuPJGKbcTWSkWd8iLyEqvwfHiMpvjrgU_ArSLKc5RpjetdsnrreLybo0HNhknH3M6X0QMeZH-gHRHVOzqjSnffbw=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz9HlrxGDU81A7VJl51LzeyVYr7G0t2PYSIgnTEeQ8u-LHLorK2ULYNSdUdBE1w1D0r-BHcFwM0Uhc01OVnSAyOY3s8dytnu_MvqLf9xZtUUy8iRX3_z6bd7BgQKVwFIou3c8CMicg0MvRQ39-qSvzJdEtv3da0TSZ4Uyl-Ow1qhCu1BdvupFIvZ_N7MRQHSacbjeMuP5-jx-GRil4yc8="
-        },
-        {
-          "title": "ticketcorner.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvCzc7NJ0ikF3UiVLbva9cxTTKl1Es7apKab6ZiAytLtU3P91-lsi0Hji_lbTWrtQZ759GVfZL39MKE8a13aO3fncLTB4jSoaoBfmO__S-mZpnsYzvfiS-CSRCiSl2MOxyzsQrMajSNmGu_Oi_pe_fbuqNdnABhWWZ4X0MESHZo0QbgeX5v3sQUJa86c8uMh31PdumVzS3N8gZSst2P0Vv9UYuiiDna_E="
-        }
-      ],
-      "scrapedAt": "2026-06-10T11:02:25.271Z"
-    },
-    {
       "id": "social-1f3349a99863",
       "title": "Stubete Gäng - Samichlaus Tour",
       "category": "music",
@@ -1302,26 +1057,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-72eacffa9e0b",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-06",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-e092fd8475f7",
@@ -2611,26 +2346,6 @@
         }
       ],
       "scrapedAt": "2026-07-03T10:00:54.073Z"
-    },
-    {
-      "id": "social-511e65233610",
-      "title": "2. Advent",
-      "category": "family",
-      "description": "Gottesdienst zum 2. Advent.",
-      "date": "2026-12-06",
-      "time": "10:00",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis (Reformierte Kirche)",
-      "lat": 46.896472,
-      "lng": 9.566417,
-      "image": "",
-      "organizerUrl": "https://www.ref-kirchetrimmis.ch/gottesdienstplan",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-04T09:18:47.913Z"
     },
     {
       "id": "social-86f97ea2d1f4",
