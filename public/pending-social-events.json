@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T20:24:19.090Z",
+  "lastUpdated": "2026-12-08T19:13:33.313Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -1059,26 +1059,6 @@
       "scrapedAt": "2026-06-13T09:55:17.671Z"
     },
     {
-      "id": "social-e092fd8475f7",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-07",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
-    },
-    {
       "id": "social-10282a08f58c",
       "title": "Adventsfenster",
       "category": "family",
@@ -1743,26 +1723,6 @@
       "scrapedAt": "2026-06-18T11:10:23.171Z"
     },
     {
-      "id": "social-7df1998874f7",
-      "title": "Buchstart für Kinder (0 - 3 Jahre)",
-      "category": "family",
-      "description": "Veranstaltung für Kinder von 0-3 Jahren im Rahmen des Buchstarts.",
-      "date": "2026-12-07",
-      "time": "15:00 - 15:45",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Bibliothek Landquart und Umgebung",
-      "lat": 46.953,
-      "lng": 9.537,
-      "image": "",
-      "organizerUrl": "https://www.bibliothek-landquart.ch/agenda",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-18T11:16:00.472Z"
-    },
-    {
       "id": "social-66ab9d2d5f21",
       "title": "Öffentlicher Schlachtmarkt Grossvieh",
       "category": "markets",
@@ -1802,43 +1762,6 @@
         }
       ],
       "scrapedAt": "2026-06-18T11:18:11.850Z"
-    },
-    {
-      "id": "social-694af3807315",
-      "title": "Klausabend",
-      "category": "family",
-      "description": "Klausabend der Schwyzerörgeli Fründa Felsberg.",
-      "date": "2026-12-07",
-      "time": "19:00 - 23:00",
-      "price": "Keine Angabe",
-      "municipality": "Felsberg",
-      "locationName": "Felsberg",
-      "lat": 46.8488,
-      "lng": 9.4939,
-      "image": "",
-      "organizerUrl": "https://www.schwyzeroergeli-felsberg.ch/kategorien/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "felsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4QXDgsu4x2dPexGc5ThfeeITTnwQncN434UAIUDUqzOlzEGKSwwQpvdvwUcWiFWUTn2PEzNgCl2lt8ue4Dg_Y5WoewYU_POZdmYK89W5Zn5jtYKtuuaGVT6_A4PUAraEpGf9R"
-        },
-        {
-          "title": "felsberg-vereint.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-lQ14YnPOfQda8yEkEShvcEzALg_LxYNRPMkalADpBSzUn-G08rDUFsVndhVNyzalIV7nJCldPDV_KOaGB18CUDuUXZuio01rH00jLduGT4DXngfI3a4FEvnauGchgw=="
-        },
-        {
-          "title": "sf-felsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhF0axP9HUHL2YadHVkVzE1OS4gYes_aJL-aHXfvbeLQVZU5z5WcXTaxg_sTI1xXEQvSAf2C-p8Q1tuS55VyEsJycr6gqeWloJxsJtAo8UerlkydIOLwh0mPyKAuHCvb1uSUsExPwHaFBgifz6xg=="
-        },
-        {
-          "title": "sf-felsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpdBo-COWCPtajPUBa2_no1oINaat4DkhzES7ZXNBJui4uLYqFqa2VO8-eZmqtohDsMVTVfTTmOm73ntIHHdlkGxaHfCMKwWHfAnJ_VuOwiRbItHEwCzfC3n7SPxjZjeNAqDJAn2cJ7ZbwcGms"
-        }
-      ],
-      "scrapedAt": "2026-06-21T10:28:37.826Z"
     },
     {
       "id": "social-20421563e38b",
@@ -2023,46 +1946,6 @@
       "scrapedAt": "2026-06-23T10:31:56.516Z"
     },
     {
-      "id": "social-a6099e45c9a2",
-      "title": "2. Abokonzert Can Çakmur, Piano",
-      "category": "music",
-      "description": "Klavierkonzert von Can Çakmur, mit Werken von Schubert/Liszt, Helmut Lachenmann und Frédéric Chopin.",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "price": "Nicht spezifiziert",
-      "municipality": "Chur",
-      "locationName": "POSTREMISE",
-      "lat": 46.852,
-      "lng": 9.529,
-      "image": "",
-      "organizerUrl": "https://www.konzertverein-chur.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-01T10:39:34.006Z"
-    },
-    {
-      "id": "social-8a8309335f8b",
-      "title": "Filmlesezirkel",
-      "category": "family",
-      "description": "Filmlesezirkel.",
-      "date": "2026-12-07",
-      "time": "18:30 - 21:30",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Bibliothek Landquart und Umgebung",
-      "lat": 46.96,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "https://www.bibliothek-landquart.ch/agenda",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-01T10:48:24.275Z"
-    },
-    {
       "id": "social-ef881012a035",
       "title": "Sprachtreff GR",
       "category": "family",
@@ -2121,47 +2004,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-01T10:48:24.275Z"
-    },
-    {
-      "id": "social-d9ede3ce1e70",
-      "title": "Konzertverein Chur - Can Çakmur, Piano",
-      "category": "music",
-      "description": "Klassisches Klavierkonzert mit Can Çakmur.",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "price": "siehe Website",
-      "municipality": "Chur",
-      "locationName": "Postremise",
-      "lat": 46.8529,
-      "lng": 9.5228,
-      "image": "",
-      "organizerUrl": "https://www.konzertvereinchur.ch/konzerte",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkVFjrb_aRGA7zOt5u6WiwF-8faLNvsaM65Ye4ldxJsU-U4a7qMpClH8bJAE8DGVcgJHlDcKDH9F1X9T1BydOIvDkmPmdZpY4IH-E_mQ=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8AiVlaEWkZwKxx5fe9OxuF-RHhFdy9Ue5IoyFk122jWMhTRFy9QqjyqGWXgSIaI_fBXZdM4iXQPNgKTIQ_Ek7SZmxDYYM1K7gDijcvSCX9zSxPwdAt1AssRHFAHcpYe3eS4zSeGNvYg=="
-        },
-        {
-          "title": "suedostschweiz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGeB1UbwiNQ2gL_WRa-mRP53qg8KuREesEbdkMkwMlD3FX7gaH4DIx3hMFIqf4xDEB9XLSsU2X9-KwjPRjbDMTK1aSJTSXOLy-ISOVQpsE_dScOz3lExSue5AWmseoUAvIj2euadoQi27inRMXNSI19GL4tlkE9piwImHpHvYAyJhtB8X1jxCcGN-k6aPm32bz__s6RF12RAfbJ0KVX65_L7M="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwKsEKNoBwr78N19ysPL4MeExUK2369-x7B9xV2ehRYA9GyuQxAVZv_w-uhHK9MdEwDWdRP0yqmbF0SIid1EheSNl9HnQtp340dji360gyG7jF1SbzEOribEQ3E4ajSIBMKNmRYFpIBQ=="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYeArnKP5b6jdj3o2NIzBRRYf871YJ6bOVb_xsoeRHIN5DQJaYAhOrQ8uqNXXHqH037-h4nzkbJwZqoH34u35Adtr1lrFH0XX2pRd7ct6_0jkvE7su69OpzwNBBlUaaqG-u2mjOb5r-3mocJJL"
-        }
-      ],
-      "scrapedAt": "2026-07-02T09:54:56.002Z"
     },
     {
       "id": "social-30c496e0e078",
@@ -2244,47 +2086,6 @@
         }
       ],
       "scrapedAt": "2026-07-02T09:54:56.002Z"
-    },
-    {
-      "id": "social-c9f5509b180b",
-      "title": "Can Çakmur, Piano (2. Abokonzert)",
-      "category": "music",
-      "description": "2. Abokonzert der Saison 2026/27 mit Pianist Can Çakmur, Werke von Schubert/Liszt, Lachenmann, Schubert, Chopin.",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "price": "N/A",
-      "municipality": "Chur",
-      "locationName": "POSTREMISE, Engadinstrasse 43, 7000 Chur",
-      "lat": 46.8525,
-      "lng": 9.5269,
-      "image": "",
-      "organizerUrl": "https://konzertverein-chur.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYfUgFu1qaz3LoBjEG0iVBXrkbuj6VtmG1HN6JnI2aGXxRJQoOH0olD0aiAXeojbkyPWShhjC0z2Pc--6eTYZPkUgEFDJ1zY2ctR83Yg=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTsfovXF9vDkNLzHV6WIP0PbuiVofvJXvFaePCc1yLJW-8oYVDvx3PskqYyoBBs7wYaicVMhzikCjSlOKY-yTEP_dueEbekrfsYCZlmhNZMT43XH9dGFrYzd6eJr2K_1k_xjKP7Qp8OA=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2gix7_WOrVGBjBNM6T9ghnUvVhkVlrbav62kiVwoQ0VcqElPR5rPR6WzvytzfyX_-g3DNxzk6k0MLHqWmXWwG2yApnj-I4OgU7Urv5pNiqhSvWsN4oTEj0AZVw0R-WVkaeUvx4TM556boihUunhfBf945rbe2FeIFIgNJ"
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe-HsIGsQinOKLentIfEEJ7VONIqe1L8fBaGG5_aNtgKVvVombUvjjyJye6n16TWmlnp2752Z9qSxNhRLUhdAxXIq5ir2pJ_hsuky89jfS9-8Ybc1Wz2lgr47rSl1XG0a9QqO3FhL2H26uX2gEHcNIctM="
-        },
-        {
-          "title": "planaterra.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNqfK7yk9LVzm7wN2ONfxVTzyTKniCFjt0SfK05HYBxMccGo7Z8zwpqidxYBC4SbJbSxKOxyBNNWpMN7yv24dBZ2BD_pzYSf72W2lSwU2_sYQQU9uoNjpNUDHXr7yVHIdd37nDSBz0NDEVBizCSJeNBTBPJXGrL3aRs90v5V0C_P2XzN7L0fI="
-        }
-      ],
-      "scrapedAt": "2026-07-03T09:51:41.709Z"
     },
     {
       "id": "social-b166e7097015",
@@ -2475,47 +2276,6 @@
         }
       ],
       "scrapedAt": "2026-07-04T09:19:56.982Z"
-    },
-    {
-      "id": "social-b395a2b98e74",
-      "title": "2. Abokonzert Konzertverein Chur: Can Çakmur",
-      "category": "music",
-      "description": "Klavierkonzert mit Can Çakmur. Programm: Schubert/Liszt Soirees de Vienne No. 6, Helmut Lachenmann Schubert-Variationen, Franz Schubert / Franz Liszt Der Wanderer, Franz Liszt Vallée d'Obermann, Franz Schubert 4 Impromptus D. 899, Frédéric Chopin Ballade Nr. 1 g-Moll op. 23.",
-      "date": "2026-12-07",
-      "time": "19:00 - N/A",
-      "price": "N/A",
-      "municipality": "Chur",
-      "locationName": "POSTREMISE",
-      "lat": 46.851,
-      "lng": 9.533,
-      "image": "",
-      "organizerUrl": "https://www.konzertvereinchur.ch/konzerte/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4mZOyHZEnUwpCrznWS33pAwgDF9Ttm92hw9h0ddDUfKDrhfNJkTYnFWYiPBv7DHX6ToHUMnKurSF-U47EcZnAC1g9R3wWxCzVGTfxeg=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrepCql4BhLHShGL5qDzfoFetKAVqUhRJd_hYHHRGbqUny2BXFE9ej3OEZng0I1PIGqC_k8EYfyS1GUSYNCNnut_NCYHgbqQoVM5ZbKGncMDFrFFL_XQbod__MwlU80qm5ql9N_48E0O10tdfckWed1qZefDHgbEbIIzLW"
-        },
-        {
-          "title": "gr.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUIzgIcvWOaILikp0T6jkpviqosYGPzWwiF6h02NbTxrlqCM8paYIYILo3ncIKFFWAUwkF6-pZSwFAi_Kzs2DbZMcqbZhz-8pKOl_Xh7rD7A-Uz28Bga5kmeX2CcK-GSvjyb-brciJnkJ2V_OD9JqiB65-kbgsHyH2yxz5r7NOm7PgLQyf3KL_mBVMcmb2AVo="
-        },
-        {
-          "title": "gr.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuY0j7FrWYe1746KpZEDxvkYDUwbpNxiO3WEbFh0bAWBtPcDzH3HwcHio6FNFihkisPq2r0K3t6kAXm2M5prNccwFpf6u-sZNUi035IUne2_umT5r6xwgj-hT65Rktum0SDcQXJWZKAPeZMCmpAQ9SeMsnWqhJj9HO5rhW0_ZRnAKigdSMYg9wa8kM_Pmm89dwN7hjRZczfIyGG7YldN9Au41a"
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW9mTBDa54vEVQmCddWvNhFJujWv-wwkviCJwxE4_74C1m0ia_WyCaIas6gO6nlpV82Z-DY4PylibtpXUFp4yokUqywHcjSS21Xzxhx8B6PCbK_uXerXZZZIs2p_RsBDOvvJN4_nNfkii51yBu"
-        }
-      ],
-      "scrapedAt": "2026-07-05T09:37:02.492Z"
     },
     {
       "id": "social-f193427f0024",
@@ -3004,47 +2764,6 @@
         }
       ],
       "scrapedAt": "2026-07-11T08:53:35.370Z"
-    },
-    {
-      "id": "social-88524af9051c",
-      "title": "Can Çakmur, Piano",
-      "category": "music",
-      "description": "2. Abokonzert der Saison 2026/27 des Konzertvereins Chur mit dem Pianisten Can Çakmur.",
-      "date": "2026-12-07",
-      "time": "19:00 - 21:00",
-      "price": "Variiert",
-      "municipality": "Chur",
-      "locationName": "POSTREMISE",
-      "lat": 46.8504,
-      "lng": 9.5316,
-      "image": "",
-      "organizerUrl": "https://www.konzertvereinchur.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8zZDI8avxbnqKooW6JCftaM0Ff957V1YRRsg86D2qv_d9HDP22WqGsWV1ZxIfdFbTzapYk4rnTR3fmdQ92esXkwucs7AlhWZaOc9kCyZcscuRyJ5JCIT2nxj3XtRhWy3O4VAy21lV95cg0aYtovm_BvsJTATwYPRPL6kHe2bnnZoMmytsjU1gStRdrJ8zJ1cvBKs0"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWn6ZyVk87PYoUa21qnC_JgS7ow3AI3dRyuCx_--79yP2lRKl2WfT-Hxov0qN-wzKB_6QnFRVnAHRuM-_s9v3CcxkbiwyK5wMsOOJrl9c5XC5HBrQ2tRMkZQzf4mUIPRaHPb4YBF9GfjJzO_wiTT3uQBsnCKIcw4QudCx3"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI214oEz9eP3wjJ-b8vXZqi5HfcgGWPth3tIyTjJutCiFYk2MikgaBBVGn6s1OL7MTst3VWjID01NRf-MzFgbiFJYH21CvHHpgWce1h4Nq8W932CrNTNRhwyIqK4hWf7yVOECwN7Dge84kGKSPTsmKfYffIxRj1IkvduAyUi1TinUzrJdKlW7Nhc6_rRDGTJVvWpv-o-HwYw=="
-        },
-        {
-          "title": "guidle.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeo1-gC5H6sEN71sA_Wukcygk2Ogkl_UFKH8GzKUx7ONEOUX7ru-78Zk8Z4mHhBdz6j2OFxtOs77hf5gh4xk4K_q768rg-Q1hZ9RAStPx9hWtXe0Pn1c6YbeFEW3dpMDrmVis96k-83k8="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv2evYD8mTwPq6XKX_VGSExFxmzY4cBvKeNpu732oRD037xiMMNYkTSYacruoodq_TuHTANAzH7AFAtzDizlwTQGfzOrqUEGTpm7-qfKUh1u-naXLtdlkXHITflxj7g-LtA8f1d3pilod9q4L-uA0qyYCBduJV9R3T_jWr0QEQHfErDtyD9cQH0iGreSbB3UlCQb2EFrOzDbF7VCC_zlc="
-        }
-      ],
-      "scrapedAt": "2026-07-14T09:01:15.320Z"
     },
     {
       "id": "social-efada84b2e4d",
