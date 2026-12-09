@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:13:33.313Z",
+  "lastUpdated": "2026-12-09T21:55:53.981Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -475,26 +475,6 @@
       "scrapedAt": "2026-05-30T09:12:05.233Z"
     },
     {
-      "id": "social-e64cfeced104",
-      "title": "Maurice Storrer concert",
-      "category": "music",
-      "description": "Maurice Storrer concert - Contemporary Jazz.",
-      "date": "2026-12-08",
-      "time": "20:00 - 22:00",
-      "price": "Keine Angabe",
-      "municipality": "Haldenstein",
-      "locationName": "Restaurant Calanda Haldenstein",
-      "lat": 46.886,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "https://www.shazam.com/de/artist/207036647/maurice-storrer/upcoming-events?artist_id=207036647&context=overview",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-30T09:14:03.282Z"
-    },
-    {
       "id": "social-768619baf248",
       "title": "Chlaushock TV Zizers",
       "category": "family",
@@ -761,43 +741,6 @@
       "scrapedAt": "2026-06-04T10:39:44.339Z"
     },
     {
-      "id": "social-08646767e5bb",
-      "title": "Splera-Treff",
-      "category": "family",
-      "description": "Monatliches Gruppentreffen für Familien mit Kindern von 0-5 Jahren zum Austausch und freien Spiel. Kostenlos, keine Anmeldung.",
-      "date": "2026-12-08",
-      "time": "09:00 - 11:00",
-      "price": "Kostenlos",
-      "municipality": "Felsberg",
-      "locationName": "Gemeindehaus Felsberg (2. Stock, Schulstrasse 1)",
-      "lat": 46.83,
-      "lng": 9.51,
-      "image": "",
-      "organizerUrl": "https://www.projunior-gr.ch/unsere-angebote/pat-mit-eltern-lernen-graubuenden/gruppentreffen-felsberg",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "kirchefelsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb0_YscLah0kwWM5qdK_88Kq7tg6V_vnGzyvF2I3ctgJ2hWiUR_fb3Gd8JIK0U2vIOFTLYcX1mUOfpCkgGK1EDFMEgrkyD5KBec7EY58zRCQR1VQU_WKwjrFXY-A=="
-        },
-        {
-          "title": "felsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ79zutsYGX4VbCb9u4V0mawe8nhW6RJleZvy5xleJCAkJEzjnHOL4k-hTqoRFiHaU87m2K8qjlqtgSWlwbYGp9sdJP4Jq87AwsXHax0rhVCOX8JITusdNcP-c67qfhOSAkJMK"
-        },
-        {
-          "title": "projunior-gr.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOtl5Shw2S469VlSJDqMDRd38mZKLty9AV3JRORXXoLhSgT4_wGO_V-WeX-8llunalW-sRakbBGtkCqCFsP57hvoWRPG1T55yGTqoU9J8VPkbK_5ExDEXFiTDjtIdZKq9oPIYeSIw6uAac_ecTwxM="
-        },
-        {
-          "title": "unihockeyfelsberg.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmD9qs26viVKjog6okiwZ3ohl18eVGsuQv_wB8h1xND5EtkOIkqpJ_IC_dIyRvFbEi5MpmsQx5oDQ6apE7cOfvdpEu8--jAmz0XCwVtQA-fN_Snzx9nODJ3lzyjTNuHcMQNSdzMDeO8z-DQBVQJuo1JVQKvPqL8bxHJn44"
-        }
-      ],
-      "scrapedAt": "2026-06-05T10:43:57.523Z"
-    },
-    {
       "id": "social-9aae95a20092",
       "title": "Kraft der Stille - Sitzen im Schweigen",
       "category": "stage",
@@ -1057,26 +1000,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-10282a08f58c",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-08",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-9f3df0c993d2",
@@ -1944,26 +1867,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-06-23T10:31:56.516Z"
-    },
-    {
-      "id": "social-ef881012a035",
-      "title": "Sprachtreff GR",
-      "category": "family",
-      "description": "Sprachtreff GR.",
-      "date": "2026-12-08",
-      "time": "14:00 - 15:30",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Bibliothek Landquart und Umgebung",
-      "lat": 46.96,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "https://www.bibliothek-landquart.ch/agenda",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-01T10:48:24.275Z"
     },
     {
       "id": "social-3ed6e084eec5",
