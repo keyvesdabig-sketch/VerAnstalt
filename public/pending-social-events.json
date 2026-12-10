@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T21:55:53.981Z",
+  "lastUpdated": "2026-12-10T23:41:27.983Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -42,27 +42,6 @@
       ],
       "scrapedAt": "2026-05-24T14:10:44.547Z",
       "legacyId": "social-1779631844547-DomatEms-13"
-    },
-    {
-      "id": "social-ebebcd6a446a",
-      "title": "Dorfkaffi",
-      "category": "family",
-      "description": "Community coffee gathering organized by Verein elterntamins.",
-      "date": "2026-12-09",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Gemeindezentrum",
-      "lat": 46.85,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-24T14:13:49.600Z",
-      "legacyId": "social-1779632029600-Tamins-26"
     },
     {
       "id": "social-8b4c0e36ca95",
@@ -373,47 +352,6 @@
       "scrapedAt": "2026-05-29T10:40:32.074Z"
     },
     {
-      "id": "social-458ce2e57215",
-      "title": "Manfred Mann's Earth Band",
-      "category": "music",
-      "description": "Konzert von Manfred Mann's Earth Band. [implied]",
-      "date": "2026-12-09",
-      "time": "20:00 -",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Chur",
-      "lat": 46.8521,
-      "lng": 9.5318,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": "https://www.ticketcorner.ch/artist/manfred-manns-earth-band/?affiliate=TCS&city=Chur&page=1&pageSize=10",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLduz15QclZcDpiU6seEE8boSOb6erUHOFJHUgd673wxIyZzjsSAvS-1YjB67SbcRYJ0A76AGTz_WeSovdKdI6DPKt6J24aPV-9_0Vb-QKGGosJBe01dCvUxGqE5i-rEEFIm03yeFj"
-        },
-        {
-          "title": "churer-wochenmarkt.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2bBNOJm3g5UcqNGhROuk36V1T95Jt1tWFHxi-8TIh_qbS3MncfwSBO-SIaGI5vrG9v-Rh4EXhXaZqPKwnSLMog5V4ssm9lyo4_ihhzmhuVD33zksx_4yT"
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_ubagLWoz6miiDQ_cLvxNrbvv_3tZr8IqvQAgpeQSHJ00C4AHlEQNrN5ddf4QEy45Gqlm6l8-gsMkjcPHw6n2YDEcnsWdkkLCtq4ZHhGpY-NiiFNQUBI="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa4zdKffs3gOl8SF5K2jyY9Q9RhXHevuk9QnthjWrLvxcaOxE9DqVcxUhkY_TtIFebXxugw8WE-chn7Q-cAg5CTapDr6_Seb8LRKmEEx3hBEq07cEMLBlRWONRefcj__cQaF63fxPjnBgQJyg="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8D9wbg8bqIFsphF78ReIG8zhKeVGnN6ekglWu7eLJ8G5g3I34pANrMUeor9vzuxSkVBipkiBvJ47xhekReWCrX8YQBw3AD6mWCCnsYRvOxWf9GXw942VTjU7ayJcicDns76Hv9_Pq1INGQLeD"
-        }
-      ],
-      "scrapedAt": "2026-05-29T10:40:32.074Z"
-    },
-    {
       "id": "social-478a6323bcd9",
       "title": "CHOPIN · Klavierrezital mit Piotr Alexewicz",
       "category": "music",
@@ -473,26 +411,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-05-30T09:12:05.233Z"
-    },
-    {
-      "id": "social-768619baf248",
-      "title": "Chlaushock TV Zizers",
-      "category": "family",
-      "description": "Ein geselliges Beisammensein zur Weihnachtszeit, organisiert vom Turnverein Zizers.",
-      "date": "2026-12-09",
-      "time": "18:00 - 21:00",
-      "price": "Unbekannt",
-      "municipality": "Zizers",
-      "locationName": "Zizers (genauer Ort nicht spezifiziert)",
-      "lat": 46.92,
-      "lng": 9.57,
-      "image": "",
-      "organizerUrl": "https://www.tvzizers.ch/jahresprogramm-2026/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-31T09:48:47.075Z"
     },
     {
       "id": "social-b4b2ca7aab92",
@@ -698,47 +616,6 @@
         }
       ],
       "scrapedAt": "2026-06-04T10:39:07.527Z"
-    },
-    {
-      "id": "social-20154a615cf8",
-      "title": "Chlaushock",
-      "category": "family",
-      "description": "Eine traditionelle Zusammenkunft zur Weihnachtszeit.",
-      "date": "2026-12-09",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Zizers",
-      "locationName": "Zizers",
-      "lat": 46.94,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESSrTgTf1S3mnWAe8P8C3NYMwgvpy4xFca9p0xTr2KTfXzOh7xkYS5ISzDmSX6dXDFMsUN684R8_tZoUYWLkDc7yaY9lwBbsbRdMdZyMa6Ma979liLdPl8Su-sHR4zhXICI1ZV6w3uqVpXYCwFBdK5qxxBZfSLapUXWf_Dpmmrz3Z5vTZKarBSGA=="
-        },
-        {
-          "title": "tvzizers.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzkL9jkuRC0W3C1OyWWVyZw1P42ikNplwflS5pp1cpvQS-1c1GDcediLHbx-_yQ8bUK82LjWkY-PFPYyVw29h8v1DwjMpitO94teNINdcH1QZVheh-VO8zTsjxBHiO_Jyyh5Nx-6oxo_mdgKwt"
-        },
-        {
-          "title": "zizerserdorfzitig.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEuw52tTWvDcqdif27wR7auPCKmoPgiMFVqv0imzUTCB39ZXALyrLvaLQ300qDFpRVuQ2rzJcof6cun4xXdsK5Oo_U8KbCPSXq3aB8dDMwwiukMlgKhc4KYI_8ACzbGA=="
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd0LB3QXa8Z-V00Pl38TyaBhhQRv_VIUuw4qsjdqU7Lje41BJqSOYJAAQZCJsct5BGo6JFEluFqSV80CMkC9d75cFTOFIFEOVW19SBkbq95CccCE-_UDiupCCXw5WiVNzW1NUq7zmVstFcT84FJjbrV3Z_1A=="
-        },
-        {
-          "title": "zizers-reformiert.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLJcOF_qxSBHgirclbseDs9YrGD4p1VVfB2GlKfxt7Un0KHs0-W4MhHldJVtqSUMaR9mG5tLUMib5YicUAq6vPRHiJnROgxDVXmSpGIGPn5RS-aA7DO2a5Dn-xMNClx9XoP-SmPTyqMMPKsVi0-vNkFiPDYAA="
-        }
-      ],
-      "scrapedAt": "2026-06-04T10:39:44.339Z"
     },
     {
       "id": "social-9aae95a20092",
@@ -1000,26 +877,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-9f3df0c993d2",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-09",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-fd7829d27565",
@@ -2950,26 +2807,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-17T09:06:06.388Z"
-    },
-    {
-      "id": "social-214d97d42562",
-      "title": "Dorfkaffi Tamins (Dezember)",
-      "category": "family",
-      "description": "Gemütliches Beisammensein im Gemeindezentrum, organisiert vom Verein elterntamins.",
-      "date": "2026-12-09",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Gemeindezentrum",
-      "lat": 46.83,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.tamins.ch/aktuelles/anlaesse",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-17T09:09:48.154Z"
     },
     {
       "id": "social-1176bae3a99b",
