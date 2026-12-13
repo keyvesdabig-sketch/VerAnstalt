@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T22:51:43.156Z",
+  "lastUpdated": "2026-12-13T22:27:48.147Z",
   "events": [
     {
       "id": "social-46de4fafa09e",
@@ -372,47 +372,6 @@
       "scrapedAt": "2026-06-02T11:17:46.168Z"
     },
     {
-      "id": "social-00aa3b536ce4",
-      "title": "Roger Stein concert",
-      "category": "music",
-      "description": "Ein Konzert von Roger Stein.",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Kino Rätia Thusis",
-      "lat": 46.69,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.shazam.com/de/artist/roger-stein/101292104",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9z8mP5SpLp1Ui2MiOeas5cIG__zW97Tk26KzkEZPsheO0vgBrl9E7XRlbVXcF7H1TWyU8heYS627hqn7amgxvJ18B4mhHZzoBA7obpJaYLNc0td9Afl5iBbKLUvy_-Fv_l4wOM6DMhLFyfrGEP38dSnW763NeZbTiwWeUrXURX9b5io88U4fhdRPAvuBj8AhufSFPZaM="
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLPJCN-SyvFo9KqLtjgQawGf6T4oJw-CxI_2MbpRAJ-MtMfKHYmPfVMy0t6PBAZgdOtefVDxGJ8Hq-RM07vQvt6A5iIquNd3CO-EgUQkmrwpsn3ZvIYblGVU0V_tm7ESXuqmHWEUkFfIFVlCp0Qhgpkj46hg=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETM91FfYPJ4Mtm-O8YbE2b3imYRd8_R8t6sD6mvVn7AclRRWtehPPwKmUuTbxrf6ytFQdLCd9C1CElnwspkE76fSxoIz2BnK1q8lkF2Jwbk6vLBBP9rWCfKM0KtoB0hcBxvlnCBL435rJhuFQXTb9EICiSWS-ZYbHZYXC0WOBlDrGLSmuQc0loJg=="
-        },
-        {
-          "title": "story-thusis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG46mdtmhwFXvsB7SPRV6f_BGY2mEV0emymwRmhYoFtouVA60cUeXmLTCNsXK40EG6YSECmtI5TpoJUsW1Ziw8rbW37zSMubut6UX5pcl44NqDFhQ=="
-        },
-        {
-          "title": "viamala.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENrRa3FdUrvlIcJb82dmZxCdBuxC3QVLwrSNdEi63ncbO-T9kVJE47O8P2em_mmbBYrhoZ375QkFyaKS3RnZMqcEWHCkkKxl8j2NKmJHTUM3qlZlBBTLtOH9ppqG3AsF-cvvL85wM9RZWaKDiTD3CzkNxeSpxBiijfrDI4L4tpBFMFv4wDOoEdcC0czMQRSA=="
-        }
-      ],
-      "scrapedAt": "2026-06-02T11:25:01.963Z"
-    },
-    {
       "id": "social-66af7562454a",
       "title": "Konzert für Frieden und Freiheit",
       "category": "music",
@@ -511,47 +470,6 @@
       "scrapedAt": "2026-06-05T10:46:09.189Z"
     },
     {
-      "id": "social-41f290b8fb74",
-      "title": "Sammlung Ulmberg (Ausstellung)",
-      "category": "stage",
-      "description": "Ausstellung ausgewählter Werke aus der Sammlung Ulmberg.",
-      "date": "2026-12-12",
-      "time": "10:00 - 17:00",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Bündner Kunstmuseum Chur",
-      "lat": 46.8529,
-      "lng": 9.5303,
-      "image": "",
-      "organizerUrl": "https://www.kunstmuseum.gr.ch/de/ausstellungen/vorschauen",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ4tamPMA0JI4baszSC2bIQ2cn8WL10C4YYWNFCESQmmg02x8ws9KOt1R_zuoSz272IPAbL4LR2LMxMv0QAU1yk_zERmRnazJ0pJnXilZm_OSDo__Y4ZqKnbIBj7gm3LCM_6_CbntIEg=="
-        },
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVE2-GUoFFXL0PIPBvsxKAQPfD4By_RX6bkZmEIZnl9wiX3cOM83RUs0r1djfs844LtgkhNYozIG4MW9t0dpKTuOoamauZvs-NLzZrrQ=="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp6pBqFAF5mSuG3l2L7ajGZejSydNl9LlyaG-L9kkFV4FEIY_KGwayiq395dHP76ioOdXd9cVQ-277B8fDXumlVhbzuW-UnhCFaMm3v8IGPuusDmTcsahWWQ3e8-514mEqLX0mKMMnqua5_Zy8"
-        },
-        {
-          "title": "churer-wochenmarkt.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMVcVDX7GHFUFlLu0fWVKzRzmaseZbsVsvKLNbtp2yQqSvigitqlgkTswQp3l5AdXl3s15mJ1vU19HEThNRtaNyzSXhk4Hj_0AJy9doXHemM05eutFdns8OA=="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfhLs_3WLFTMkp-4KD_Xb4tjol307hkja6HEC_QLeZ1AKiPN60i0KTNCU538PySRbAmfmiKlpEp1tBkdoiSMv0epICJhEAloBvhedqYWrZsZ5JUaMWhe4k"
-        }
-      ],
-      "scrapedAt": "2026-06-07T09:57:55.114Z"
-    },
-    {
       "id": "social-626a9befc123",
       "title": "Adventskonzert",
       "category": "music",
@@ -613,26 +531,6 @@
       "scrapedAt": "2026-06-07T10:05:20.402Z"
     },
     {
-      "id": "social-475dd0cccc3b",
-      "title": "Stubete Gäng Samichlaus Tour",
-      "category": "music",
-      "description": "Konzert der Stubete Gäng als Teil ihrer Samichlaus Tour.",
-      "date": "2026-12-12",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "AREON EVENTHALLE CHUR",
-      "lat": 46.8524,
-      "lng": 9.5317,
-      "image": "",
-      "organizerUrl": "https://areon-eventhalle.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:53:02.024Z"
-    },
-    {
       "id": "social-68682d1c0291",
       "title": "Gospelkonzert des Blue Wonderful Gospelchors",
       "category": "music",
@@ -672,26 +570,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-c762d02114a2",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-12",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-020ad7805c6a",
@@ -952,47 +830,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-06-13T10:03:08.667Z"
-    },
-    {
-      "id": "social-b29999233907",
-      "title": "Offene Turnhalle",
-      "category": "sport",
-      "description": "Offene Turnhalle für Jedermann. Findet jeden zweiten Samstag nach den Herbstferien bis zu den Frühlingsferien statt.",
-      "date": "2026-12-12",
-      "time": "20:00 - 22:00",
-      "price": "Unbekannt",
-      "municipality": "Zizers",
-      "locationName": "Turnhalle Feld",
-      "lat": 46.914,
-      "lng": 9.554,
-      "image": "",
-      "organizerUrl": "https://www.zizers.ch/jugend/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFauB4H_-MqJ83ectM7kDD-VlReGzLaYuqb3mlkce0v7q-FoFyaoMBdZxqsD89lb5yHvBAkWCQdCbuFpbcHIntiaHmrrKoVEpICWbqI9ve6DE5XsTyUmCbyrfrvK0m43Zc1WBoYtlIDgZSlAu8ZWPrwMPW1ba-mX28Axk9EF4KgMH8_VDcnnOZN"
-        },
-        {
-          "title": "zizerserdorfzitig.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiTdaJkhHQ-5AfUms0CCpURvSmC3RCijQMlQZMw_WppkI3tzfnpp208zppKmtQyKOdNoZfTMZokCtcrAyMMx8Fp2-ltj_C25uN9tSjbUlw5PVgF6i0rlxfrWLEfRU2btliDmaV"
-        },
-        {
-          "title": "sportschuetzen-zizers.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSY1NIVpGmNycYH-psj66d2OT0sNmn9DoWu90AxdyPZgbur3eNz3Dy1sjZ76C3EXYmfrV28Es7eo0Lvg1Q9lUMBWb6KTgxQxAZnihmVnjlHOzsODjmWR_Imnkswgc3bg=="
-        },
-        {
-          "title": "heidiland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU0JfFpValoMl_3X1O4qvIatA3xoMZuFqvz5YJyxSDTG1AVHjP0s3_emFCrhCFmQaG1-gvU3Ih8ghr82z1cH7vQbsgdKbPOO8-4YU6C7JXgXyYn-5nFeQvGhnSsGHJWlABaXnm9xrVjNW_oivCF18UqmQ6kPyaYbSGPtn6ElZlXcu1XMxuaS4u2UTlNkE2KGpdsYoJfP7L1L_Q5ScMlsuMywrrUj6pyT_vTzil9kE="
-        },
-        {
-          "title": "frauenverein-zizers.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFntIp1OCO7WFouK_WABAl3EstFYt-ODIqBf7VTHdCqgX3mgNb_GYoW4BwcoBxuDtBDsFbqt5ICDLiQcInICYe13PrF1Gww0w7eabZZ5Jdo72iKEhowBzXGu06AQFTWk-xwmjJ0jQ=="
-        }
-      ],
-      "scrapedAt": "2026-06-14T10:25:11.829Z"
     },
     {
       "id": "social-4ae0f6cfcb90",
@@ -1420,47 +1257,6 @@
       "scrapedAt": "2026-06-22T12:56:31.843Z"
     },
     {
-      "id": "social-859b939d4f86",
-      "title": "Stubete Gäng Samichlaus Tour 2026",
-      "category": "music",
-      "description": "Konzert der Stubete Gäng als Teil ihrer Samichlaus Tour.",
-      "date": "2026-12-12",
-      "time": "",
-      "price": "Tickets verfügbar",
-      "municipality": "Chur",
-      "locationName": "AREON Eventhalle Chur",
-      "lat": 46.852,
-      "lng": 9.518,
-      "image": "",
-      "organizerUrl": "https://www.areon-eventhalle.ch/",
-      "ticketUrl": "https://www.ticketcorner.ch/",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1bioYyCcpex7A2tJXlb1I7Y2H9l6gUSQXUOpeN5qWbBR3s1HikEpVt9uJocfziaW9naSBgi4_FpxgrSY4dgSS3hrxr-0um1ijZD5p9A=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG49x8VZgtJyPqSGGQHJ4hJbQcOOht-k9cGBOJR6je6M6kEPgpo4RX_XH_cvoaT621b1hpuiV85P9dNblfFiCnQ8BiWVwJ9IjhU-DtPis5Oj7jva2sashgb5MmPQgJVcHDQ3q4u8bNIvw=="
-        },
-        {
-          "title": "suedostschweiz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWsR5y2hjmAfQ4KsgMhLve3KiXDG4RttGZb99YA23f7sa8-tkejEqTx1dOwI7UBqadb4tayU6OnwGrVAkA1-hQLXlJIKAcaZE81x-l-puRNXnwuHjJc4mmwQYb9SuUcOTU_nYx9awHykYiQ6pz_6O0pXP_AReFarC582w0e0O0HOmCV_bCq7QONON4IBfIyfD7cNTrF_wb1DKMkCnT3VoAYN8="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH5GWcU01-rQz_fSDMmDRFYRNbayQCzuLB2HtqksqUvbAR5-zMq_xzb_8Uv5ulRRbbj-PG2eNInqeeOn0iHHZlrUVJZ-vvi-fLpMoGtFJodRkmenJ_AHGvPR7F0H6LSPr9O-FkSsXZjQ=="
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuXMkaGPK4Olk3Z3GVCuibAa-5w-Au9S3np4jp8omNnd9lvNPqNcpEY7rFBsQmyIhco2-SfDdCPJL6vsz0m2MqP4fo8umDCdf2aivyExZJh9q6LF4jtLnNHMLuGNnpbBChyckyt07am-jO3ffN"
-        }
-      ],
-      "scrapedAt": "2026-06-23T10:30:13.183Z"
-    },
-    {
       "id": "social-62be0348a8ca",
       "title": "Stubete",
       "category": "music",
@@ -1479,26 +1275,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-06-23T10:31:56.516Z"
-    },
-    {
-      "id": "social-3ed6e084eec5",
-      "title": "Eltern-Kind-Treff SpiCool Landquart",
-      "category": "family",
-      "description": "Im Eltern-Kind-Treff wird gespielt, gehüpft, ausgetauscht, gelacht und vieles mehr. Ein ungezwungenes Zusammenkommen für Kinder von 0-5 Jahren mit Bezugsperson.",
-      "date": "2026-12-12",
-      "time": "09:00 - 11:00",
-      "price": "kostenfrei",
-      "municipality": "Landquart",
-      "locationName": "Kath. Pfarreizentrum Landquart",
-      "lat": 46.96,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-01T10:48:24.275Z"
     },
     {
       "id": "social-34162f739565",
@@ -1793,47 +1569,6 @@
       "scrapedAt": "2026-07-04T09:19:56.982Z"
     },
     {
-      "id": "social-f193427f0024",
-      "title": "Sammlung Ulmberg",
-      "category": "stage",
-      "description": "Eine Ausstellung der Sammlung Ulmberg. Die Ausstellung läuft vom 12. Dezember 2026 bis 07. März 2027.",
-      "date": "2026-12-12",
-      "time": "N/A",
-      "price": "N/A",
-      "municipality": "Chur",
-      "locationName": "Bündner Kunstmuseum Chur",
-      "lat": 46.85,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "https://www.kunstmuseum.gr.ch/de/ausstellungen/vorschau",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "gr2026.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4mZOyHZEnUwpCrznWS33pAwgDF9Ttm92hw9h0ddDUfKDrhfNJkTYnFWYiPBv7DHX6ToHUMnKurSF-U47EcZnAC1g9R3wWxCzVGTfxeg=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrepCql4BhLHShGL5qDzfoFetKAVqUhRJd_hYHHRGbqUny2BXFE9ej3OEZng0I1PIGqC_k8EYfyS1GUSYNCNnut_NCYHgbqQoVM5ZbKGncMDFrFFL_XQbod__MwlU80qm5ql9N_48E0O10tdfckWed1qZefDHgbEbIIzLW"
-        },
-        {
-          "title": "gr.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUIzgIcvWOaILikp0T6jkpviqosYGPzWwiF6h02NbTxrlqCM8paYIYILo3ncIKFFWAUwkF6-pZSwFAi_Kzs2DbZMcqbZhz-8pKOl_Xh7rD7A-Uz28Bga5kmeX2CcK-GSvjyb-brciJnkJ2V_OD9JqiB65-kbgsHyH2yxz5r7NOm7PgLQyf3KL_mBVMcmb2AVo="
-        },
-        {
-          "title": "gr.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuY0j7FrWYe1746KpZEDxvkYDUwbpNxiO3WEbFh0bAWBtPcDzH3HwcHio6FNFihkisPq2r0K3t6kAXm2M5prNccwFpf6u-sZNUi035IUne2_umT5r6xwgj-hT65Rktum0SDcQXJWZKAPeZMCmpAQ9SeMsnWqhJj9HO5rhW0_ZRnAKigdSMYg9wa8kM_Pmm89dwN7hjRZczfIyGG7YldN9Au41a"
-        },
-        {
-          "title": "chur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGW9mTBDa54vEVQmCddWvNhFJujWv-wwkviCJwxE4_74C1m0ia_WyCaIas6gO6nlpV82Z-DY4PylibtpXUFp4yokUqywHcjSS21Xzxhx8B6PCbK_uXerXZZZIs2p_RsBDOvvJN4_nNfkii51yBu"
-        }
-      ],
-      "scrapedAt": "2026-07-05T09:37:02.492Z"
-    },
-    {
       "id": "social-5feec33b4555",
       "title": "Kerzenziehen Tamins",
       "category": "family",
@@ -2077,88 +1812,6 @@
       "scrapedAt": "2026-07-11T08:48:05.392Z"
     },
     {
-      "id": "social-13406f261e7f",
-      "title": "Weihnachtsmarkt Tschiertschen",
-      "category": "markets",
-      "description": "Weihnachtsmarkt in Tschiertschen.",
-      "date": "2026-12-12",
-      "time": "15:00 - 20:00 Uhr",
-      "price": "Keine Angabe",
-      "municipality": "Tschiertschen-Praden",
-      "locationName": "Tschiertschen",
-      "lat": 46.8407,
-      "lng": 9.5937,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "chur-kultur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEZRVZPWRGOHZhJCv4vwhZLZ3DRjOyV0R5rDcjSsmGfPP0lcnBEMlH9V0O_SnHL5VTSKh4YB4tBYQrvgoN4_x0gMeRx_0wWRtoB7kCoGDh6HtAtNAftGXjZpVDe0ZaVPhQYtH5bpbSH8P6lCZ-mJ7XY5Q0vHg4UetrcPvBMJKFmuGsFVvEogfmjyTgq89J1CZcmTBcIe1gSI6tzEky"
-        },
-        {
-          "title": "tschiertschen.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcdfEdvN0SJ0rnSPyPF0eeLa0n5slpfEz1JUQOxihCNK6ha9RMjhXF-gkL6QyLeQ8Mhhccwdlif62uUGldeEKi9tzxw3up7RPH4iXcNoG19Q3b5JdRcSU_I8s="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgzlYA4rf3ZSkKfesofVhYCglR2klsYANuL8D7-nIpoOi0A7RWdG_gAdIUneqrxn7kdabuhVSy6OhFvcF5EsnIcJTDLa__9mX4N4zWf8wzUJq4M6OfBSjXus2FedyNpBgaCBCy1YyLeNFKyW2ymBgS2n6XoWEDcBbvW5hZwPnPg5thSUW501AsPrXN5KpDgXnTao_AL5lQQ5m5Tklt_4hBeDmqqURBzBY="
-        },
-        {
-          "title": "myfarm.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc14fudxkK3Zo_IQQm0QRyyXHEuwKALns6IYJ6bf7XU-ohWkv7r20_dqsnXbt-5sdzANYKGOlPxB9BT0RT3_sg9Y_NPYgf-zwXz171BKKJXoFCqADNwJeLmT6U0U0yvtUlE1sNshxbka46jExCysmmRPY1j8AjYfYRItpMAyObr02tjBadZn6e92iD9NNUirqpaxJbEHk="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgO1Ya3x_sDQksCtkLDFMSt9FVp8Yl67QsdGDvyyhiXCt2D5NyCYbSkRAKtKu8LnoVGlXmVY15eI0hyqkmzBnf5SKrxoWYWaJCXhQpJ3n5NPjWIma2DZYa5nUd8uW6mV-lvQuUQKYrtt5nnYGbLtAR1xwxFy-2V8yISuzTLnRFMQl3Frv9hGS_bRuWROCH_sS4Bz0F-xL3q1F6FCkJDhMsGciIMOY17RxyIdO_FJCW"
-        }
-      ],
-      "scrapedAt": "2026-07-11T08:49:13.334Z"
-    },
-    {
-      "id": "social-324e8d6e2e56",
-      "title": "Roger Stein: Alles vor dem Aber…ist egal",
-      "category": "stage",
-      "description": "Bühnenprogramm mit Roger Stein.",
-      "date": "2026-12-12",
-      "time": "20:00",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Kino Raetia Thusis",
-      "lat": 46.7112,
-      "lng": 9.4077,
-      "image": "",
-      "organizerUrl": "https://www.kinoraetia.ch/",
-      "ticketUrl": "https://www.kinoraetia.ch/buehne",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "thusis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs5oq2UB-HHytSroYfXJSM5xgbdfSz08BabKzGnRyQw7_ZiIhq7aMFUNWoNGpA_TCndBSeCx3aObzqMnTI7RSmAs3-fP7IvkiUmjL8kVNAjSWzikgEbLV7tq3tY4Uv76w="
-        },
-        {
-          "title": "viamala.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY6N9tCNEjOi6LfBE6jNIR2gzLJhWVgKiZJyZpR8wnlFsG_w85T0P6ZfhRfvw9vr0YxbxHAeWLlRSwPtX7FWzRZ7-dC4bltWqqxbxPxSpC6njH8sZWNoLpFlzhrqqWbl2sF-vZmYDDUSL7jpezvU11NlSaiJPWK5jIxhiJFJGZfRBsrvG8KKPOl0ungtwm"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFrh-f2Plp0et0hSb5JCSfwB7aJT_c0vvMtTyZ2e1nQa7I1yIzc6AeAGFA71OzD2qy93xdO3bwEq1VoZ7s3BB8sO_lZE8O9u6_vGkKm-nZIP-kzgf0E1iGoI2_2oNhlztB3c9zJ0cnlCmZadHa5Cp-qcY="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEa60g3qcYHg2ZHNVrWInqy5dk52g5Rq8jXd-GAxv2R8B2buQf2PRjqFYa8_JCwZzkhCv5Cg4vSMUnjdeGaUlDxfkTG4f9LgelNUJa5BEBUZh33MteJiYNGtUGBx6c3n4xp3sW2aek3DKMGskRtw2nxhkwz3RjZ56XS3M37pGezuub5WhMa7pUz2jBASmwSO_sg7EN9ug=="
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjPE3Yd_Fmpf9N5grl-hdRlUKz4TyOywSqfPGpDo0oy4B7IVRFcV9KE8cc7d2TedH87nsICP1w2UtVZ8lwscilAGgeFcPe6T3AhngyMosPNfg-zFeZx2TSmt8808S8YCFu1K68yN6ew-BOFGngFlbyFObO"
-        }
-      ],
-      "scrapedAt": "2026-07-11T08:53:35.370Z"
-    },
-    {
       "id": "social-3fb942978f23",
       "title": "Zauberlaterne Thusis (Filmklub für Kinder)",
       "category": "family",
@@ -2281,26 +1934,6 @@
       "scrapedAt": "2026-07-14T09:11:07.196Z"
     },
     {
-      "id": "social-3ebf0f461850",
-      "title": "Markt in Tschiertschen",
-      "category": "markets",
-      "description": "Markt in Tschiertschen.",
-      "date": "2026-12-12",
-      "time": "15:00 - 20:00",
-      "price": "Keine Angabe",
-      "municipality": "Tschiertschen-Praden",
-      "locationName": "Tschiertschen",
-      "lat": 46.84,
-      "lng": 9.58,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-15T09:12:14.059Z"
-    },
-    {
       "id": "social-901178a78d80",
       "title": "Mittagstisch für Erwachsene",
       "category": "family",
@@ -2319,26 +1952,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-16T09:14:04.621Z"
-    },
-    {
-      "id": "social-3c2eb4e34843",
-      "title": "Eltern-Kind-Treff",
-      "category": "family",
-      "description": "Ein ungezwungenes Zusammenkommen für Kinder von 0-5 Jahren mit Bezugspersonen zum Spielen, Hüpfen und Austauschen.",
-      "date": "2026-12-12",
-      "time": "09:00 - 11:00",
-      "price": "kostenfrei",
-      "municipality": "Landquart",
-      "locationName": "Kath. Pfarreizentrum Landquart",
-      "lat": 46.9508,
-      "lng": 9.5445,
-      "image": "",
-      "organizerUrl": "https://www.elternnotruf.ch/fileadmin/user_upload/Elternbildung/SpiCool_Landquart_2026.pdf",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-16T09:18:49.850Z"
     },
     {
       "id": "social-4a2a0bd0331b",
