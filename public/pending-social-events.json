@@ -1,110 +1,6 @@
 {
-  "lastUpdated": "2026-12-13T22:27:48.147Z",
+  "lastUpdated": "2026-12-15T03:01:04.373Z",
   "events": [
-    {
-      "id": "social-46de4fafa09e",
-      "title": "Adventskonzert Chor viril Domat",
-      "category": "music",
-      "description": "Traditionelles Adventskonzert des Chor viril Domat zusammen mit einer weiteren Musikformation.",
-      "date": "2026-12-13",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Katholische Pfarrkirche Mariä Himmelfahrt",
-      "lat": 46.818,
-      "lng": 9.485,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfcNRkqvEjq77pFumCCJESGF5PcDVuNRF10QGZ8cybLQGz-qy95wQpKEqaj0qmcpZQroXTZviALjFHupkkriGEfj-TJKDfU9qfZWZxL3oJuTiwHX4RTzIDk2Zof_Psb8txNo1Y36y4Zuv17Mo="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFDkmOidsIsGPBT--UbBnAHgKev_7qaVnLFcQXiLg89us6LCnU56bJur4H1ZaraQVoj8iOJSGzzp7OnpE7DcIHKYIbFOfhET5fZs2XqbVG2ldna1ez3Qib3OHNqL-_mujTf3TSJv6mWWEa52OMS8p3BCW95BWV0kED2XazYu1tyHdR3kIyuXA="
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD77AG9z2qu_CXcdDeaJ83SW0b3T9B8NRTQ--vlmo1LIg00u5ifs4ullktOr0imwdZ8JAxCxUUhw4DT0X6u5hmi8yzKjpEtyAwGDsVrTlZkR62tQJyKBrGZnu8GCCN9frCLa4Y8kQQMw9B6w4="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVgpvFCDAY8mzM6siB51CVNPNO57tN7lVtYzd-JCpovnFO8utBdvJIvc0tIJVP7ZhSgOQYcpnAsBPYYbN-_CvQAGB3KhomWwVPOD_o5zqlD6DvxWPXVZIqP9hjNdiTE9-S4QTiBrRJxUn5Jm-gXXX9FuApvxHMWF2Dr6kXNVpx59Ul-XXKn8_4NmrevVnAkM0_Ppj9QP7LM865orRhf4gXMkR7IQ=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELEJaOLnwPXC4awDIpmZfT9Jo1hmiXJNTprvGoG6N65msaEANcV75NOd-CVqsAgnnRUz0dSUTdsc8Iqi2UpiFoC-Fik7Tm1W6BPLblrqDeI3mPKP5w2CtduC6rK75X4TPWfzpNogOR9RJEHaV0XBJIF060YTgGjIV0IUcNm3w_jnHO8G9eOzljKWM0rqo2WdvlhPTHDxlt-yzbegixUdnMefIS2th61qVL2TngnFDECHNU"
-        }
-      ],
-      "scrapedAt": "2026-05-24T14:10:44.547Z",
-      "legacyId": "social-1779631844547-DomatEms-13"
-    },
-    {
-      "id": "social-f1aef10f23d3",
-      "title": "Kerzenziehen",
-      "category": "family",
-      "description": "Candle making activity organized by Verein elterntamins.",
-      "date": "2026-12-13",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Gemeindezentrum (ehemaliger Kindergarten Alig)",
-      "lat": 46.85,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-24T14:13:49.600Z",
-      "legacyId": "social-1779632029600-Tamins-28"
-    },
-    {
-      "id": "social-8c6c04cac8b3",
-      "title": "Adventskonzert vom 13. Dez. 2026",
-      "category": "music",
-      "description": "Adventskonzert in Domat/Ems.",
-      "date": "2026-12-13",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Domat/Ems",
-      "lat": 46.82,
-      "lng": 9.48,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdzcgL1i6RSVodMTSN3UP8u5afN5eCMrHYK_WL7CF0muyCjfyDX18vXKF0jDD0XVcRZGGMcbhr3iPIFcU5shefexGkCwjAmlpIyrslZup0-UWrGGgUNRZVcjJESAyhdofUrs6A_OugPFLlHUSm"
-        },
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuemUGfDrMIS2sujgBAfZRZ_MoY2z71Ligvv9i0bPyC6HGbRziQuWvIyX3rNZdqK0HcEOpQkM-S9u44na94wsPmwHIEhFtO68W8iz5rZ4-qmumePifjN0PiAkQUMc9DcUOPKBgoa_hUW3Fi1uLRz48wo3k_wqf1SC_8Gb9Op3cibeUJ6EVsh_59AdZHuVd0mpV-m1vrSrUWvGMwSYu3nVpJT5VZULk"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb9cSn18nhbMpobqlEGmUCjYm-TP4l6Q6J0EshTTOLZt4jYqPSnVQYADg6Pzp7Q2APaZ_yR223TA67Gxi40FJEAKSA6AtDVBVeT7Tz6MkbHhI05CwZizvBiTiXrPBBpW95Jt3ruCG-IC8Rcajg"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwm6OKRdacyyjt9cEOoMnpYlNQ-G9S0fpVra4-V66gzKY4njDsuHlmZ-YoQHLP7tl5s0jZxoBAtC5_WCN_5m5WMdqp2hREli3ampbgwtCkhkrf3toIuOZw-nM6-bUFQAu4mvDBMBhG3JbEukkjRuYYfAmrx2JIMNxggl_S-OZeA4tNT6o9x2rM0v8SVdpZSc0c4VAgGBaoWmg4YuZB9r3BFrI0V0E="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9AtVZWbjEbQO1IZhF6v5fauxF0CmEnuTPpWcY53N6HbfhzhL06zyWxuTa_EPV9uemOgrK4GcXGflm8IcZTnwA0iAzrbXRYta6KKc0x16Ugv3DvcsVQyP9nHzL3GbzFMhiX88eoePwHD2DrcExbfsItYS9gq-hwBJtsnd0vii6_buCjhDOXblGM9fUGyFI7hbW8iYHutaawF8f7I88P1uOpi23NEKo3FkCDZAV0dfwM2YCYw=="
-        }
-      ],
-      "scrapedAt": "2026-05-27T10:53:05.727Z"
-    },
     {
       "id": "social-52f8a0307b24",
       "title": "Nelly Patty-Konzert",
@@ -145,47 +41,6 @@
         }
       ],
       "scrapedAt": "2026-05-27T11:00:54.781Z"
-    },
-    {
-      "id": "social-777ee0963326",
-      "title": "Adventskonzert vom 13. Dez. 2026 (Chor viril Domat)",
-      "category": "music",
-      "description": "Das traditionelle Adventskonzert des Chor viril Domat mit weihnächtlichen Klängen in der katholischen Pfarrkirche.",
-      "date": "2026-12-13",
-      "time": "19:00 - 20:00",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Kath. Pfarrkirche Mariä Himmelfahrt",
-      "lat": 46.82,
-      "lng": 9.49,
-      "image": "",
-      "organizerUrl": "https://www.myfarm.ch/de/veranstaltungen/adventskonzert-vom-13-dez-2026",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "localcities.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVhi1AcNWekwe9CL7Grb3SfS0fMQKfewYIMqqAMd1MI0SMz5_wJEZV4fqAKi9gY9b44BoWLzqyrk6EO-jVIacQLqbePcngnvu2VXt_vrkSFzEqufqz21PFc6t53gelPE5wqj1mxe2VU5PpA2XYenpeu1EfYUkPZNeRrmF4DqwbbrPFg-1H35FVRzFWf4muZDZhK6o2U2Dhv29XbAwz44RguzH7nf5d"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbmbKIroC5cWbZuUSh4-Oz9z5P-kw2BzGRonYEx98ZF_w-2bxq_MK-cO8IjkHF1yz00KpOZiGNbtkq6BzoY6OSfvQ-5Io1zNNsjccwggq3AFGAtRK0bURhpJBha7x-ltlvWiTvkQFGtu6eC-Yz"
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJnmuSLgbJEN0tYfVLo16aM3OFcl1O9fV5L2-KCRRnejMeLxV5LH9Av0pX0I5XGwLoQ4zPp9qs4ekkwtEU1gdpuOVjvkZ_GwFC47xSenqu9kQT74sIy3ewfILHsW-Lahd6b603aThKh39RaCCq"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB3Zkd77_vGnozXWm8XsqryHihZSPDuGh64r1metEwHeyoS3riWz88sNcvR7S-qh-VyhQRieE359Ff9UHcg5V0A2ArO9bqeSYIoYfuZhldCLBT9hyGNz0a3gGY7q9_ny8JkIWMWRigqezo4IJPW0LOw6d6BG7bD-kkw0tuqwMk1g4h0dI8iq_Se5W4v1fEjvc0r6LsBdwrB8m6j_SCYHYgygUX5rktUnT3Z23FcxIda7CysA=="
-        },
-        {
-          "title": "domat-ems.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsNzqigITMQR9BwUHdcuZVtB245kxmzjyYeMorTsRf98fFm5cXnT-U4tXT6Aov7cqkfsceC62IB72sblUkBmzyHJAsDxFI3baKL8A1m2URnHd_Pp8NqveZrFsqFzSqRZw2FgwTFkD7CfUkcNLP"
-        }
-      ],
-      "scrapedAt": "2026-05-28T10:48:01.148Z"
     },
     {
       "id": "social-eab6fc95f4f9",
@@ -470,47 +325,6 @@
       "scrapedAt": "2026-06-05T10:46:09.189Z"
     },
     {
-      "id": "social-626a9befc123",
-      "title": "Adventskonzert",
-      "category": "music",
-      "description": "Traditionelles Adventskonzert des Chor viril Domat mit weihnachtlichen Klängen, zusammen mit einer weiteren Musikformation.",
-      "date": "2026-12-13",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "Kath. Pfarrkirche Domat/Ems",
-      "lat": 46.8208,
-      "lng": 9.4792,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPgWcV6iRwPZVfDvNS-soIgTZoeInSXKW_JZo3pSa0QdKmJh7Cb79hpzODrvuhTEu_qYwj9vSqqmyD5Y2JbGEnKvvLWyCYmKRHFHEfR5ePRKyDgNDlEITuM_5ggXLWfP4Vq93gEQ4wPGWb992ioI5XkN2fmDWB069hDOmfPwk09NGobdPC3My1jErivn9buU-GTu7erVUy7rf77UOdScuNtHtfu_KrRwI="
-        },
-        {
-          "title": "sportanlagenchur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENMq5eqwJ_URy194gGZZwmCcSDJrnv_qQLX0kcaitgRN5M_5dc0kmVuNrgbHZRVX0nqFrlHig9gJjiKzb25p1hq_Kkf0lDz9KKG2L_Ntm4BRtmzj07nDhVI__fzBSiXyV_CFJkKnLbHsKCwU86tZbXy5UbtOqQsBw1Mbt2sZAVVqFq2zAeZKI_ySX-fK4F6TwNZFk0"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnA5fBK9WWMAlowaQ6PftVvpQ_2Sm2GK9UCq2XJjCNM65ZY2zBv8PKhNVb4OI6vL-Cp1UoeBRiX-tm-0dwkCeDrr3KQofIfPU4MabP0HpUzVitrRdxbWI5M-VziQOW2EgWrNSsqkgqwYRwGpwiD1BH7MXOyFkpnBzpoH_yamW07wSLlcNSmHxKwGh-IdRSFr3EO1XV7FT65mpDF45rVtMm2nRzRvOxHN8mdGp_I3nf5UX52A=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLyWtre8hWTJGsWQtqCn0GiLHCHVDPqkwS5c-GzbGr-WiThtiAr4ZnhmEwpA7zXuAS5sMzdLxCCmMrq3Qx3COv_t0YwGUkW_fhNL8gXNKRUbGAxqaHzJ8SSM71ODo2uGg0Sd53MvMtcc62qzRZXZXHI-dR3rLAEsTTbuWPIl1v_tnlAeFAa0NgoTuTMSbLTZpgD_gTSG3hlPCP2jv8LQP--qqeLl5P-TM="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWuAhYR5SAbqlmHgNmTZUQp70TvsHLcjbNdlLDpRtxqinF4wI3ATm7vSsF4hfrAkbW2w-Kops8QdMGpWhUIOtB4JxE1m6pllZepmUno1CkMFlfgve0Q_xi95-jOU_cMF3sHpNkmKkSmGT5m62HARGHwtqHDMqoYQihGYiM6DRZSY6WtlBoAKEXUgDlMmRfJFQJxCKD7X-2Zp2QqV2S0LmxxAvklQ=="
-        }
-      ],
-      "scrapedAt": "2026-06-07T09:58:33.981Z"
-    },
-    {
       "id": "social-ff2ca589ac95",
       "title": "Orchestrina Chur & Himmel und Hölle",
       "category": "music",
@@ -570,46 +384,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-020ad7805c6a",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-13",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
-    },
-    {
-      "id": "social-29be33239d16",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-14",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-1651c44107ef",
@@ -892,47 +666,6 @@
       "scrapedAt": "2026-06-15T13:08:52.139Z"
     },
     {
-      "id": "social-337b0429fcb0",
-      "title": "Öffentliche Schlachtmärkte Grossvieh",
-      "category": "markets",
-      "description": "Öffentlicher Schlachtviehmarkt für Grossvieh in der Bündner Arena.",
-      "date": "2026-12-14",
-      "time": "08:00 - 12:00",
-      "price": "Keine Angabe",
-      "municipality": "Cazis",
-      "locationName": "Bündner Arena, Italienische Strasse 128",
-      "lat": 46.73,
-      "lng": 9.44,
-      "image": "",
-      "organizerUrl": "https://www.graubuendenvieh.ch/oeffentliche-maerkte",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH47vjKPCdiRRLfUVV45zFcrUBJ2C9TfwGFuXTGou9R8_3Rmlr7fVtKkcn9O0EIWv6PBsunYtV2e90v3PmQlEklR-tJN9p3jMtxYRWIDwG1mvVyj-JbhH4T7QjAllmXuOvhUsnRUBncluZQn89kX2Pfd5_PW0JS9lY2u8BZOPzGtQlTAzjl1GViOs_cYA=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErKR5TFlYzs3R4x7P_zuk3DzPSIyxvqkeGqmdGYpdBIeY9haS5qe1VYhETvjx4Y4kRJ-b3x1QXADtprljBwUmNah_9bAAsKRaa468MHHy0doE97nTek-s6E-VXMfzHptLZl9LDfsjhrOwPuZkXGVJH4zOggOrauI8lLbyjslCu2Ky9SdFc9aTpYFJ1fFXQsgI-"
-        },
-        {
-          "title": "cazis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGTdjcrCrfOMgvoC0Mkejuw6syL97TUlwhu_T7WfhzthOLaSXRoJrYgg-J6DH-YAmF0bPbClAZPV1QoeibLobEb2sBnaTZWMPVqCTcHHDW6h015pvp6Cp0q65e7o_YO0CHfOBYxU9974py6yG8L19MZfs="
-        },
-        {
-          "title": "eventseeker.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhZlUv2QA3oEThRyecVvIilLpA4Z_U9Rzz2pzFaU5okmkWJOwHL8xAYf2mLAgtYA0PEDbbmXss3MyQx89nJkcjyfXkwPC15vf69JZBssEImGNDhfiH2XF7nC5DVEqWQR-pM0ZnkF1vMg=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTXMV0ft8auniHWtSJLeKgYumUhgYdKUV22-VUsH8ss6Vjpy3zDcq6jRkXYeRro9CjcSYd0CuaNYMbrrGL5tMKVYm5lbg0IbLH-MTh6v3VBuBCAVu7M8PLXF3DsEUgI6I_u_el5A42m47-h2rCLuYoUQ-xTLli1YtwkM0tKwcTWrEoG4rqoRKSzMMLO1MmrXgMay4i2w=="
-        }
-      ],
-      "scrapedAt": "2026-06-15T13:11:16.675Z"
-    },
-    {
       "id": "social-6e492e3d7b1d",
       "title": "Konzert für Frieden und Freiheit - L'VIV NATIONAL PHILHARMONIC ORCHESTRA OF UKRAINE",
       "category": "music",
@@ -1034,26 +767,6 @@
       "scrapedAt": "2026-06-17T11:37:49.687Z"
     },
     {
-      "id": "social-3a51ad3acfe4",
-      "title": "Adventskonzert des Chor viril Domat",
-      "category": "music",
-      "description": "Das traditionelle Adventskonzert des Chor viril Domat mit weihnächtlichen Klängen, zusammen mit einer weiteren Musikformation.",
-      "date": "2026-12-13",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Domat/Ems",
-      "locationName": "kath. Pfarrkirche von Domat/Ems",
-      "lat": 46.83,
-      "lng": 9.48,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-18T11:07:18.495Z"
-    },
-    {
       "id": "social-8dbde252b084",
       "title": "Mittagstisch für Erwachsene, neu im ref. Kirchgemeindehaus!",
       "category": "family",
@@ -1093,47 +806,6 @@
         }
       ],
       "scrapedAt": "2026-06-18T11:10:23.171Z"
-    },
-    {
-      "id": "social-66ab9d2d5f21",
-      "title": "Öffentlicher Schlachtmarkt Grossvieh",
-      "category": "markets",
-      "description": "Öffentlicher Schlachtviehmarkt der graubündenVIEH AG. Die Märkte zeichnen sich durch neutrale Taxation und Preistransparenz aus.",
-      "date": "2026-12-14",
-      "time": "08:00 - ",
-      "price": "Verkaufsgebühren für Tiere (CHF 10.00-15.00 für Grossvieh)",
-      "municipality": "Cazis",
-      "locationName": "graubündenVIEH AG, Italienische Strasse 128",
-      "lat": 46.7297,
-      "lng": 9.4187,
-      "image": "",
-      "organizerUrl": "https://www.graubuendenvieh.ch/oeffentliche-maerkte",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9tGa16To2pQnF8u24xlpzOGTdCjOHJbe2w9tF-ZF5P0izRvTPwp24LmBdBzrFi9ZV4uSfNibo_MKEzf33vzmiXnFi_2iehpcbqsKR4zBripP3mqlBh3ZbA0J_FJsYj-mqrToiVY61NxTbSeEtq93yVWQTmk94MRmysLaglP13J4BY1IPLmtYAcCTJ4A=="
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGEevdI8cZ7s2Ci09BxLc86CacPXt6WgcpMgYD-ILeRea9agcuy_6G5zfWR_b8MSFaUR5EkXKi_sUXmaIzzzxKOg-aLGRjdQ-yXdGnryL48yw8oPFc3sr2j_Fz_tZfcA59nOeIPAXjPS3DD6RlFh9TaJEZBZN_OehMdad8btoja5xrGIoJhufGZBgZtsJpcqK0"
-        },
-        {
-          "title": "cazis.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2kBricpYL6ktDfIbWMIF79e171yuUx9yz-i2l7BPX4MDqeR8OJt0m3JtiGXhpvgt0aWYxGJynffiP7-XtnTohkBkoZfHPfvMp2VBGv5x5Tl-LsJdO_P_rLFVagW8V0OP4Fdu-UuvKYSBwLgvo95-OtHw="
-        },
-        {
-          "title": "graubuendenvieh.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE479Gveh5UHNl1QL94dSERhP_9tPOEdZquYsjjLw2_Z02A3h0AAY7cqiw4WOcPmsoqegDfNUCCY1rb-NtWj-pda51sHjtKz_1NQGIamNWWcPnYApyMom1-lmM55bYBzhDD57U="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRb-pJVrda3GU8L-_nYfB-70QY-yA2J89PFfHaCXCDVqkXJRir0W7TPI81xHhM98e-46Ja1VFkiX3tx8YjZRab0lC6ByREDgIRUtv8Eoj0ADbNewsMR_9kKcruOFgk8HXmt_r2IhyJexUtAaegFuS7TEgRsHTdYqJ04g=="
-        }
-      ],
-      "scrapedAt": "2026-06-18T11:18:11.850Z"
     },
     {
       "id": "social-20421563e38b",
@@ -1235,26 +907,6 @@
         }
       ],
       "scrapedAt": "2026-06-22T12:48:33.748Z"
-    },
-    {
-      "id": "social-c37dfa36a49c",
-      "title": "Öffentlicher Schlachtmarkt Cazis",
-      "category": "markets",
-      "description": "Regelmässiger Schlachtviehmarkt (Grossvieh) mit neutraler Taxation und Preistransparenz.",
-      "date": "2026-12-14",
-      "time": "08:00 - ",
-      "price": "Unbekannt",
-      "municipality": "Cazis",
-      "locationName": "Bündner Arena, Italienische Strasse 128",
-      "lat": 46.7702,
-      "lng": 9.4429,
-      "image": "",
-      "organizerUrl": "https://www.graubuendenvieh.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-22T12:56:31.843Z"
     },
     {
       "id": "social-62be0348a8ca",
@@ -1379,26 +1031,6 @@
       "scrapedAt": "2026-07-02T09:54:56.002Z"
     },
     {
-      "id": "social-b166e7097015",
-      "title": "Adventskonzert mit Chor viril Domat",
-      "category": "music",
-      "description": "Traditionelles Adventskonzert des Chor viril Domat zusammen mit einer weiteren Musikformation.",
-      "date": "2026-12-13",
-      "time": "Unbekannt",
-      "price": "Unbekannt",
-      "municipality": "Domat/Ems",
-      "locationName": "Kath. Pfarrkirche Domat/Ems",
-      "lat": 46.83,
-      "lng": 9.49,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/events/adventskonzert-domat-ems/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-03T09:52:27.576Z"
-    },
-    {
       "id": "social-e44e6ca0f776",
       "title": "Orchestrina Chur & Himmel und Hölle",
       "category": "music",
@@ -1438,26 +1070,6 @@
         }
       ],
       "scrapedAt": "2026-07-03T10:00:54.073Z"
-    },
-    {
-      "id": "social-86f97ea2d1f4",
-      "title": "3. Advent",
-      "category": "family",
-      "description": "Gottesdienst zum 3. Advent.",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis (Reformierte Kirche)",
-      "lat": 46.896472,
-      "lng": 9.566417,
-      "image": "",
-      "organizerUrl": "https://www.ref-kirchetrimmis.ch/gottesdienstplan",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-04T09:18:47.913Z"
     },
     {
       "id": "social-c20b49c05b29",
@@ -1569,26 +1181,6 @@
       "scrapedAt": "2026-07-04T09:19:56.982Z"
     },
     {
-      "id": "social-5feec33b4555",
-      "title": "Kerzenziehen Tamins",
-      "category": "family",
-      "description": "Kerzenziehen-Workshop, organisiert vom Verein elterntamins.",
-      "date": "2026-12-13",
-      "time": "...",
-      "price": "...",
-      "municipality": "Tamins",
-      "locationName": "Gemeindezentrum Tamins",
-      "lat": 46.83,
-      "lng": 9.46,
-      "image": "",
-      "organizerUrl": "https://www.tamins.ch/de/leben-freizeit/veranstaltungen/aktuell",
-      "ticketUrl": null,
-      "sourceUrl": "https://...",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-06T11:28:51.276Z"
-    },
-    {
       "id": "social-ddcae5586b70",
       "title": "SpiCool Landquart - Eltern-Kind-Treff",
       "category": "family",
@@ -1648,26 +1240,6 @@
         }
       ],
       "scrapedAt": "2026-07-10T10:26:44.151Z"
-    },
-    {
-      "id": "social-40abf2493424",
-      "title": "Öffentlicher Schlachtmarkt Grossvieh Cazis",
-      "category": "markets",
-      "description": "Öffentlicher Schlachtviehmarkt für Grossvieh, gekennzeichnet durch neutrale Taxation und Preistransparenz für Produzenten.",
-      "date": "2026-12-14",
-      "time": "08:00",
-      "price": "Siehe Beschreibung (Gebühren für Verkäufer)",
-      "municipality": "Cazis",
-      "locationName": "Bündner Arena, Italienische Strasse 128",
-      "lat": 46.7725,
-      "lng": 9.4079,
-      "image": "",
-      "organizerUrl": "https://graubuendenvieh.ch",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-10T10:27:20.583Z"
     },
     {
       "id": "social-4639631e45b0",
@@ -2054,26 +1626,6 @@
         }
       ],
       "scrapedAt": "2026-07-17T09:05:33.973Z"
-    },
-    {
-      "id": "social-cad2513b8ce9",
-      "title": "Kerzenziehen Tamins (13. Dez)",
-      "category": "family",
-      "description": "Kerzenziehen-Aktivität im Gemeindezentrum, organisiert vom Verein elterntamins.",
-      "date": "2026-12-13",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Gemeindezentrum",
-      "lat": 46.83,
-      "lng": 9.42,
-      "image": "",
-      "organizerUrl": "https://www.tamins.ch/aktuelles/anlaesse",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-17T09:09:48.154Z"
     },
     {
       "id": "social-1c45cef832d7",
