@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T03:01:04.373Z",
+  "lastUpdated": "2026-12-16T02:44:22.222Z",
   "events": [
     {
       "id": "social-52f8a0307b24",
@@ -384,26 +384,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-1651c44107ef",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-15",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-22a2100166a2",
@@ -1150,35 +1130,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-04T09:18:47.913Z"
-    },
-    {
-      "id": "social-7dce8ce1b686",
-      "title": "Abendgebet mit Liedern aus Taizé",
-      "category": "music",
-      "description": "Ruhiges, gemeinsames Gebet, das seine höchste Entfaltung in anhaltenden Gesängen findet.",
-      "date": "2026-12-15",
-      "time": "19:00 - 20:00",
-      "price": "N/A",
-      "municipality": "Zizers",
-      "locationName": "Ev.-ref. Kirche Zizers, Obergasse",
-      "lat": 46.91,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": "https://www.localcities.ch/events/veranstaltung-in-zizers-abendgebet-mit-liedern-aus-taize-localcities",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "frauenverein-zizers.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBTpqkGLU01W33NtJorx5WcnLncMP_8dVJPq2BwpD-V3Aldcv4y7blZGvD-4ejEMxP_CQQOJ9RW4fn6YZRFFYUt-bIIvn1gX5FCePrKOdZpcNF7EokgECru0qAiyR5RuNXiIeUXw=="
-        },
-        {
-          "title": "heidiland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnTNhFsffGID4iuFi7XcD1v2YpzbzINl0qNwVSzSsAb3oQCDTvHEhyLU3Ls_ZumRctaxWP8BmnjoAmdVD6o1Owg226HOkA_xo30Av61253DSCJ1oWo3NYJL5HplIZIyyK9qWp8K-lk5pdCg6Dy1q3aO8u07D4Yj-E-2yA_yaMRzkHuHhbs85u2-z4oBwChl1ocrYfZDRUtKppoA-nvHdtmQ6jebrRmp_FqXmp3ZnpiPkmkJ9DRyWZguRuyG5CIXjJSutjKa2Q="
-        }
-      ],
-      "scrapedAt": "2026-07-04T09:19:56.982Z"
     },
     {
       "id": "social-ddcae5586b70",
