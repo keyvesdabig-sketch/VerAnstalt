@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T16:24:28.035Z",
+  "timestamp": "2026-12-17T11:59:28.258Z",
   "eventsTotal": 25,
   "eventsNew": 0,
   "eventsUpdated": 0,
@@ -113,7 +113,7 @@
       "name": "Streaminghall-Handmade-Music",
       "kind": "ical",
       "events": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 403"
     }
   ]
 }
