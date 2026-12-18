@@ -1,88 +1,6 @@
 {
-  "lastUpdated": "2026-12-17T13:55:14.448Z",
+  "lastUpdated": "2026-12-18T13:32:05.942Z",
   "events": [
-    {
-      "id": "social-52f8a0307b24",
-      "title": "Nelly Patty-Konzert",
-      "category": "music",
-      "description": "Konzert von Nelly Patty im Forum im Ried.",
-      "date": "2026-12-17",
-      "time": "19:30",
-      "price": "Tickets",
-      "municipality": "Landquart",
-      "locationName": "Forum im Ried, Landquart",
-      "lat": 46.9384,
-      "lng": 9.5367,
-      "image": "",
-      "organizerUrl": "https://www.shazam.com/ch/artist/nelly-patty/63731872",
-      "ticketUrl": "https://www.shazam.com/ch/artist/nelly-patty/63731872",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "landi.swiss",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_rCXxZWqzI9bRk4-dIPieFh-Qzs2IfmReofDZQPnsmD9h4zq1-2kR0Lpi8ht0BqdZQQ6jUUW_ip1d0iLfAuIVV6ejCAUUD3p67FxpYQquTt5FtAPl8LnwGx1lNYKlCTUAQ0h_hqaFHZDemSdoVzQfhg4QrXpI7P_-GW7trOTOijDphT9bjnqV"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiN_AEm9usawOoTiVponhSUGB4PtMY4JAlHFjJbh_yGgBjawBCnayoCAscrZsWnCPhw1XxlkYmzjSnpOGXOHzjFjlP3KMdE411lJw8fPhJtNgbxWwX-mBzZCMv9oYvFDaNNuUnZbt2GIorb4rtnyEMW1mXp0zbbDY40NQ-ERfbuAU="
-        },
-        {
-          "title": "tvlandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAd93NmDyuj_qvdUMsI2G7-Joc3IbQ8jIPjFzoQ2-o-maF4U19X-5A0-9Egt2cdl3yuMzWUw7Urso77_O0n_z5kSQLEBxbyyKagQ_q_8Bv-4FNPsZdZfnTQlEaCBV-daDtBupEo25VAyJ0iN0YBHUOrc8GyxwSQ1WtKnr3geVm"
-        },
-        {
-          "title": "tvlandquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB6pfZ5GUjD-swnyf50GpqDsRt9uNFzQu4fsWrvkIeXJsDxUwc5cnjj136T3R6GxYjYbNnMU3oDYjj3mA2O07hsTE-wB6a8NchCcu0bYyqag35T9N4o710Lz7pygSxlDB4G3xkIASQYDyHA_wgZ_zmtSia4CIiaoviscLzYZC6AxQQoLcQ"
-        },
-        {
-          "title": "forum-landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH246ClbSRzda0jzTtnPOACXoJbF94NuILXRhq0We33K4Gyi216TNLU4wHoImqVQVI5oTVQZKFuqiztYCX7NhXR0V00-fCZt1uSPEfVkOgzwtRYHAebCj2XPngMpbEusGI3GxdHSBM="
-        }
-      ],
-      "scrapedAt": "2026-05-27T11:00:54.781Z"
-    },
-    {
-      "id": "social-eab6fc95f4f9",
-      "title": "It's Christmas Time (Christoph Walter Orchestra & Nelly Patty)",
-      "category": "music",
-      "description": "Weihnachtskonzert mit Christoph Walter Orchestra und Nelly Patty.",
-      "date": "2026-12-17",
-      "time": "19:30 - ",
-      "price": "Nicht spezifiziert",
-      "municipality": "Landquart",
-      "locationName": "Forum im Ried, Landquart",
-      "lat": 46.9467,
-      "lng": 9.5372,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "landquartfashionoutlet.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZTbdxLRlcI35cPnjJLbLo3cIVo2AKy-PqENJ6YU-FRyHl8JduiCPVCUXeifcY7EWwKwkDgnZl6Us8ppBx0UNrktTJ7MR8gIzowy482IfpFylBv4Bv2706kHwGr3TiA2P17pFaWQ=="
-        },
-        {
-          "title": "landi.swiss",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0kmRX9boukVpzkK1u_sWqV7fqvcM_WjOsu-eOoTbmp5J8523SnGfnK7mosaFv8clolM8j8GAGsdbgH4eOQmOU6hl4DrSgLAwQ2Vp6WJ79cJjs0UOvEtr9bDQiMbB381QEDwJPdXNzfTOQM-Z2rrg2-yWOSAcFilJuCsuFQOl0tQhsia5ijaEzKA=="
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEv65GTKSrIdPoPLR1ZiHTCkZnlhETiTmc01P1ln-65aIjeI-a_x64ZR-0sbFS0wkiSoT1P5MG-69KazKG6qeh-4HT1BqeCU4o_K1zfgTMVhYo0mhLBMNaJNSRE5N-9zLqG_VnLdwosKFJ9ohvlm_2B5r1-mJuiccQivf9byw47lDRj"
-        },
-        {
-          "title": "eventfrog.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNIt7U1_KqnzMDqMzwa_gXzXo6PWn9y2HqlXA-e-i59vHd6g9Ew6ASi8i_y8tvn0fQLJFJHGULGZbf-scR_YZRYkACNxFBiMdHT8yULe9Ia25AJvNvBpOn3Xy06UXsMiZFIqj5bNeKZIxYDlaftIh55qVs5jjLtkSn4yzLatmN-cYF99qx-rn3MSgQQClb3SlLXDsK641O4sLn"
-        },
-        {
-          "title": "forum-landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFU0jUEWEtbJMylZJYNxYPTq02AqrI3VnvGUCJohokSBWlN1DF9ivIISRO5yXV84b85W2J-jLHaqdHHyPDV1DOyItQCX_D_blyxnmbxNjw6G4CLiFt3Xm-JP5Ei1EPdFAEB9_zNyG-G"
-        }
-      ],
-      "scrapedAt": "2026-05-28T10:56:11.980Z"
-    },
     {
       "id": "social-478a6323bcd9",
       "title": "CHOPIN · Klavierrezital mit Piotr Alexewicz",
@@ -349,26 +267,6 @@
       "scrapedAt": "2026-06-13T09:55:17.671Z"
     },
     {
-      "id": "social-2cc8c2956ac4",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-17",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
-    },
-    {
       "id": "social-3fc44c18af2f",
       "title": "Adventsfenster",
       "category": "family",
@@ -549,46 +447,6 @@
       "scrapedAt": "2026-06-15T13:08:07.094Z"
     },
     {
-      "id": "social-452d7b0c1592",
-      "title": "Christoph Walter Orchestra",
-      "category": "music",
-      "description": "Konzert des Christoph Walter Orchestra (Contemporary Folk).",
-      "date": "2026-12-17",
-      "time": "19:30 - unknown",
-      "price": "unknown",
-      "municipality": "Landquart",
-      "locationName": "Forum im Ried",
-      "lat": 46.941,
-      "lng": 9.535,
-      "image": "",
-      "organizerUrl": "https://www.shazam.com/de/artists/christoph-walter-orchestra/213501700",
-      "ticketUrl": null,
-      "sourceUrl": "https://www.shazam.com/de/concerts/mtc/landquart/christoph-walter-orchestra-landquart-2026-12-17/66598586",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-15T13:08:52.139Z"
-    },
-    {
-      "id": "social-9eff2fb45250",
-      "title": "Nelly Patty",
-      "category": "music",
-      "description": "Pop-Konzert von Nelly Patty.",
-      "date": "2026-12-17",
-      "time": "19:30 - unknown",
-      "price": "unknown",
-      "municipality": "Landquart",
-      "locationName": "Forum im Ried",
-      "lat": 46.941,
-      "lng": 9.535,
-      "image": "",
-      "organizerUrl": "https://www.shazam.com/de/artists/nelly-patty/213501700",
-      "ticketUrl": null,
-      "sourceUrl": "https://www.shazam.com/de/concerts/mtc/landquart/nelly-patty-landquart-2026-12-17/66598586",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-15T13:08:52.139Z"
-    },
-    {
       "id": "social-6e492e3d7b1d",
       "title": "Konzert für Frieden und Freiheit - L'VIV NATIONAL PHILHARMONIC ORCHESTRA OF UKRAINE",
       "category": "music",
@@ -688,47 +546,6 @@
         }
       ],
       "scrapedAt": "2026-06-17T11:37:49.687Z"
-    },
-    {
-      "id": "social-8dbde252b084",
-      "title": "Mittagstisch für Erwachsene, neu im ref. Kirchgemeindehaus!",
-      "category": "family",
-      "description": "Ein geselliger, gemütlicher Treffpunkt, der einmal im Monat für Sie gedeckt wird. Ein Team von ehrenamtlichen Gastgeberinnen der reformierten und katholischen Kirchgemeinden Zizers sorgt für Speis und Trank! Anmeldung erforderlich für nicht dauerhaft Angemeldete.",
-      "date": "2026-12-17",
-      "time": "11:45 - 13:00",
-      "price": "Keine Angabe",
-      "municipality": "Zizers",
-      "locationName": "Evang.-ref. Kirchgemeindehaus Zizers, Vialstrasse 13",
-      "lat": 46.93653,
-      "lng": 9.56552,
-      "image": "",
-      "organizerUrl": "https://zizers-reformiert.ch/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFudU663tZxXpheoy0P6XXW36w4hO7pFcIgU-PsvXR68V_2BE39nrSDBh7fuTcTAhzrS7Dx9Kxzsdk51hgGWk8SCdMZjb_yYAeyz07FdmVGpnLEFjz2MqAvJurNdpY4FDrGBC3cVX0VQ1OL074k7EJlWh2eUJJDdVeLeYkFr7Y8HFmGacCKTvJ8EJ1b-12CKMivl8e0"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaJ-k2UxLRt1xQN30dr6ECBVO7rDKB6WXhZ6-T59qr5b0s4ZY0ETpKmHLrh9sPqXY44pK9mSG4ppJeAEHT-rrhwP8HPNUxk2sPT9GM6CuRpjVIvoA-Km0-wveOBXmv-_RxULKno_j5RrIQoKLaRUR7wAKalrgB79EHsHWA2jbD6YvNoKYvvxIg6JxyFFAyuBfw"
-        },
-        {
-          "title": "graubuenden.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF21WeR2-bUj13A_rNeIa-r2QIi2Vt1Kw8Qa3K0MiPicF_k98vAvg6KqmO4RNOlXv2iMldwhfiMqWJxIxktz0QjB5YaDOr14Gqf4T5qreSBWv_qYiyNbysXP5q80LaV5s3bvRdH0mTfQ61yYycN16mbevx09E3OpN5HI9c4_1VyMGhHaREg0UAz0EKK70lApKoCBW_iKdlS4vltcLBa4GaONzV5"
-        },
-        {
-          "title": "heidiland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBkhe54UD7Bw6ilybKERXxZ732P31UZVHg8J3dejXSktK5RPwAhbKQjQCOlzqut8kRrC-1TrLiHUmowU09VmDYhVIsSczgk9gxjR_5YdUeEcQTBPwp-tzL2eMPqbxFWgGjbG52gdV-i2H0dCpU061BX2-kOEkUpdrc1Sbecak6Jp5Bciw2kdyjlo2oYt52O7irgAtE_f8p_EAutNbTCZko7s4rETV6FLxfsSGZkvl14Zs="
-        },
-        {
-          "title": "heidiland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA1Z9U-jzxZcvZyIOD0ovU-_rvRvj3GhjZRcN8elINM4cQANoxQA5KJGrmjAuZCPnM0_FJ9uZNyFdVQaf5kl24lF4JLHqDAdwKSlW5cq6jgiP48mcRmpgokxFiS5yyS9miFcan9RX9Tku8-KLvMrsTAh7BpZUFlfbNnH5VhuPKGJqQQVoxPUKCuk8H1r3_EiDW72yLTEfG-G3wqc6ZffkJHhtcn2i5EZs2pq6fg8c="
-        }
-      ],
-      "scrapedAt": "2026-06-18T11:10:23.171Z"
     },
     {
       "id": "social-20421563e38b",
@@ -1296,26 +1113,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-14T09:10:09.874Z"
-    },
-    {
-      "id": "social-901178a78d80",
-      "title": "Mittagstisch für Erwachsene",
-      "category": "family",
-      "description": "Geselliger, gemütlicher Treffpunkt, der einmal im Monat für Erwachsene gedeckt wird.",
-      "date": "2026-12-17",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Zizers",
-      "locationName": "Ref. Kirchgemeindehaus",
-      "lat": 46.92,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://www.myswitzerland.com/de-ch/erlebnisse/events/veranstaltung-details/?eventId=214041",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-16T09:14:04.621Z"
     },
     {
       "id": "social-4a2a0bd0331b",
