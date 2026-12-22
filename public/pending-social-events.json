@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T16:29:15.176Z",
+  "lastUpdated": "2026-12-22T14:44:33.018Z",
   "events": [
     {
       "id": "social-0f300353a459",
@@ -185,26 +185,6 @@
       "scrapedAt": "2026-06-13T09:55:17.671Z"
     },
     {
-      "id": "social-b3642c7307eb",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-21",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
-    },
-    {
       "id": "social-484a0858080b",
       "title": "Adventsfenster",
       "category": "family",
@@ -283,26 +263,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-06-16T12:10:03.769Z"
-    },
-    {
-      "id": "social-c5e4d700197e",
-      "title": "Spiel- und Jassnachmittag",
-      "category": "family",
-      "description": "Für Erwachsene, die das Kind in sich noch nicht verloren haben. Keine Anmeldung erforderlich.",
-      "date": "2026-12-21",
-      "time": "14:00 - 16:00",
-      "price": "Keine Angabe",
-      "municipality": "Thusis",
-      "locationName": "Story Thusis",
-      "lat": 46.69,
-      "lng": 9.4,
-      "image": "",
-      "organizerUrl": "https://www.localcities.ch/de/veranstaltungen/thusis/spiel--und-jassnachmittag",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-16T12:17:18.204Z"
     },
     {
       "id": "social-c6393b38f967",
