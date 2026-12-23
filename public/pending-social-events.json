@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T14:44:33.018Z",
+  "lastUpdated": "2026-12-23T14:32:49.077Z",
   "events": [
     {
       "id": "social-0f300353a459",
@@ -183,26 +183,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-484a0858080b",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-22",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-522f7426aa7f",
@@ -585,87 +565,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-11T08:48:05.392Z"
-    },
-    {
-      "id": "social-b1efc9f039a7",
-      "title": "Marie Louise Werth Merry Christmas Tour 2026",
-      "category": "music",
-      "description": "Weihnachtskonzert mit Marie Louise Werth.",
-      "date": "2026-12-22",
-      "time": "19:30 -",
-      "price": "ab CHF 51.10",
-      "municipality": "Landquart",
-      "locationName": "Forum Landquart",
-      "lat": 46.967,
-      "lng": 9.537,
-      "image": "",
-      "organizerUrl": "https://www.ticketcorner.ch/artist/marie-louise-werth/",
-      "ticketUrl": "https://www.ticketcorner.ch/event/marie-louise-werth-merry-christmas-tour-2026-forum-landquart-19597289/",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-14T09:10:09.874Z"
-    },
-    {
-      "id": "social-4a2a0bd0331b",
-      "title": "Marie Louise Werth & Band – Merry Christmas Tour 2026",
-      "category": "music",
-      "description": "Festliche Weihnachtsklänge mit Marie Louise Werth und ihrer Band.",
-      "date": "2026-12-22",
-      "time": "19:30 - 21:30",
-      "price": "ab CHF 51.10",
-      "municipality": "Landquart",
-      "locationName": "Forum Landquart",
-      "lat": 46.9507,
-      "lng": 9.5385,
-      "image": "",
-      "organizerUrl": "https://www.ticketcorner.ch/artist/marie-louise-werth/",
-      "ticketUrl": "https://www.ticketcorner.ch/tickets.html?fun=erdetail&affiliate=TCL&doc=erdetaila&erid=3847933",
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-16T09:18:49.850Z"
-    },
-    {
-      "id": "social-1c45cef832d7",
-      "title": "Marie Louise Werth & Band - Merry Christmas Tour 2026",
-      "category": "music",
-      "description": "Weihnachtstour-Konzert mit Marie Louise Werth & Band.",
-      "date": "2026-12-22",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Landquart",
-      "locationName": "Landquart",
-      "lat": 46.95,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv-OemMSRpWb7YucX76HG9pAvJ-6v56JKCh4FmVzepSQ2O3EOjpAQivaIGe-QXccwc9-JF5MBsZmk7ZhCzIJeZOP3wiQE-loFg8mQK4JQCjiu0E85CV6Aic7QtRoqc3kpzPWNCkxmYCw5XzahP97FdXzbfN8Yq2zObGhpZ9wJViK6oZROjNOMUDRIOA5CklnFX_r2ZV7JZJQ=="
-        },
-        {
-          "title": "forum-landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtOx7Wg9YWUT6n49y3jXLX9jKxc6VAF6zwdOBcrJ_upGzayWvHIAw9UXwdoW0-W9rn1DwnbCCFeK0wR9CYQupBcxgpfnb1nycMycPLhsbdgpUKS1u0-_QnRVCsC0TKV0knR2QZn2I="
-        },
-        {
-          "title": "ticketcorner.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhBxdkM8_rYDoZ5t4Pe3rB0Zf3u8K6DOOkf1VgNttQSWdhrYjrlfx2W-cC6mEHNHBIn1PKrFSNaHqZ602qwL0IbDujfkbdNMkESZ51YO2HDSNDn9XU-7FQ4i-U_uNa-JeGq1LGxYOB9DJB"
-        },
-        {
-          "title": "landquartkultur.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHC_NBRw9LjXvOboeolJnh9EG52m9HZdv1AYpube7aDB8d3HkpSSQd-AB71RhmwFSXiTWs4GYTe9q4FJfuD9R9VtY39j2nBN8XR9PdYdabJIodNjKqJvhpDxBTP-jgEnuKGA8XMp3Rro9pDg=="
-        },
-        {
-          "title": "forum-landquart.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeNE3idUewQq18jmIJrMzk0Qf3hmU1lww71gBa63wK7rZ2OFqHW2RKUEwr6DegwIrmswXFrQDDKAVMzHnBhQgniPhxpRlDMnvu2FkKCemh4WbC5_LfxvOHFFS3W-cPOj0n5ha5PiwzUDnFzy0xwIduUUEg8AcbiURPV3Noyt_fKZv1uJm1pBmCSQWV_JEmAw=="
-        }
-      ],
-      "scrapedAt": "2026-07-17T09:13:27.547Z"
     }
   ]
 }
