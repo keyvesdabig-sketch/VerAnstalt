@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T14:32:49.077Z",
+  "lastUpdated": "2026-12-24T14:33:16.718Z",
   "events": [
     {
       "id": "social-0f300353a459",
@@ -183,26 +183,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-522f7426aa7f",
-      "title": "Adventsfenster",
-      "category": "family",
-      "description": "Community-Event mit Adventsfenstern in Trimmis.",
-      "date": "2026-12-23",
-      "time": "Ganztägig",
-      "price": "Keine Angabe",
-      "municipality": "Trimmis",
-      "locationName": "Trimmis",
-      "lat": 46.88,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://frauenverein-trimmis.ch/jahresprogramm/",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-13T09:56:08.554Z"
     },
     {
       "id": "social-65c09ac5c52a",
