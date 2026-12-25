@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T12:53:11.495Z",
+  "timestamp": "2026-12-25T12:46:41.585Z",
   "eventsTotal": 22,
   "eventsNew": 0,
   "eventsUpdated": 0,
@@ -17,91 +17,91 @@
       "name": "LocalCities-Chur",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/chur/4865"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Domat/Ems",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/domat-ems/4745"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Felsberg",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/felsberg/4733"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Trimmis",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/trimmis/4905"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Untervaz",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/untervaz/4897"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Zizers",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/zizers/4917"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Tamins",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/tamins/4737"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Churwalden",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/churwalden/4881"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Tschiertschen-Praden",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/tschiertschen-praden/4925"
+      "error": "HTTP 404 beim Fetch von https://www.localcities.ch/de/veranstaltungen/tschiertschen-praden/4925"
     },
     {
       "name": "LocalCities-Bonaduz",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/bonaduz/4701"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Rhäzüns",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/rhaezuens/4721"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Malans",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/malans/4949"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Landquart",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/landquart/4945"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Thusis",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/thusis/4641"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "LocalCities-Cazis",
       "kind": "gemini",
       "events": 0,
-      "error": "HTTP 403 beim Fetch von https://www.localcities.ch/de/veranstaltungen/cazis/4633"
+      "error": "Gemini 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio"
     },
     {
       "name": "Konsum-Cazis",
@@ -113,7 +113,7 @@
       "name": "Streaminghall-Handmade-Music",
       "kind": "ical",
       "events": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 403"
     }
   ]
 }
