@@ -1,26 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T13:55:11.945Z",
+  "lastUpdated": "2026-12-27T14:08:30.990Z",
   "events": [
-    {
-      "id": "social-0f300353a459",
-      "title": "Steffali-Ball",
-      "category": "stage",
-      "description": "Ein Ball-Event an verschiedenen Lokalitäten in Chur.",
-      "date": "2026-12-26",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Chur",
-      "locationName": "Verschiedene Lokalitäten",
-      "lat": 46.85,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-05-30T09:12:05.233Z"
-    },
     {
       "id": "social-66af7562454a",
       "title": "Konzert für Frieden und Freiheit",
@@ -283,26 +263,6 @@
         }
       ],
       "scrapedAt": "2026-06-22T12:48:33.748Z"
-    },
-    {
-      "id": "social-34162f739565",
-      "title": "Eltern-Kind-Treff SpiCool Landquart",
-      "category": "family",
-      "description": "Im Eltern-Kind-Treff wird gespielt, gehüpft, ausgetauscht, gelacht und vieles mehr. Ein ungezwungenes Zusammenkommen für Kinder von 0-5 Jahren mit Bezugsperson.",
-      "date": "2026-12-26",
-      "time": "09:00 - 11:00",
-      "price": "kostenfrei",
-      "municipality": "Landquart",
-      "locationName": "Kath. Pfarreizentrum Landquart",
-      "lat": 46.96,
-      "lng": 9.54,
-      "image": "",
-      "organizerUrl": null,
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-01T10:48:24.275Z"
     },
     {
       "id": "social-e44e6ca0f776",
