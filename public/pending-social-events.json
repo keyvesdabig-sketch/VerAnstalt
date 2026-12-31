@@ -1,67 +1,6 @@
 {
-  "lastUpdated": "2026-12-30T14:49:40.815Z",
+  "lastUpdated": "2026-12-31T15:00:12.404Z",
   "events": [
-    {
-      "id": "social-66af7562454a",
-      "title": "Konzert für Frieden und Freiheit",
-      "category": "music",
-      "description": "Konzert des L'VIV NATIONAL PHILHARMONIC ORCHESTRA OF UKRAINE, organisiert von Simon Camartin.",
-      "date": "2026-12-30",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Untervaz",
-      "locationName": "Mehrzweckhalle Quader",
-      "lat": 46.9602,
-      "lng": 9.5303,
-      "image": "",
-      "organizerUrl": "https://www.untervaz.ch/anlaesseaktuelles",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "untervaz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcJni0fo336sOX_8b04Ir0POcDV0WD1fEX4eciueDkfmwSLTpBzBsNT5s-I6fsOScT3fKgGg9eAKRc3LL1OuqJfEEyAp4kXHtDY11AX8FD3Pjzqsa0TuV9sGCFbacluyu-jHUS"
-        },
-        {
-          "title": "untervaz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdaAnChFRn7L1K_SiPGNLv_2maP9FXY8u-E7jWRMCUMbrOxxYOb6TrVjtmZ474RrjVjBvi1ipWIiwcFz5P7lQrrQIAt1m40hil4bmXlhEPCkLE4L_lFi__DvjuvB-LnQ=="
-        },
-        {
-          "title": "untervaz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwLQ-sxNZNzCv54tXvsMg3sO1mnttRdw52ac95OmEDlKCXQm-ggJY8toX3AiAQqiPdNGGJL-ixtf3IbC0KsXWgaZZN74hR3PwDK332MsQb4TFyRQ=="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCCk3o0NMaw87lILFRQ8ncAhEmY0MpTcvmngGOJkYq1xIfiq34-X2y5EJPDsr4FEMncx_M77LH86O0haoCD23p0OyoII5RZaU2AxUU5TSZGE6E8uvnxQor1NcFz-294nn017_rcexIV2SGXdt8SaPVu52FneyB-IZFT6vodzCO-6wAtMXHG85RMxS55HeJZUskHO7DztEouAPUOZdPXZm8xpFmwTNyGTE="
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkxHkUB9cWNidUbFAAQIV9Qw8p3d_Yb95mWAGlFP8S5g5ZtLSEXIDFUt6gZcf4F9eDpqvhewehsCcLLXCdSFy-SqaYJJGK5MEVxYMSKe1K8lM_VGowrV2JIT1pPpfc1jaDSM3vs9CWDrXR6-M_DPuKST99sOuNnAGuvkMAOg_kkBYyzd3R3aDKN0fUcIyaL-8uFVyMYlClGrazdDUgSNaR8qk="
-        }
-      ],
-      "scrapedAt": "2026-06-04T10:39:07.527Z"
-    },
-    {
-      "id": "social-bf19680cda24",
-      "title": "Konzert Rumänisches Nationales Sinfonieorchester",
-      "category": "music",
-      "description": "Konzert Rumänisches Nationales Sinfonieorchester",
-      "date": "2026-12-30",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Untervaz",
-      "locationName": "Mehrzweckhalle Quader",
-      "lat": 46.95,
-      "lng": 9.55,
-      "image": "",
-      "organizerUrl": "https://www.untervaz.ch/anlaesseaktuelles",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-05T10:46:09.189Z"
-    },
     {
       "id": "social-ff2ca589ac95",
       "title": "Orchestrina Chur & Himmel und Hölle",
@@ -122,26 +61,6 @@
         }
       ],
       "scrapedAt": "2026-06-13T09:55:17.671Z"
-    },
-    {
-      "id": "social-6e492e3d7b1d",
-      "title": "Konzert für Frieden und Freiheit - L'VIV NATIONAL PHILHARMONIC ORCHESTRA OF UKRAINE",
-      "category": "music",
-      "description": "Concert by the L'VIV NATIONAL PHILHARMONIC ORCHESTRA OF UKRAINE, organized by Simon Camartin.",
-      "date": "2026-12-30",
-      "time": "",
-      "price": "not specified",
-      "municipality": "Untervaz",
-      "locationName": "Mehrzweckhalle Quader",
-      "lat": 46.91,
-      "lng": 9.53,
-      "image": "",
-      "organizerUrl": "https://www.untervaz.ch/anlaesseaktuelles",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-06-16T12:10:03.769Z"
     },
     {
       "id": "social-c6393b38f967",
@@ -224,47 +143,6 @@
       "scrapedAt": "2026-06-21T10:35:48.017Z"
     },
     {
-      "id": "social-8b191947b77f",
-      "title": "Konzert für Frieden und Freiheit mit L'VIV NATIONAL PHILHARMONIC ORCHESTRA OF UKRAINE",
-      "category": "music",
-      "description": "Konzert des Lviv National Philharmonic Orchestra of Ukraine in der Mehrzweckhalle Quader, organisiert von Simon Camartin.",
-      "date": "2026-12-30",
-      "time": "Unbekannt",
-      "price": "Unbekannt",
-      "municipality": "Untervaz",
-      "locationName": "Mehrzweckhalle Quader",
-      "lat": 46.9105,
-      "lng": 9.533,
-      "image": "",
-      "organizerUrl": "https://www.untervaz.ch/anlaesseaktuelles",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [
-        {
-          "title": "untervaz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTpAy_BDtXsPF-o5Im7fsh-oceD4o_JFGSP-utkMSN1lfiw5TPZlRWEsxFCQ8khNGJbWnbI_zIqXu36-GzHKxhUjVs3nM2cIuqusqHaNvkllaACChZydQizBysdFzl7LKPgfSp"
-        },
-        {
-          "title": "untervaz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFad3_BYlYm2xKRapdMjJh2NFd3W7st_bu9ZmA_xekRg4W5M3RdsplqXL4pfURaseuRRe44vMajFwYifF3iL_RAT9Wr7v2slGmCkTZcmrqxBz_oKg=="
-        },
-        {
-          "title": "untervaz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdcXrrXnb7IaLfaAJyvkc9xdqvvp1DoZJW6e_lz6AcBaSDmNQGnxVdldTjuXD6R_97VWJ8bOSKlbdc9CnDxbaHoHlPcI8x_lZGM-PofmNWjlOs7vUsUXBhpE4Q8S20LDP-cpL6ph9sYhDC1Tc="
-        },
-        {
-          "title": "volleyuntervaz.ch",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3Ydob6x0WcLMNcI7aeWdKSMhomzbIwZuhYG-soQchCnOQxBpbjx4JmA6C1iGAfI50ehH9H-zl9EQQQ8ud0WlOA6aUxvcrcXd_avpa_KOAj4EYtcvhamTwl25SjWwaylsPjgsEwokhUIZeDBEAZgsspxkjWNaUYpwgTgWW"
-        },
-        {
-          "title": "myswitzerland.com",
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB-vpNl5UnMb21YxABkP9xBmsrS0W75U4LWUwexCZIAOIB2_CMDVmVBxwdRwdHMwlRdAnHKyZ25et6BD0U5VFuqAbpsBjKFSF4238oF1Hi7ufKYdKGQSJmxJmzlcxCYkFEsEIlF1iQoFyZE1lyxJbfgljfYWusl1ON9TVHdEwFgZbmWCexlvBLLV8JDmQa2tSrU-dq2qGHbQ=="
-        }
-      ],
-      "scrapedAt": "2026-06-22T12:48:33.748Z"
-    },
-    {
       "id": "social-e44e6ca0f776",
       "title": "Orchestrina Chur & Himmel und Hölle",
       "category": "music",
@@ -344,26 +222,6 @@
       "sourcePlatform": "Other",
       "citations": [],
       "scrapedAt": "2026-07-11T08:44:05.684Z"
-    },
-    {
-      "id": "social-a281693df4f4",
-      "title": "Waren- und Viehmärkte 2026",
-      "category": "markets",
-      "description": "Laufende Waren- und Viehmärkte im Jahr 2026.",
-      "date": "2026-12-30",
-      "time": "",
-      "price": "Keine Angabe",
-      "municipality": "Tamins",
-      "locationName": "Tamins",
-      "lat": 46.8483,
-      "lng": 9.4608,
-      "image": "",
-      "organizerUrl": "https://www.tamins.ch/anlaesse",
-      "ticketUrl": null,
-      "sourceUrl": "",
-      "sourcePlatform": "Other",
-      "citations": [],
-      "scrapedAt": "2026-07-11T08:48:05.392Z"
     }
   ]
 }
