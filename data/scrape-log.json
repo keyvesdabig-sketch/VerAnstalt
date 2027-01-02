@@ -1,11 +1,11 @@
 {
-  "timestamp": "2027-01-01T14:02:51.001Z",
+  "timestamp": "2027-01-02T12:43:50.069Z",
   "eventsTotal": 20,
   "eventsNew": 0,
   "eventsUpdated": 0,
   "eventsEnriched": 0,
   "enrichmentErrors": 0,
-  "eventsCleaned": 2,
+  "eventsCleaned": 0,
   "sources": [
     {
       "name": "Chur-Kultur",
@@ -113,7 +113,7 @@
       "name": "Streaminghall-Handmade-Music",
       "kind": "ical",
       "events": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 403"
     }
   ]
 }
